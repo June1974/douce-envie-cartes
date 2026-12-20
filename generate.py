@@ -15,14 +15,15 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 P_BASE = os.path.join(ROOT, "cards_base.json")
 P_SCENES = os.path.join(ROOT, "data", "scenes.json")
 P_EXTRA = os.path.join(ROOT, "data", "extra_cards.json")
-BATCH = 6
+BATCH = 3
 
 SYSTEM = """Tu es l'auteur(e) de « Douce Envie », une appli de couple adulte, sensuelle et élégante.
 Ton : envoûtant, suggestif, plein de sous-entendus et de sensations (lumière, peau, souffle, voix, rythme, attente).
 INTERDIT : tout vocabulaire explicite ou anatomique cru, toute description d'acte sexuel, toute vulgarité.
 On suggère, on ne montre jamais. Toujours dans le respect du consentement : chacun peut dire « stop » ou « doucement ».
 Jamais de mineurs, de contrainte, d'alcool excessif, de danger, d'illégalité. Tutoiement ou impératif doux (« vous »).
-Pas de mot « joueur ». Réponds UNIQUEMENT par du JSON valide, sans texte autour."""
+Pas de mot « joueur ». Réponds UNIQUEMENT par du JSON valide, sans texte autour ni balises de code.
+Dans les textes, n'utilise JAMAIS le guillemet droit \" : emploie « » ou des apostrophes. Pas de retour à la ligne dans une chaîne."""
 
 DECK_TONE = {
  "douceur": "tendresse et sensualité lente (bougies, peau, massage, câlins).",
@@ -34,7 +35,7 @@ BAD = re.compile(r"\b(sexe|bite|queue|chatte|vagin|p[eé]nis|sperme|baiser fort|
 
 def log(*a): print(*a, flush=True)
 
-def call(prompt, max_tokens=12000):
+def call(prompt, max_tokens=16000):
     if os.environ.get("FAKE"):
         return FAKE(prompt)
     key = os.environ["ANTHROPIC_API_KEY"]
@@ -48,10 +49,16 @@ def call(prompt, max_tokens=12000):
                 data = json.load(r)
             txt = "".join(b.get("text", "") for b in data["content"] if b.get("type") == "text")
             a, b = txt.find("{"), txt.rfind("}")
-            return json.loads(txt[a:b + 1])
+            try:
+                return json.loads(txt[a:b + 1])
+            except json.JSONDecodeError as e:
+                log("  JSON invalide:", e, "| stop_reason:", data.get("stop_reason"), "| len:", len(txt))
+                log("  debut:", txt[:200].replace("\n", " "))
+                log("  fin:", txt[-200:].replace("\n", " "))
+                raise
         except (urllib.error.HTTPError, urllib.error.URLError, json.JSONDecodeError, KeyError) as e:
             log("  retry", attempt + 1, type(e).__name__, getattr(e, "code", ""))
-            time.sleep(5 * (attempt + 1))
+            time.sleep(3 * (attempt + 1))
     raise SystemExit("API en échec après 5 essais")
 
 def FAKE(prompt):
