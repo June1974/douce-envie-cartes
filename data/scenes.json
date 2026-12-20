@@ -1,1 +1,2690 @@
-{"version":1,"scenes":{}}
+{
+ "scenes": {
+  "0": {
+   "de": [
+    {
+     "mood": "Eine verhüllte Lampe wirft einen goldenen Schimmer über das Schlafzimmer. Ein angewärmtes Öl erfüllt die Luft mit Vanille und Mandel, und leise Musik lässt die Stille atmen.",
+     "opener": "Schließ die Augen, lass mir deinen Rücken von seinem Tag erzählen, und ich nehme mir alle Zeit.",
+     "steps": [
+      "Wärme das Öl zwischen deinen Handflächen, breite ein weiches Handtuch aus und zünde nur eine einzige Lampe an.",
+      "Frag: «Wie möchtest du es heute Abend: ganz langsam oder fast reglos?» und lass den anderen dann ankommen.",
+      "Beginne mit langen, geduldigen Streichungen, vom unteren Rücken bis zu den Schultern, im Takt eines tiefen Atemzugs.",
+      "Werde noch langsamer, lass jede Berührung nachklingen und erinnere daran, dass ein schlichtes «sanfter» oder «stopp» genügt, um alles zu ändern."
+     ],
+     "title": "Im Bernsteinlicht"
+    },
+    {
+     "mood": "Bläuliches Halbdunkel, kühle Laken, ein Fenster einen Spalt weit zur Nacht geöffnet. Man hört nur den gleitenden Stoff und zwei Atemzüge, die sich nach und nach aufeinander einstimmen.",
+     "opener": "Heute Abend sprechen wir ohne ein Wort: Ich höre dir mit den Fingerspitzen zu.",
+     "steps": [
+      "Schaltet die Bildschirme aus, dimmt das Licht und wählt gemeinsam eine richtig weiche Decke.",
+      "Vereinbart ein Spiel: keine Worte, nur Seufzer für «mehr» und eine aufgelegte Hand für «Pause».",
+      "Wechsle zwischen Fingerspitzen, flacher Hand und kaum spürbarem Streifen, und variiere den Rhythmus.",
+      "Schließe mit einem langen, reglosen Moment, die Handfläche in der Mulde des Rückens, und tauscht dann die Plätze, wenn ihr Lust darauf habt."
+     ],
+     "title": "Die Stille der Hände"
+    }
+   ],
+   "en": [
+    {
+     "mood": "A shaded lamp casts a golden glow across the bedroom. A warmed oil scents the air with vanilla and almond, and very soft music lets the silence breathe.",
+     "opener": "Close your eyes, let your back tell me about its day, and I'll take all the time in the world.",
+     "steps": [
+      "Warm the oil between your palms, spread out a soft towel and light a single lamp.",
+      "Ask: ‘How do you want it tonight: very slow, or almost still?’ then let the other settle in.",
+      "Begin with long, patient strokes, from the lower back up to the shoulders, in rhythm with a deep breath.",
+      "Slow down even more, let each pass linger, and remind them that a simple ‘gently’ or ‘stop’ is enough to change everything."
+     ],
+     "title": "Beneath the Amber Light"
+    },
+    {
+     "mood": "Bluish half-light, cool sheets, a window ajar to the night. All you hear is fabric sliding and two breaths slowly falling into step.",
+     "opener": "Tonight we speak without a word: I listen to you with my fingertips.",
+     "steps": [
+      "Turn off the screens, dim the lights and choose a deliciously soft blanket together.",
+      "Agree on a game: no words, only sighs to say ‘more’ and a resting hand to say ‘pause’.",
+      "Alternate fingertips, the flat of your hand and a barely perceptible brush, varying the rhythm.",
+      "End with a long, still moment, your palm resting in the small of the back, then switch places if you both feel like it."
+     ],
+     "title": "The Silence of Hands"
+    }
+   ],
+   "es": [
+    {
+     "mood": "Una lámpara velada derrama un resplandor dorado sobre la habitación. Un aceite templado perfuma el aire de vainilla y almendra, y una música muy baja deja respirar el silencio.",
+     "opener": "Cierra los ojos, deja que tu espalda me cuente su día, y me tomaré todo el tiempo.",
+     "steps": [
+      "Templa el aceite entre las palmas, extiende una toalla suave y enciende una sola lámpara.",
+      "Pregunta: «¿Cómo lo quieres esta noche: muy lento o casi inmóvil?» y deja que el otro se acomode.",
+      "Empieza con caricias largas y pacientes, desde la parte baja de la espalda hasta los hombros, al ritmo de una respiración profunda.",
+      "Baja aún más el ritmo, haz que cada recorrido dure, y recuerda que un simple «despacio» o «para» basta para cambiarlo todo."
+     ],
+     "title": "Bajo la luz de ámbar"
+    },
+    {
+     "mood": "Penumbra azulada, sábanas frescas, la ventana entreabierta a la noche. Solo se oye la tela que se desliza y dos respiraciones que poco a poco se acompasan.",
+     "opener": "Esta noche nos hablamos sin una palabra: te escucho con la punta de los dedos.",
+     "steps": [
+      "Apagad las pantallas, bajad la luz y elegid juntos una manta bien suave.",
+      "Acordad un juego: ninguna palabra, solo suspiros para decir «más» y una mano posada para decir «pausa».",
+      "Alterna la yema de los dedos, la palma de la mano y el roce apenas perceptible, variando el ritmo.",
+      "Termina con un largo instante inmóvil, la palma en el hueco de la espalda, y cambiad de sitio si os apetece."
+     ],
+     "title": "El silencio de las manos"
+    }
+   ],
+   "fr": [
+    {
+     "mood": "Une lampe voilée jette une lueur dorée sur la chambre. Une huile tiédie parfume l'air de vanille et d'amande, et une musique très basse laisse le silence respirer.",
+     "opener": "Ferme les yeux, laisse ton dos me raconter sa journée, et je prends tout mon temps.",
+     "steps": [
+      "Tiédis l'huile entre tes paumes, étends une serviette douce et allume une seule lampe.",
+      "Demande : « Comment tu le veux, ce soir : très lent ou presque immobile ? » puis laisse l'autre s'installer.",
+      "Commence par de grandes caresses patientes, du bas du dos jusqu'aux épaules, au rythme d'une respiration profonde.",
+      "Ralentis encore, fais durer chaque passage, et rappelle qu'un simple « doucement » ou « stop » suffit à tout changer."
+     ],
+     "title": "Sous la lumière d'ambre"
+    },
+    {
+     "mood": "Pénombre bleutée, draps frais, fenêtre entrouverte sur la nuit. On n'entend que le tissu qui glisse et deux souffles qui s'accordent peu à peu.",
+     "opener": "Ce soir, on se parle sans un mot : je t'écoute du bout des doigts.",
+     "steps": [
+      "Éteignez les écrans, tamisez la lumière et choisissez ensemble une couverture bien moelleuse.",
+      "Convenez d'un jeu : aucun mot, seulement des soupirs pour dire « encore » et une main posée pour dire « pause ».",
+      "Alterne la pulpe des doigts, le plat de la main et l'effleurement à peine perceptible, en variant le rythme.",
+      "Termine par un long instant immobile, la paume posée au creux du dos, puis échangez les places si l'envie vous en dit."
+     ],
+     "title": "Le silence des mains"
+    }
+   ],
+   "it": [
+    {
+     "mood": "Una lampada velata getta un bagliore dorato sulla camera. Un olio appena intiepidito profuma l'aria di vaniglia e mandorla, e una musica sommessa lascia respirare il silenzio.",
+     "opener": "Chiudi gli occhi, lascia che la tua schiena mi racconti la sua giornata, e io mi prendo tutto il tempo.",
+     "steps": [
+      "Intiepidisci l'olio tra i palmi, stendi un asciugamano morbido e accendi una sola lampada.",
+      "Chiedi: «Come lo vuoi, stasera: molto lento o quasi immobile?» poi lascia che l'altro si sistemi.",
+      "Comincia con lunghe carezze pazienti, dalla parte bassa della schiena fino alle spalle, al ritmo di un respiro profondo.",
+      "Rallenta ancora, fai durare ogni passaggio e ricorda che un semplice «piano» o «stop» basta a cambiare tutto."
+     ],
+     "title": "Sotto la luce d'ambra"
+    },
+    {
+     "mood": "Penombra bluastra, lenzuola fresche, la finestra socchiusa sulla notte. Si sente soltanto la stoffa che scivola e due respiri che a poco a poco si accordano.",
+     "opener": "Stasera ci parliamo senza una parola: ti ascolto con la punta delle dita.",
+     "steps": [
+      "Spegnete gli schermi, abbassate la luce e scegliete insieme una coperta morbidissima.",
+      "Stabilite un gioco: nessuna parola, solo sospiri per dire «ancora» e una mano appoggiata per dire «pausa».",
+      "Alterna i polpastrelli, il palmo della mano e lo sfioramento appena percettibile, variando il ritmo.",
+      "Concludi con un lungo istante immobile, il palmo posato nell'incavo della schiena, poi scambiatevi i posti se ne avete voglia."
+     ],
+     "title": "Il silenzio delle mani"
+    }
+   ]
+  },
+  "1": {
+   "de": [
+    {
+     "mood": "Überall Kerzen, ein wandernder Lichtschein an den Wänden, ein Duft nach warmem Wachs und Feigenblüte. Die Zeit verlangsamt sich, es gibt nur noch euch.",
+     "opener": "Im Schein dieser Flammen entdecke ich dich neu, und ich will mir Zeit lassen.",
+     "steps": [
+      "Löscht das große Licht, stellt die Kerzen sicher auf, fern von Stoffen, und lasst die Handys in einem anderen Zimmer.",
+      "Richtet ein einfaches Tablett her: Früchte, Schokolade, zwei Gläser Sprudelwasser oder ein Schluck Wein, ohne Übermaß.",
+      "Setzt euch einander gegenüber und haltet den Blick zehn Atemzüge lang, ohne zu sprechen.",
+      "Sag leise, was du heute Abend am anderen liebst, hör dann auf die Antwort und lasst alles Weitere ohne Eile kommen."
+     ],
+     "title": "Hundert Flammen, ein Blick"
+    },
+    {
+     "mood": "Ein gespanntes Laken, dahinter Kerzen, und eure Silhouetten tanzen auf dem Stoff. Langsame Musik, ein Hauch von Amber: Intimität wird zu einem Spiel aus Licht.",
+     "opener": "Komm, heute Abend sind unsere Schatten uns einen Schritt voraus.",
+     "steps": [
+      "Spannt ein helles Laken vor eine Wand, stellt die Kerzen in angemessenem Abstand auf und prüft, dass sie sicher stehen.",
+      "Abwechselnd zeichnet jeder eine Liebkosung als Schatten, eine langsame Geste, die der andere errät und dann mit den Fingerspitzen nachahmt.",
+      "Rückt nach und nach näher: je kleiner der Abstand, desto langsamer der Rhythmus.",
+      "Blast die Kerzen gemeinsam aus, eine nach der anderen, und genießt das sanfte Dunkel, das sich ausbreitet, mit einem Wort oder einer Umarmung für «stopp» oder «mehr»."
+     ],
+     "title": "Das kleine Schattentheater"
+    }
+   ],
+   "en": [
+    {
+     "mood": "Candles everywhere, a shifting halo on the walls, a scent of warm wax and fig blossom. Time slows; there is only the two of you.",
+     "opener": "In the glow of these flames, I discover you all over again, and I want to take my time.",
+     "steps": [
+      "Turn off the main light, arrange the candles safely, away from fabrics, and leave the phones in another room.",
+      "Prepare a simple tray: fruit, chocolate, two glasses of sparkling water or a little wine, without excess.",
+      "Sit facing each other and hold each other's gaze for ten breaths, without speaking.",
+      "Softly say what you love about the other tonight, then listen to the reply, and let what follows come without rushing."
+     ],
+     "title": "A Hundred Flames, One Gaze"
+    },
+    {
+     "mood": "A stretched sheet, candles set behind it, your silhouettes dancing on the cloth. Slow music, a scent of amber: intimacy becomes a play of light.",
+     "opener": "Come, tonight our shadows are a step ahead of us.",
+     "steps": [
+      "Hang a light-colored sheet in front of a wall, place the candles at a reasonable distance and check that they are stable.",
+      "In turn, each of you sketches a caress in shadow, a slow gesture the other guesses and then mimics with their fingertips.",
+      "Move closer little by little: the smaller the distance, the slower the rhythm.",
+      "Blow out the candles together, one by one, and savor the soft darkness settling in, with a word or a cuddle to say stop or more."
+     ],
+     "title": "The Little Shadow Theatre"
+    }
+   ],
+   "es": [
+    {
+     "mood": "Velas por todas partes, un halo cambiante sobre las paredes, un olor a cera tibia y a flor de higuera. El tiempo se ralentiza, solo existís vosotros.",
+     "opener": "A la luz de estas llamas te redescubro, y quiero tomarme mi tiempo.",
+     "steps": [
+      "Apagad la luz principal, colocad las velas con seguridad, lejos de las telas, y dejad los teléfonos en otra habitación.",
+      "Preparad una bandeja sencilla: fruta, chocolate, dos copas de agua con gas o un poco de vino, sin excesos.",
+      "Sentaos frente a frente y sostened la mirada durante diez respiraciones, sin hablar.",
+      "Dile en voz baja lo que te gusta del otro esta noche, escucha después la respuesta y dejad que lo demás llegue sin prisa."
+     ],
+     "title": "Cien llamas, una sola mirada"
+    },
+    {
+     "mood": "Una sábana tensa, velas colocadas detrás y vuestras siluetas bailando sobre la tela. Una música lenta, un perfume de ámbar: la intimidad se vuelve un juego de luz.",
+     "opener": "Ven, esta noche nuestras sombras van un paso por delante de nosotros.",
+     "steps": [
+      "Colocad una sábana clara frente a una pared, poned las velas a una distancia prudente y comprobad que estén estables.",
+      "Por turnos, cada uno dibuja una caricia en sombra, un gesto lento que el otro adivina y luego imita con la punta de los dedos.",
+      "Acercaos poco a poco: cuanto más se reduce la distancia, más se ralentiza el ritmo.",
+      "Apagad las velas juntos, una a una, y saboread la oscuridad suave que se instala, con una palabra o un abrazo para decir basta o más."
+     ],
+     "title": "El pequeño teatro de sombras"
+    }
+   ],
+   "fr": [
+    {
+     "mood": "Des bougies partout, un halo mouvant sur les murs, une odeur de cire chaude et de fleur de figuier. Le temps ralentit, il n'y a plus que vous.",
+     "opener": "À la lueur de ces flammes, je te redécouvre, et je veux prendre mon temps.",
+     "steps": [
+      "Éteignez la grande lumière, disposez les bougies en sécurité, loin des tissus, et laissez les téléphones dans une autre pièce.",
+      "Préparez un plateau simple : fruits, chocolat, deux verres d'eau pétillante ou un fond de vin, sans excès.",
+      "Asseyez-vous face à face et soutenez le regard le temps de dix respirations, sans parler.",
+      "Dis à voix basse ce que tu aimes chez l'autre ce soir, puis écoute la réponse, et laissez la suite venir sans vous presser."
+     ],
+     "title": "Cent flammes, un seul regard"
+    },
+    {
+     "mood": "Un drap tendu, des bougies posées derrière, et vos silhouettes qui dansent sur le tissu. Une musique lente, un parfum d'ambre : l'intimité devient un jeu de lumière.",
+     "opener": "Viens, ce soir nos ombres ont une longueur d'avance sur nous.",
+     "steps": [
+      "Installez un drap clair devant un mur, placez les bougies à distance raisonnable et vérifiez qu'elles sont stables.",
+      "Chacun à son tour dessine une caresse en ombre, un geste lent que l'autre devine puis imite du bout des doigts.",
+      "Rapprochez-vous peu à peu : plus la distance diminue, plus le rythme ralentit.",
+      "Soufflez les bougies ensemble, une à une, et savourez le noir doux qui s'installe, avec un mot ou un câlin pour dire stop ou encore."
+     ],
+     "title": "Le petit théâtre des ombres"
+    }
+   ],
+   "it": [
+    {
+     "mood": "Candele ovunque, un alone mobile sui muri, un profumo di cera calda e di fiore di fico. Il tempo rallenta, non ci siete che voi.",
+     "opener": "Alla luce di queste fiamme ti riscopro, e voglio prendermi il mio tempo.",
+     "steps": [
+      "Spegnete la luce principale, disponete le candele in sicurezza, lontano dai tessuti, e lasciate i telefoni in un'altra stanza.",
+      "Preparate un vassoio semplice: frutta, cioccolato, due bicchieri di acqua frizzante o un goccio di vino, senza eccedere.",
+      "Sedetevi uno di fronte all'altro e sostenete lo sguardo per dieci respiri, senza parlare.",
+      "Di' a bassa voce ciò che ami dell'altro stasera, poi ascolta la risposta, e lasciate che il resto arrivi senza fretta."
+     ],
+     "title": "Cento fiamme, un solo sguardo"
+    },
+    {
+     "mood": "Un lenzuolo teso, candele posate dietro, e le vostre sagome che danzano sulla stoffa. Una musica lenta, un profumo d'ambra: l'intimità diventa un gioco di luce.",
+     "opener": "Vieni, stasera le nostre ombre sono un passo avanti a noi.",
+     "steps": [
+      "Stendete un lenzuolo chiaro davanti a un muro, mettete le candele a distanza ragionevole e verificate che siano stabili.",
+      "A turno, ognuno disegna una carezza in ombra, un gesto lento che l'altro indovina e poi imita con la punta delle dita.",
+      "Avvicinatevi a poco a poco: più la distanza diminuisce, più il ritmo rallenta.",
+      "Soffiate sulle candele insieme, una a una, e assaporate il buio dolce che scende, con una parola o un abbraccio per dire stop o ancora."
+     ],
+     "title": "Il piccolo teatro delle ombre"
+    }
+   ]
+  },
+  "10": {
+   "de": [
+    {
+     "mood": "Gedämpftes Licht, ein beschlagener Spiegel und lauwarmes Wasser, das auf den Schultern singt. Es duftet nach Lavendel und Milchseife, und die Welt bleibt auf der anderen Seite der Tür.",
+     "opener": "Komm, lass das Wasser den Tag fortspülen, den Rest übernehme ich.",
+     "steps": [
+      "Richtet das Bad her: ein warmes Handtuch, eine kleine, sicher stehende Kerze, ganz leise Musik.",
+      "Steigt gemeinsam hinein und lasst euch einen Moment vom Wasser umhüllen, ohne etwas anderes zu tun.",
+      "Seift euch abwechselnd ein, Nacken, Rücken, Schultern, mit langsamen, aufmerksamen Bewegungen.",
+      "Sagt leise ‚sachte‘ oder ‚mehr‘: Der andere hört zu und passt sich an."
+     ],
+     "title": "Warmer Regen und sanfter Dampf"
+    },
+    {
+     "mood": "Etwas lebhafteres Wasser, helles Licht, das durchs Fenster fällt, ein Duft nach Zitrus und Minze. Die Luft ist frisch, die Stimmung leicht und verspielt.",
+     "opener": "Dieses Wasser gehört uns beiden, lass uns es in Ruhe teilen.",
+     "steps": [
+      "Wählt ein Duschgel mit Zitrusduft und eine Playlist, die euch zum Lächeln bringt.",
+      "Beginnt mit einem Spiel: Einer wäscht dem anderen die Haare, mit geschlossenen Augen, und zählt langsam bis zehn.",
+      "Tauscht die Rollen und nehmt euch Zeit, jede Schulter, jeden Arm sorgfältig abzuspülen.",
+      "Steigt heraus und wickelt einander in ein großes Handtuch, Stirn an Stirn."
+     ],
+     "title": "Morgendlicher Wasserfall zu zweit"
+    }
+   ],
+   "en": [
+    {
+     "mood": "Dim light, a misted mirror and lukewarm water singing on your shoulders. It smells of lavender and milk soap, and the world stays on the other side of the door.",
+     "opener": "Come, let the water carry the day away, I'll take care of the rest.",
+     "steps": [
+      "Prepare the bathroom: a warm towel, a small safe candle, very quiet music.",
+      "Step in together and let the water wrap around you for a moment, doing nothing else.",
+      "Lather each other in turn, the nape, the back, the shoulders, with slow, attentive gestures.",
+      "Say ‘gently’ or ‘more’ in a low voice: the other listens and adjusts."
+     ],
+     "title": "Warm Rain and Soft Steam"
+    },
+    {
+     "mood": "Livelier water, a clear light filtering through the window, a scent of citrus and mint. The air is fresh, the mood light and playful.",
+     "opener": "This water is ours to share, let's take our time.",
+     "steps": [
+      "Choose a citrus-scented shower gel and a playlist that makes you smile.",
+      "Begin with a game: one washes the other's hair, eyes closed, counting slowly to ten.",
+      "Swap roles and take your time rinsing every shoulder, every arm, with a careful touch.",
+      "Step out wrapping each other in one big towel, forehead against forehead."
+     ],
+     "title": "Morning Cascade, Side by Side"
+    }
+   ],
+   "es": [
+    {
+     "mood": "Una luz tenue, un espejo empañado y un agua tibia que canta sobre los hombros. Huele a lavanda y a jabón de leche, y el mundo se queda al otro lado de la puerta.",
+     "opener": "Ven, deja que el agua se lleve el día, yo me encargo del resto.",
+     "steps": [
+      "Preparad el baño: una toalla caliente, una pequeña vela segura, una música muy baja.",
+      "Entrad juntos y dejad que el agua os envuelva un momento, sin hacer nada más.",
+      "Enjabonaos por turnos, la nuca, la espalda, los hombros, con gestos lentos y atentos.",
+      "Decid «despacio» o «más» en voz baja: el otro escucha y se ajusta."
+     ],
+     "title": "Lluvia cálida y vapor suave"
+    },
+    {
+     "mood": "Un agua algo más viva, una luz clara que se filtra por la ventana, un aroma a cítricos y menta. El aire es fresco, el ambiente ligero y risueño.",
+     "opener": "Esta agua es de los dos, tomémonos el tiempo de compartirla.",
+     "steps": [
+      "Elegid un gel con aroma a cítricos y una lista de canciones que os haga sonreír.",
+      "Empezad con un juego: uno lava el pelo del otro, con los ojos cerrados, contando despacio hasta diez.",
+      "Cambiad los papeles y tomaos el tiempo de aclarar cada hombro, cada brazo, con un gesto cuidadoso.",
+      "Salid envolviéndoos el uno al otro en una toalla grande, frente contra frente."
+     ],
+     "title": "Cascada cómplice de la mañana"
+    }
+   ],
+   "fr": [
+    {
+     "mood": "Une lumière tamisée, un miroir embué et une eau tiède qui chante sur les épaules. Ça sent la lavande et le savon au lait, et le monde reste de l'autre côté de la porte.",
+     "opener": "Viens, laisse l'eau emporter la journée, je m'occupe du reste.",
+     "steps": [
+      "Préparez la salle de bains : une serviette chaude, une petite bougie sûre, une musique très basse.",
+      "Entrez ensemble et laissez l'eau vous envelopper un moment sans rien faire d'autre.",
+      "Savonnez-vous à tour de rôle, la nuque, le dos, les épaules, avec des gestes lents et attentifs.",
+      "Dites « doucement » ou « encore » à voix basse : l'autre écoute et ajuste."
+     ],
+     "title": "Pluie chaude et vapeur douce"
+    },
+    {
+     "mood": "Une eau un peu plus vive, une lumière claire qui filtre par la fenêtre, une odeur d'agrume et de menthe. L'air est frais, l'ambiance légère et rieuse.",
+     "opener": "Cette eau est à nous deux, prenons le temps de la partager.",
+     "steps": [
+      "Choisissez un gel parfumé aux agrumes et une playlist qui vous donne le sourire.",
+      "Commencez par un jeu : l'un lave les cheveux de l'autre, les yeux fermés, en comptant lentement jusqu'à dix.",
+      "Échangez les rôles et prenez le temps de rincer chaque épaule, chaque bras, d'un geste appliqué.",
+      "Sortez en vous enroulant l'un l'autre dans une grande serviette, front contre front."
+     ],
+     "title": "Cascade complice du matin"
+    }
+   ],
+   "it": [
+    {
+     "mood": "Una luce soffusa, uno specchio appannato e un'acqua tiepida che canta sulle spalle. Profuma di lavanda e di sapone al latte, e il mondo resta dall'altra parte della porta.",
+     "opener": "Vieni, lascia che l'acqua porti via la giornata, al resto penso io.",
+     "steps": [
+      "Preparate il bagno: un asciugamano caldo, una piccola candela sicura, una musica molto bassa.",
+      "Entrate insieme e lasciate che l'acqua vi avvolga per un momento, senza fare altro.",
+      "Insaponatevi a turno, la nuca, la schiena, le spalle, con gesti lenti e attenti.",
+      "Dite «piano» o «ancora» a voce bassa: l'altro ascolta e si adegua."
+     ],
+     "title": "Pioggia calda e vapore dolce"
+    },
+    {
+     "mood": "Un'acqua un po' più vivace, una luce chiara che filtra dalla finestra, un profumo di agrumi e di menta. L'aria è fresca, l'atmosfera leggera e ridente.",
+     "opener": "Quest'acqua è per noi due, prendiamoci il tempo di condividerla.",
+     "steps": [
+      "Scegliete un docciaschiuma agli agrumi e una playlist che vi faccia sorridere.",
+      "Cominciate con un gioco: uno lava i capelli all'altro, a occhi chiusi, contando lentamente fino a dieci.",
+      "Scambiatevi i ruoli e prendetevi il tempo di sciacquare ogni spalla, ogni braccio, con un gesto accurato.",
+      "Uscite avvolgendovi a vicenda in un grande asciugamano, fronte contro fronte."
+     ],
+     "title": "Cascata complice del mattino"
+    }
+   ]
+  },
+  "11": {
+   "de": [
+    {
+     "mood": "Ein Schlafzimmer in goldenes Licht getaucht, kühle Laken, das Rascheln von Stoff und ein Atem, der langsamer wird. Jede Geste gleicht dem Öffnen eines kostbaren Geschenks.",
+     "opener": "Beweg dich nicht, ich möchte jede Sekunde dieses Augenblicks auskosten.",
+     "steps": [
+      "Stellt euch einander gegenüber, nah genug, um die Wärme des anderen zu spüren.",
+      "Beginnt mit einem einzigen Kleidungsstück: ein Knopf, ein Ärmel, ein Reißverschluss, den Blick in die Augen statt auf die Hände gerichtet.",
+      "Atmet im gleichen Rhythmus, macht zwischen den Gesten eine Pause und fragt: ‚So?‘.",
+      "Haltet an, sobald einer von euch es möchte: Das Warten gehört ebenfalls zum Genuss."
+     ],
+     "title": "Das Schmuckkästchen des Abends"
+    },
+    {
+     "mood": "Ein fast dunkler Raum, der Schein einer Kerze, ein langsames Stück, das jede Bewegung dehnt. Man hört nur die Musik, die Atemzüge und das sanfte Streifen von Stoff.",
+     "opener": "Lass die Musik den Takt bestimmen, ich folge jedem deiner Schweigemomente.",
+     "steps": [
+      "Wählt ein langes Musikstück und legt fest, dass bei jedem großen Ton ein Kleidungsstück fällt.",
+      "Wechselt euch ab: Einer lässt es geschehen, die Arme locker am Körper, während der andere ohne Eile entdeckt.",
+      "Setzt zwischen die Gesten einen leichten Kuss, ein zärtliches Wort oder einfach ein Lächeln.",
+      "Tauscht die Rollen, wenn die Musik wechselt, und vergewissert euch mit einem Blick, dass alles sanft ist."
+     ],
+     "title": "Die angehaltene Zeit"
+    }
+   ],
+   "en": [
+    {
+     "mood": "A bedroom bathed in golden light, cool sheets, the rustle of fabric and breath slowing down. Each gesture feels like unwrapping a precious gift.",
+     "opener": "Don't move, I want to savor every second of this moment.",
+     "steps": [
+      "Stand face to face, close enough to feel each other's warmth.",
+      "Begin with a single garment: a button, a sleeve, a zipper, looking into the eyes rather than at the hands.",
+      "Breathe in the same rhythm, pause between each gesture and ask: ‘like this?’.",
+      "Stop whenever either of you wishes: waiting is part of the pleasure too."
+     ],
+     "title": "The Evening Casket"
+    },
+    {
+     "mood": "A room almost dark, the halo of a candle, a slow piece of music that slows every gesture. All you hear is the music, your breaths and the soft brush of fabric.",
+     "opener": "Let the music decide the tempo, I will follow each of your silences.",
+     "steps": [
+      "Choose a long piece of music and decide that a garment comes off at each big note.",
+      "Take turns: one lets themselves be undressed, arms resting at their sides, while the other explores without hurry.",
+      "Between each gesture, leave a light kiss, a tender word, or simply a smile.",
+      "Swap roles when the music changes, making sure with a glance that everything feels gentle."
+     ],
+     "title": "Suspended Time"
+    }
+   ],
+   "es": [
+    {
+     "mood": "Un dormitorio bañado en luz dorada, sábanas frescas, el susurro de la tela y la respiración que se vuelve lenta. Cada gesto se parece a abrir un regalo precioso.",
+     "opener": "No te muevas, quiero saborear cada segundo de este instante.",
+     "steps": [
+      "Colocaos frente a frente, lo bastante cerca para sentir el calor del otro.",
+      "Empezad por una sola prenda: un botón, una manga, una cremallera, mirando a los ojos más que a las manos.",
+      "Respirad al mismo ritmo, haced una pausa entre cada gesto y preguntad: «¿así?».",
+      "Parad cuando uno de los dos lo desee: la espera también forma parte del placer."
+     ],
+     "title": "El estuche de la noche"
+    },
+    {
+     "mood": "Una habitación casi a oscuras, el halo de una vela, una melodía lenta que ralentiza los gestos. Solo se oyen la música, las respiraciones y el suave roce de la tela.",
+     "opener": "Deja que la música decida el ritmo, yo seguiré cada uno de tus silencios.",
+     "steps": [
+      "Elegid una canción que dure y decidid que una prenda se quita con cada nota grande.",
+      "Alternad: uno se deja hacer, con los brazos a lo largo del cuerpo, mientras el otro explora sin prisa.",
+      "Entre un gesto y otro, dejad un beso ligero, una palabra tierna o simplemente una sonrisa.",
+      "Cambiad los papeles cuando cambie la música, asegurándoos con una mirada de que todo es suave."
+     ],
+     "title": "El tiempo suspendido"
+    }
+   ],
+   "fr": [
+    {
+     "mood": "Une chambre baignée d'une lumière dorée, des draps frais, le bruissement du tissu et le souffle qui ralentit. Chaque geste ressemble à l'ouverture d'un cadeau précieux.",
+     "opener": "Ne bouge pas, je veux savourer chaque seconde de cet instant.",
+     "steps": [
+      "Placez-vous face à face, assez près pour sentir la chaleur de l'autre.",
+      "Commencez par un seul vêtement : un bouton, une manche, une fermeture, en regardant les yeux plutôt que les mains.",
+      "Respirez au même rythme, faites une pause entre chaque geste et demandez : « comme ça ? ».",
+      "Arrêtez-vous quand l'un de vous le souhaite : l'attente fait aussi partie du plaisir."
+     ],
+     "title": "L'écrin du soir"
+    },
+    {
+     "mood": "Une pièce presque sombre, un halo de bougie, un morceau lent qui ralentit les gestes. On n'entend que la musique, les souffles et le doux frôlement du tissu.",
+     "opener": "Laisse la musique décider du tempo, je suivrai chacun de tes silences.",
+     "steps": [
+      "Choisissez un morceau qui dure et décidez qu'un vêtement s'ôte à chaque grande note.",
+      "Alternez : l'un se laisse faire, les bras le long du corps, pendant que l'autre explore sans se presser.",
+      "Entre chaque geste, posez un baiser léger ou un mot tendre, ou simplement un sourire.",
+      "Échangez les rôles quand la musique change, en vous assurant d'un regard que tout est doux."
+     ],
+     "title": "Le temps suspendu"
+    }
+   ],
+   "it": [
+    {
+     "mood": "Una camera immersa in una luce dorata, lenzuola fresche, il fruscio del tessuto e il respiro che rallenta. Ogni gesto somiglia all'apertura di un dono prezioso.",
+     "opener": "Non muoverti, voglio assaporare ogni secondo di questo istante.",
+     "steps": [
+      "Mettetevi uno di fronte all'altra, abbastanza vicini da sentire il calore dell'altro.",
+      "Cominciate da un solo indumento: un bottone, una manica, una cerniera, guardando gli occhi più che le mani.",
+      "Respirate allo stesso ritmo, fate una pausa tra un gesto e l'altro e chiedete: «così?».",
+      "Fermatevi quando uno di voi lo desidera: l'attesa fa parte del piacere."
+     ],
+     "title": "Lo scrigno della sera"
+    },
+    {
+     "mood": "Una stanza quasi buia, un alone di candela, un brano lento che rallenta i gesti. Si sente solo la musica, i respiri e il dolce sfiorare del tessuto.",
+     "opener": "Lascia che sia la musica a decidere il tempo, io seguirò ogni tuo silenzio.",
+     "steps": [
+      "Scegliete un brano che duri e decidete che un indumento si toglie a ogni nota più grande.",
+      "Alternatevi: uno si lascia fare, le braccia lungo il corpo, mentre l'altro esplora senza fretta.",
+      "Tra un gesto e l'altro, lasciate un bacio leggero, una parola tenera, o semplicemente un sorriso.",
+      "Scambiatevi i ruoli quando la musica cambia, assicurandovi con uno sguardo che tutto sia dolce."
+     ],
+     "title": "Il tempo sospeso"
+    }
+   ]
+  },
+  "12": {
+   "de": [
+    {
+     "mood": "Durch die Fensterläden fällt goldenes Licht und gleitet über die Laken. Weit entfernt erwacht die Straße, und der Duft von Kaffee liegt schon in der Luft.",
+     "opener": "Pst... es eilt nicht, der Sonntag gehört uns.",
+     "steps": [
+      "Bereite am Vorabend ein einfaches Tablett vor: Kaffee, Obst, etwas Warmes zum Teilen.",
+      "Weck den anderen ohne ein Wort, mit einer leichten Berührung an der Schulter oder im Nacken.",
+      "Lass die Stille sich ausbreiten und atmet im gleichen Rhythmus, Stirn an Stirn, ohne etwas zu überstürzen.",
+      "Teilt das Tablett im Bett, füttert einander langsam und seht euch dabei an."
+     ],
+     "title": "Sonne auf der Haut"
+    },
+    {
+     "mood": "Eine Playlist ganz leise, Klaviertöne, die aufsteigen wie das Licht. Die Laken sind warm, und das Zimmer duftet nach frischer Wäsche und nach noch schlafender Haut.",
+     "opener": "Öffne ganz langsam die Augen... ich wollte dich genau so wecken.",
+     "steps": [
+      "Wähle eine ganz sanfte Musik, die flüsternd beginnt, fast wie ein Murmeln.",
+      "Nähere dich lautlos und zeichne mit den Fingerspitzen lange Linien über den Rücken, vom Nacken bis zum unteren Rücken.",
+      "Frag leise, ob es angenehm ist, und passe die Langsamkeit der Antwort an: Ein « sanfter » genügt, um alles zu verändern.",
+      "Endet aneinandergeschmiegt, ohne Ziel, nur um diesen schwebenden Moment zu genießen."
+     ],
+     "title": "Erwachen mit sanfter Musik"
+    }
+   ],
+   "en": [
+    {
+     "mood": "The shutters let in a golden light that slips across the sheets. Far off, the street is waking up, and the scent of coffee already drifts through the air.",
+     "opener": "Shh... there's no rush, Sunday belongs to us.",
+     "steps": [
+      "The night before, prepare a simple tray: coffee, fruit, something warm to share.",
+      "Wake the other without a word, with a feather-light touch on the shoulder or in the hollow of the neck.",
+      "Let the silence settle and breathe in the same rhythm, forehead to forehead, rushing nothing.",
+      "Share the tray in bed, feeding each other slowly, eyes on one another."
+     ],
+     "title": "Sun on the Skin"
+    },
+    {
+     "mood": "A playlist turned very low, piano notes rising like the light. The sheets are warm, and the room smells of clean linen and skin still half asleep.",
+     "opener": "Open your eyes very slowly... I wanted to wake you like this.",
+     "steps": [
+      "Choose very soft music that begins in a whisper, like a murmur.",
+      "Come close without a sound and trace long lines with your fingertips down the back, from the nape to the base of the spine.",
+      "Ask softly if it feels good and adjust the slowness to the answer: a ‘gently’ is enough to change everything.",
+      "End curled up against each other, with no goal, simply savouring this suspended moment."
+     ],
+     "title": "Waking to Soft Music"
+    }
+   ],
+   "es": [
+    {
+     "mood": "Las contraventanas dejan pasar una luz dorada que se desliza sobre las sábanas. A lo lejos, la calle despierta, y el aroma del café ya flota en el aire.",
+     "opener": "Chis... no hay prisa, el domingo es nuestro.",
+     "steps": [
+      "La víspera, prepara una bandeja sencilla: café, fruta, algo tibio para compartir.",
+      "Despierta al otro sin una palabra, con un roce ligero en el hombro o en el hueco de la nuca.",
+      "Deja que el silencio se instale y respirad al mismo ritmo, frente contra frente, sin apresurar nada.",
+      "Compartid la bandeja en la cama, dándoos de comer el uno al otro, despacio, mirándoos."
+     ],
+     "title": "El sol sobre la piel"
+    },
+    {
+     "mood": "Una lista de reproducción muy bajita, notas de piano que suben como la luz. Las sábanas están tibias, y la habitación huele a ropa limpia y a piel aún dormida.",
+     "opener": "Abre los ojos muy despacio... tenía ganas de despertarte así.",
+     "steps": [
+      "Elige una música muy suave que empiece en voz baja, como un murmullo.",
+      "Acércate sin hacer ruido y dibuja con la yema de los dedos largas líneas en la espalda, desde la nuca hasta la cintura.",
+      "Pregunta en un susurro si es agradable y ajusta la lentitud según la respuesta: un « despacio » basta para cambiarlo todo.",
+      "Terminad abrazados, sin ningún objetivo, solo para saborear este momento suspendido."
+     ],
+     "title": "Despertar con música suave"
+    }
+   ],
+   "fr": [
+    {
+     "mood": "Les volets laissent filtrer une lumière dorée qui glisse sur les draps. On entend la rue qui s'éveille au loin, et l'odeur du café flotte déjà dans l'air.",
+     "opener": "Chut... rien ne presse, le dimanche nous appartient.",
+     "steps": [
+      "La veille, prévois un plateau simple : café, fruits, quelque chose de tiède à partager.",
+      "Réveille l'autre sans un mot, d'un effleurement léger sur l'épaule ou dans le creux de la nuque.",
+      "Laisse le silence s'installer et respirez au même rythme, front contre front, sans rien presser.",
+      "Partagez le plateau au lit, en vous nourrissant l'un l'autre, lentement, en vous regardant."
+     ],
+     "title": "Le soleil sur la peau"
+    },
+    {
+     "mood": "Une playlist très basse, des notes de piano qui montent comme la lumière. Les draps sont chauds, la chambre sent le linge propre et la peau encore endormie.",
+     "opener": "Ouvre les yeux tout doucement... j'avais envie de te réveiller comme ça.",
+     "steps": [
+      "Programme une musique très douce qui démarre à voix basse, comme un murmure.",
+      "Approche-toi sans bruit et dessine du bout des doigts de longues lignes sur le dos, de la nuque jusqu'aux reins.",
+      "Demande tout bas si c'est agréable et ajuste la lenteur selon la réponse : un « doucement » suffit à tout changer.",
+      "Terminez blottis l'un contre l'autre, sans objectif, juste pour savourer ce moment suspendu."
+     ],
+     "title": "Réveil en musique douce"
+    }
+   ],
+   "it": [
+    {
+     "mood": "Le persiane lasciano filtrare una luce dorata che scivola sulle lenzuola. In lontananza la strada si risveglia, e il profumo del caffè aleggia già nell'aria.",
+     "opener": "Shh... niente fretta, la domenica è tutta nostra.",
+     "steps": [
+      "La sera prima, prepara un vassoio semplice: caffè, frutta, qualcosa di tiepido da condividere.",
+      "Sveglia l'altro senza una parola, con un sfioramento leggero sulla spalla o nell'incavo del collo.",
+      "Lascia che il silenzio si posi e respirate allo stesso ritmo, fronte contro fronte, senza fretta.",
+      "Dividete il vassoio a letto, imboccandovi a vicenda, lentamente, guardandovi negli occhi."
+     ],
+     "title": "Il sole sulla pelle"
+    },
+    {
+     "mood": "Una playlist a volume bassissimo, note di pianoforte che salgono come la luce. Le lenzuola sono calde, la stanza sa di bucato pulito e di pelle ancora assopita.",
+     "opener": "Apri gli occhi piano piano... avevo voglia di svegliarti così.",
+     "steps": [
+      "Scegli una musica molto dolce che parta sottovoce, come un mormorio.",
+      "Avvicinati senza far rumore e disegna con la punta delle dita lunghe linee sulla schiena, dalla nuca fino ai reni.",
+      "Chiedi piano se ti piace e regola la lentezza in base alla risposta: un « piano » basta a cambiare tutto.",
+      "Finite abbracciati l'uno all'altra, senza uno scopo, solo per assaporare questo momento sospeso."
+     ],
+     "title": "Risveglio con musica dolce"
+    }
+   ]
+  },
+  "13": {
+   "de": [
+    {
+     "mood": "Das Wohnzimmer liegt in bernsteinfarbenem Halbdunkel, ein paar Kerzen zittern auf den Möbeln. Eine langsame Melodie umhüllt den Raum, und eure Schritte werden fast lautlos.",
+     "opener": "Schenkst du mir diesen Tanz... nur einen, und vielleicht noch einen.",
+     "steps": [
+      "Schiebe das Sofa ein Stück beiseite, dimme das Licht und wähle ein Lied, das ihr beide liebt.",
+      "Reich deine Hand mit einer kleinen Verbeugung, wie bei einer Einladung, die man nicht ausschlägt.",
+      "Tanzt Wange an Wange und lasst euch vom Atem des anderen führen statt von der Musik.",
+      "Wenn das Lied endet, bleibt noch ein paar Sekunden regungslos stehen, ohne die Hand loszulassen."
+     ],
+     "title": "Langsamer Tanz im Kerzenschein"
+    },
+    {
+     "mood": "Das Licht des späten Nachmittags fällt durch die Vorhänge. Die Musik kommt von einer alten, leise knisternden Schallplatte, und das warme Parkett unter nackten Füßen verleiht allem den Hauch einer Erinnerung.",
+     "opener": "Schließ die Augen... lass mich dich führen, wohin ich will, ganz sanft.",
+     "steps": [
+      "Zieht Schuhe und Socken aus, schaltet die Bildschirme ab und lasst die Welt draußen.",
+      "Leg die Hände auf die Hüften oder um den Nacken, ganz nach Lust, und lass die Körper sich in ihrem eigenen Tempo näherkommen.",
+      "Schließt kurz die Augen und lauscht dem Herzschlag, dem Atem, dem Rascheln der Stoffe.",
+      "Flüstere zwischen zwei Takten ein Kompliment ins Ohr und lass dann die Stille antworten."
+     ],
+     "title": "Barfuß auf dem Parkett"
+    }
+   ],
+   "en": [
+    {
+     "mood": "The living room is steeped in amber half-light, a few candles trembling on the furniture. A slow melody wraps around the room, and your steps grow almost silent.",
+     "opener": "Grant me this dance... just one, and perhaps another.",
+     "steps": [
+      "Push the sofa back a little, dim the lights and choose a song you both love.",
+      "Offer your hand with a small bow, like an invitation no one could refuse.",
+      "Dance cheek to cheek, letting yourselves be guided by each other's breath rather than by the music.",
+      "When the song ends, stay still a few seconds longer, without letting go of the hand."
+     ],
+     "title": "Slow Dance by Candlelight"
+    },
+    {
+     "mood": "Late-afternoon light slips through the curtains. The music is an old, slightly crackling record, and the warm floorboards beneath bare feet give everything the air of a memory.",
+     "opener": "Close your eyes... let me lead you wherever I wish, very gently.",
+     "steps": [
+      "Take off shoes and socks, switch off the screens, leave the world outside.",
+      "Place your hands on the hips or around the neck, as you wish, and let your bodies draw closer at their own pace.",
+      "Close your eyes for a moment and listen to the heartbeat, the breathing, the rustle of fabric.",
+      "Slip a compliment into an ear between two measures, then let the silence answer."
+     ],
+     "title": "Barefoot on the Wooden Floor"
+    }
+   ],
+   "es": [
+    {
+     "mood": "El salón está sumido en una penumbra ámbar, y unas cuantas velas tiemblan sobre los muebles. Una melodía lenta envuelve la estancia, y vuestros pasos se vuelven casi silenciosos.",
+     "opener": "Concédeme este baile... solo uno, y quizá otro más.",
+     "steps": [
+      "Aparta un poco el sofá, baja las luces y elige una canción que os guste a los dos.",
+      "Tiende la mano con una pequeña reverencia, como en una invitación que no se rechaza.",
+      "Bailad mejilla con mejilla, dejándoos guiar por el aliento del otro más que por la música.",
+      "Cuando termine la canción, quedaos inmóviles unos segundos más, sin soltar la mano."
+     ],
+     "title": "Baile lento a la luz de las velas"
+    },
+    {
+     "mood": "Una luz de final de tarde atraviesa las cortinas. La música es un viejo disco algo crepitante, y el parqué tibio bajo los pies descalzos da a todo un aire de recuerdo.",
+     "opener": "Cierra los ojos... déjame llevarte adonde yo quiera, muy despacio.",
+     "steps": [
+      "Quitaos los zapatos y los calcetines, apagad las pantallas, dejad el mundo fuera.",
+      "Apoya las manos en las caderas o alrededor del cuello, según te apetezca, y deja que los cuerpos se acerquen a su ritmo.",
+      "Cerrad los ojos un instante y escuchad el latido, la respiración, el roce de las telas.",
+      "Deslice un cumplido al oído entre dos compases y deja que el silencio responda."
+     ],
+     "title": "Descalzos sobre el parqué"
+    }
+   ],
+   "fr": [
+    {
+     "mood": "Le salon est plongé dans une pénombre ambrée, quelques bougies tremblent sur les meubles. Une mélodie lente enveloppe la pièce, et vos pas se font presque silencieux.",
+     "opener": "Accorde-moi cette danse... juste une, et peut-être une autre.",
+     "steps": [
+      "Pousse un peu le canapé, baisse les lumières et choisis une chanson que vous aimez tous les deux.",
+      "Tends la main avec une petite révérence, comme pour une invitation que l'on ne refuse pas.",
+      "Dansez joue contre joue, en vous laissant guider par le souffle de l'autre plutôt que par la musique.",
+      "Quand la chanson s'achève, restez immobiles quelques secondes de plus, sans lâcher la main."
+     ],
+     "title": "Slow à la lueur des bougies"
+    },
+    {
+     "mood": "Une lumière de fin de journée traverse les rideaux. La musique est un vieux disque un peu grésillant, et le parquet tiède sous les pieds nus donne à tout un air de souvenir.",
+     "opener": "Ferme les yeux... laisse-moi te mener où je veux, tout doucement.",
+     "steps": [
+      "Retirez chaussures et chaussettes, éteignez les écrans, laissez le monde dehors.",
+      "Posez les mains sur les hanches ou autour du cou, selon l'envie, et laissez les corps se rapprocher à leur rythme.",
+      "Fermez les yeux un instant et écoutez le battement, la respiration, le froissement des tissus.",
+      "Glisse un compliment à l'oreille entre deux mesures, puis laisse le silence répondre."
+     ],
+     "title": "Pieds nus sur le parquet"
+    }
+   ],
+   "it": [
+    {
+     "mood": "Il salotto è immerso in una penombra ambrata, qualche candela trema sui mobili. Una melodia lenta avvolge la stanza, e i vostri passi si fanno quasi silenziosi.",
+     "opener": "Concedimi questo ballo... solo uno, e forse un altro.",
+     "steps": [
+      "Sposta un poco il divano, abbassa le luci e scegli una canzone che amate entrambi.",
+      "Tendi la mano con un piccolo inchino, come per un invito a cui non si può dire di no.",
+      "Ballate guancia contro guancia, lasciandovi guidare dal respiro dell'altro più che dalla musica.",
+      "Quando la canzone finisce, restate immobili ancora qualche secondo, senza lasciare la mano."
+     ],
+     "title": "Lento al lume delle candele"
+    },
+    {
+     "mood": "Una luce di fine giornata attraversa le tende. La musica è un vecchio disco un po' gracchiante, e il parquet tiepido sotto i piedi nudi dà a tutto un'aria di ricordo.",
+     "opener": "Chiudi gli occhi... lasciati condurre dove voglio io, piano piano.",
+     "steps": [
+      "Togliete scarpe e calze, spegnete gli schermi, lasciate il mondo fuori.",
+      "Posa le mani sui fianchi o intorno al collo, come preferisci, e lascia che i corpi si avvicinino al loro ritmo.",
+      "Chiudete gli occhi un istante e ascoltate il battito, il respiro, il fruscio dei tessuti.",
+      "Lascia scivolare un complimento all'orecchio tra due battute, poi lascia che sia il silenzio a rispondere."
+     ],
+     "title": "A piedi nudi sul parquet"
+    }
+   ]
+  },
+  "14": {
+   "de": [
+    {
+     "mood": "Eine Pause im Tag, ein Display, das aufleuchtet, und ein Lächeln, das ohne Vorwarnung entsteht. Die Nachricht kommt wie ein dezenter Duft, ein Schauer, den man für den Abend aufbewahrt.",
+     "opener": "Heute Abend brauche ich keine Worte... die wichtigsten hast du schon gelesen.",
+     "steps": [
+      "Such dir einen ruhigen Moment im Tagesverlauf, wenn der andere vermutlich Zeit zum Lesen hat.",
+      "Schreib ein paar andeutungsvolle Worte: eine Erinnerung, ein Versprechen, ein Bild vom heutigen Abend, ohne je alles zu verraten.",
+      "Lass das Warten seine Arbeit tun: keine Nachfrage, nur die Freude zu wissen, dass der andere an dich denkt.",
+      "Wenn der Abend kommt, empfange die Antwort mit einem Blick, der viel sagt, ohne ein Wort über die Nachricht."
+     ],
+     "title": "Der duftende Zettel"
+    },
+    {
+     "mood": "Den ganzen Tag über fallen kurze Nachrichten wie Blütenblätter. Jede ist ein Hinweis, eine Einladung, und die Ungeduld wächst sanft, zwischen zwei Verpflichtungen.",
+     "opener": "Na... welche meiner Nachrichten hat dich am meisten zum Lächeln gebracht?",
+     "steps": [
+      "Vereinbart gemeinsam, dass euch dieses kleine Spiel des Wartens gefällt und dass jeder jederzeit « Pause » sagen kann.",
+      "Schick drei Nachrichten mit Abstand: die erste zärtlich, die zweite verschmitzt, die letzte geheimnisvoller.",
+      "Antworte mit derselben Eleganz und füge eine Prise Humor oder ein verhülltes Versprechen hinzu.",
+      "Wenn ihr euch wiedersehr, lasst zuerst ein verschwörerisches Schweigen entstehen, bevor das erste Wort fällt."
+     ],
+     "title": "Kleine Hinweise bis zum Abend"
+    }
+   ],
+   "en": [
+    {
+     "mood": "A pause in the day, a screen lighting up and a smile that blooms without warning. The message arrives like a discreet perfume, a shiver kept for the evening.",
+     "opener": "Tonight I won't need words... you've already read the most important ones.",
+     "steps": [
+      "Pick a quiet moment in the day, when the other is probably free to read you.",
+      "Write a few suggestive words: a memory, a promise, an image of tonight, never telling everything.",
+      "Let the waiting do its work: no follow-up, just the pleasure of knowing the other is thinking of you.",
+      "When evening comes, welcome the reply with a look that says a great deal, without a word about the message."
+     ],
+     "title": "The Perfumed Note"
+    },
+    {
+     "mood": "All through the day, brief messages fall like petals. Each one is a clue, an invitation, and impatience rises softly, between two obligations.",
+     "opener": "So... which of my messages made you smile the most?",
+     "steps": [
+      "Agree together that you would enjoy this little game of waiting, and that either of you can say ‘pause’ at any moment.",
+      "Send three messages spaced apart: the first tender, the second mischievous, the last more mysterious.",
+      "Reply with the same elegance, adding a touch of humour or a veiled promise.",
+      "When you meet again, let a knowing silence settle before the first word."
+     ],
+     "title": "Little Clues Until Evening"
+    }
+   ],
+   "es": [
+    {
+     "mood": "Una pausa en el día, una pantalla que se ilumina y una sonrisa que nace sin avisar. El mensaje llega como un perfume discreto, un escalofrío que se guarda para la noche.",
+     "opener": "Esta noche no necesitaré palabras... ya has leído las más importantes.",
+     "steps": [
+      "Elige un momento tranquilo del día, cuando el otro probablemente pueda leerte.",
+      "Escribe unas palabras sugerentes: un recuerdo, una promesa, una imagen de esta noche, sin decirlo nunca todo.",
+      "Deja que la espera haga su trabajo: sin insistir, solo el placer de saber que el otro piensa en ti.",
+      "Al caer la noche, recibe su respuesta con una mirada que lo dice todo, sin una palabra sobre el mensaje."
+     ],
+     "title": "La nota perfumada"
+    },
+    {
+     "mood": "A lo largo del día, mensajes breves caen como pétalos. Cada uno es una pista, una invitación, y la impaciencia crece despacio, entre una obligación y otra.",
+     "opener": "Bueno... ¿cuál de mis mensajes te hizo sonreír más?",
+     "steps": [
+      "Acordad juntos que os gustaría este pequeño juego de espera, y que cualquiera de los dos puede decir « pausa » en cualquier momento.",
+      "Envía tres mensajes espaciados: el primero tierno, el segundo travieso, el último más misterioso.",
+      "Responde con la misma elegancia, añadiendo un toque de humor o una promesa velada.",
+      "Al reencontraros, dejad que se instale un silencio cómplice antes de la primera palabra."
+     ],
+     "title": "Pequeñas pistas hasta la noche"
+    }
+   ],
+   "fr": [
+    {
+     "mood": "Une pause dans la journée, un écran qui s'illumine et un sourire qui naît sans prévenir. Le message arrive comme un parfum discret, un frisson qu'on garde pour le soir.",
+     "opener": "Ce soir, je n'aurai pas besoin de mots... tu as déjà lu les plus importants.",
+     "steps": [
+      "Choisis un moment calme de la journée, quand l'autre est sans doute disponible pour te lire.",
+      "Écris quelques mots suggestifs : un souvenir, une promesse, une image de ce soir, sans jamais tout dire.",
+      "Laisse l'attente faire son travail : pas de relance, juste le plaisir de savoir que l'autre y pense.",
+      "Le soir venu, accueille sa réponse d'un regard qui en dit long, sans un mot sur le message."
+     ],
+     "title": "Le billet parfumé"
+    },
+    {
+     "mood": "Tout au long de la journée, des messages brefs tombent comme des pétales. Chacun est un indice, une invitation, et l'impatience monte doucement, entre deux obligations.",
+     "opener": "Alors... lequel de mes messages t'a fait le plus sourire ?",
+     "steps": [
+      "Convenez ensemble que vous aimeriez ce petit jeu d'attente, et que chacun peut dire « pause » à tout moment.",
+      "Envoie trois messages espacés : le premier tendre, le deuxième malicieux, le dernier plus mystérieux.",
+      "Réponds avec la même élégance, en ajoutant une touche d'humour ou une promesse voilée.",
+      "En vous retrouvant, laissez un silence complice s'installer avant la première parole."
+     ],
+     "title": "Petits indices jusqu'au soir"
+    }
+   ],
+   "it": [
+    {
+     "mood": "Una pausa nella giornata, uno schermo che si illumina e un sorriso che nasce senza preavviso. Il messaggio arriva come un profumo discreto, un brivido che si conserva per la sera.",
+     "opener": "Stasera non avrò bisogno di parole... hai già letto le più importanti.",
+     "steps": [
+      "Scegli un momento calmo della giornata, quando l'altro è probabilmente libero di leggerti.",
+      "Scrivi qualche parola suggestiva: un ricordo, una promessa, un'immagine di stasera, senza mai dire tutto.",
+      "Lascia che l'attesa faccia il suo lavoro: nessun sollecito, solo il piacere di sapere che l'altro ci pensa.",
+      "Quando arriva la sera, accogli la risposta con uno sguardo eloquente, senza dire una parola sul messaggio."
+     ],
+     "title": "Il biglietto profumato"
+    },
+    {
+     "mood": "Per tutta la giornata, brevi messaggi cadono come petali. Ognuno è un indizio, un invito, e l'impazienza cresce piano, tra un impegno e l'altro.",
+     "opener": "Allora... quale dei miei messaggi ti ha fatto sorridere di più?",
+     "steps": [
+      "Mettetevi d'accordo sul fatto che questo piccolo gioco dell'attesa vi piace, e che ciascuno può dire « pausa » in qualsiasi momento.",
+      "Invia tre messaggi distanziati: il primo tenero, il secondo malizioso, l'ultimo più misterioso.",
+      "Rispondi con la stessa eleganza, aggiungendo un tocco di umorismo o una promessa velata.",
+      "Quando vi ritrovate, lasciate che un silenzio complice si insinui prima della prima parola."
+     ],
+     "title": "Piccoli indizi fino a sera"
+    }
+   ]
+  },
+  "15": {
+   "de": [
+    {
+     "mood": "Eine einzelne Kerze, weit vom Bett entfernt, zeichnet goldene Schatten. Das leise Rascheln der Laken, ein Duft nach Vanille und warmer Haut.",
+     "opener": "Schließ die Augen, such nichts... lass mich dich auf eine Reise mitnehmen.",
+     "steps": [
+      "Bereite einen warmen Raum vor, ein sanftes Öl oder eine zarte Creme und ein Seidentuch.",
+      "Verbinde dem anderen mit dem Tuch die Augen, nachdem du gefragt hast: « Magst du? »",
+      "Streife mit den Fingerspitzen ganz langsam über die Haut, eine Stelle nach der anderen: Nacken, Handgelenke, Armbeuge. Lass zwischen zwei Berührungen lange Stille.",
+      "Tauscht die Rollen. Ein Wort genügt, um langsamer zu werden oder aufzuhören: « langsam » oder « stopp »."
+     ],
+     "title": "Samtene Dunkelheit"
+    },
+    {
+     "mood": "Gedämpftes Licht, instrumentale Musik, kaum hörbar. Die Luft duftet nach frischer Wäsche und lauwarmem Tee.",
+     "opener": "Ich zeichne dir eine Karte, und du sagst mir, wohin sie mich führen soll.",
+     "steps": [
+      "Setzt euch bequem und ohne Eile einander gegenüber.",
+      "Wer empfängt, schließt die Augen, der andere wählt drei Materialien: eine Feder, einen Stoff, die bloße Handfläche.",
+      "Zeichne einen langsamen Weg auf die Haut und frag dann leise: « Und hier, wie ist das? »",
+      "Atme im Rhythmus des anderen, dann wechselt. Beendet es mit einer langen Umarmung, ohne zu sprechen."
+     ],
+     "title": "Kartografie der Fingerspitzen"
+    }
+   ],
+   "en": [
+    {
+     "mood": "A single candle, far from the bed, draws golden shadows. The soft rustle of sheets, a scent of vanilla and warm skin.",
+     "opener": "Close your eyes, don't look for anything... let me take you on a journey.",
+     "steps": [
+      "Prepare a warm room, a gentle oil or cream, a silk scarf.",
+      "Cover your partner's eyes with the scarf, after asking: « Is that okay? »",
+      "Trace your fingertips very slowly, one area at a time: nape, wrists, the crook of the elbow. Leave long silences between each touch.",
+      "Swap roles. One word is enough to slow down or stop: « slowly » or « stop »."
+     ],
+     "title": "Velvet Darkness"
+    },
+    {
+     "mood": "Soft, dim light, instrumental music barely audible. The air smells of clean linen and warm tea.",
+     "opener": "I'm going to draw you a map, and you'll tell me where you want it to lead me.",
+     "steps": [
+      "Settle face to face, comfortably, without hurry.",
+      "The one receiving closes their eyes, the other chooses three textures: a feather, a piece of fabric, a simple palm.",
+      "Draw a slow path on the skin, then ask in a low voice: « How does that feel? »",
+      "Breathe in rhythm with the other, then switch. Finish with a long cuddle, without speaking."
+     ],
+     "title": "Fingertip Cartography"
+    }
+   ],
+   "es": [
+    {
+     "mood": "Una única vela, lejos de la cama, dibuja sombras doradas. El roce leve de las sábanas, un olor a vainilla y a piel tibia.",
+     "opener": "Cierra los ojos, no busques nada... déjame llevarte de viaje.",
+     "steps": [
+      "Prepara una habitación cálida, un aceite o una crema suave, un pañuelo de seda.",
+      "Cubre los ojos del otro con el pañuelo, después de preguntar: « ¿Te apetece? »",
+      "Roza con la yema de los dedos, muy despacio, una zona cada vez: nuca, muñecas, el hueco del codo. Deja largos silencios entre un gesto y otro.",
+      "Cambiad de papel. Una palabra basta para ir más despacio o parar: « despacio » o « stop »."
+     ],
+     "title": "La oscuridad de terciopelo"
+    },
+    {
+     "mood": "Una luz tenue, una música instrumental apenas audible. El aire huele a ropa limpia y a té tibio.",
+     "opener": "Voy a dibujarte un mapa, y tú me dirás adónde quieres que me lleve.",
+     "steps": [
+      "Sentaos frente a frente, cómodos, sin prisa.",
+      "Quien recibe cierra los ojos, el otro elige tres texturas: una pluma, una tela, la palma de la mano.",
+      "Dibuja un camino lento sobre la piel y pregunta en voz baja: « ¿Y aquí, cómo es? »",
+      "Respira al ritmo del otro y luego cambiad. Terminad con un largo abrazo, sin hablar."
+     ],
+     "title": "Cartografía a flor de dedos"
+    }
+   ],
+   "fr": [
+    {
+     "mood": "Une seule bougie, loin du lit, qui dessine des ombres dorées. Le bruit léger des draps, une odeur de vanille et de peau tiède.",
+     "opener": "Ferme les yeux, ne cherche rien... laisse-moi te faire voyager.",
+     "steps": [
+      "Prépare une pièce chaude, une huile ou une crème douce, un foulard en soie.",
+      "Ferme les yeux de l'autre avec le foulard, après avoir demandé : « Tu veux bien ? »",
+      "Effleure du bout des doigts, très lentement, une zone à la fois : nuque, poignets, creux du coude. Laisse de longs silences entre deux gestes.",
+      "Échangez les rôles. Un mot suffit pour ralentir ou arrêter : « doucement » ou « stop »."
+     ],
+     "title": "Le noir en velours"
+    },
+    {
+     "mood": "Une lumière tamisée, une musique instrumentale à peine audible. L'air sent le linge propre et le thé tiède.",
+     "opener": "Je vais te dessiner une carte, et tu me diras où tu veux qu'elle me mène.",
+     "steps": [
+      "Installez-vous face à face, confortablement, sans hâte.",
+      "Celui qui reçoit ferme les yeux, l'autre choisit trois matières : plume, tissu, simple paume.",
+      "Dessine un chemin lent sur la peau, puis demande à voix basse : « Là, c'est comment ? »",
+      "Respire au rythme de l'autre, puis inversez. Terminez par un long câlin, sans parler."
+     ],
+     "title": "Cartographie du bout des doigts"
+    }
+   ],
+   "it": [
+    {
+     "mood": "Una sola candela, lontana dal letto, disegna ombre dorate. Il lieve fruscio delle lenzuola, un profumo di vaniglia e di pelle tiepida.",
+     "opener": "Chiudi gli occhi, non cercare nulla... lasciati portare in viaggio da me.",
+     "steps": [
+      "Prepara una stanza calda, un olio o una crema delicata, un foulard di seta.",
+      "Benda gli occhi dell'altro con il foulard, dopo aver chiesto: « Ti va? »",
+      "Sfiora con la punta delle dita, molto lentamente, una zona alla volta: nuca, polsi, incavo del gomito. Lascia lunghi silenzi tra un gesto e l'altro.",
+      "Scambiatevi i ruoli. Basta una parola per rallentare o fermarsi: « piano » o « stop »."
+     ],
+     "title": "Il buio di velluto"
+    },
+    {
+     "mood": "Una luce soffusa, una musica strumentale appena udibile. L'aria sa di bucato pulito e di tè tiepido.",
+     "opener": "Ti disegnerò una mappa, e tu mi dirai dove vuoi che mi conduca.",
+     "steps": [
+      "Mettetevi uno di fronte all'altro, comodi, senza fretta.",
+      "Chi riceve chiude gli occhi, l'altro sceglie tre materiali: una piuma, un tessuto, il semplice palmo della mano.",
+      "Disegna un percorso lento sulla pelle, poi chiedi a bassa voce: « Qui, com'è? »",
+      "Respira al ritmo dell'altro, poi invertite. Concludete con un lungo abbraccio, senza parlare."
+     ],
+     "title": "Cartografia con la punta delle dita"
+    }
+   ]
+  },
+  "16": {
+   "de": [
+    {
+     "mood": "Die Handys schlafen in einer Schublade. Der Raum ist in Kerzenlicht getaucht, es duftet nach warmem Holz, und die Nacht atmet ruhig.",
+     "opener": "Heute Abend kann die Welt warten. Ich will nur dich.",
+     "steps": [
+      "Schaltet gemeinsam die Bildschirme aus und legt sie außer Reichweite, als kleines Ritual.",
+      "Richtet eine kuschelige Ecke her: Decke, Kissen, etwas Köstliches zum Teilen.",
+      "Nehmt euch Zeit, euch anzusehen und euch eine Erinnerung zu erzählen, bei der ihr noch immer eine Gänsehaut bekommt.",
+      "Lasst den Abend in zärtliche Gesten hinübergleiten, ohne Ziel, in eurem Tempo."
+     ],
+     "title": "Die Welt auf leise"
+    },
+    {
+     "mood": "Orangefarbenes Licht, eine alte Schallplatte oder das Knistern einer Kerze. Die Stille wird zur Einladung.",
+     "opener": "Zieh einen Wunsch... ich verspreche, ihn unvergesslich zu machen.",
+     "steps": [
+      "Legt die Bildschirme in eine Schachtel und schließt den Deckel mit einer verschworenen Geste.",
+      "Schreibt jeder auf einen Zettel einen sanften Wunsch für den Abend: eine Massage, einen langsamen Tanz, eine Lesung mit lauter Stimme.",
+      "Zieht abwechselnd einen Zettel und erlebt ihn ohne Eile.",
+      "Endet eng umschlungen und zählt gemeinsam drei Dinge auf, die ihr heute Abend geliebt habt."
+     ],
+     "title": "Ein Abend zu zweit, Stimme an Stimme"
+    }
+   ],
+   "en": [
+    {
+     "mood": "The phones sleep in a drawer. The room is bathed in candlelight, with a scent of warm wood and the calm breath of the night.",
+     "opener": "Tonight, the world can wait. I just want you.",
+     "steps": [
+      "Turn off the screens together and put them out of reach, like a little ritual.",
+      "Prepare a cozy corner: a blanket, cushions, something delicious to share.",
+      "Take the time to look at each other, to share a memory that still makes you shiver.",
+      "Let the evening drift toward tender gestures, with no goal, at your own pace."
+     ],
+     "title": "The World on Mute"
+    },
+    {
+     "mood": "An amber glow, an old vinyl record or the crackle of a candle. The silences become invitations.",
+     "opener": "Draw a wish... I promise to make it unforgettable.",
+     "steps": [
+      "Put the screens in a box and close the lid with a conspiratorial gesture.",
+      "Each of you writes on a slip of paper a gentle wish for the evening: a massage, a slow dance, a reading aloud.",
+      "Draw a slip in turn and live it out without rushing.",
+      "End wrapped in each other's arms, counting together three things you loved tonight."
+     ],
+     "title": "An Evening in Two Voices"
+    }
+   ],
+   "es": [
+    {
+     "mood": "Los teléfonos duermen en un cajón. La habitación está bañada por la luz de las velas, con un perfume de madera cálida y la respiración serena de la noche.",
+     "opener": "Esta noche el mundo puede esperar. Solo te quiero a ti.",
+     "steps": [
+      "Apagad juntos las pantallas y guardadlas fuera de alcance, como un pequeño ritual.",
+      "Preparad un rincón acogedor: manta, cojines, algo rico para compartir.",
+      "Tomaos el tiempo de miraros, de contaros un recuerdo que todavía os hace estremecer.",
+      "Dejad que la velada derive hacia gestos tiernos, sin objetivo, a vuestro ritmo."
+     ],
+     "title": "El mundo en sordina"
+    },
+    {
+     "mood": "Una luz anaranjada, un viejo vinilo o el crepitar de una vela. Los silencios se vuelven invitaciones.",
+     "opener": "Saca un deseo... prometo hacerlo inolvidable.",
+     "steps": [
+      "Guardad las pantallas en una caja y cerrad la tapa con un gesto cómplice.",
+      "Escribid cada uno en un papel un deseo suave para la velada: un masaje, un baile lento, una lectura en voz alta.",
+      "Sacad un papel por turnos y vividlo sin prisas.",
+      "Terminad abrazados, contando juntos tres cosas que os han gustado esta noche."
+     ],
+     "title": "Una velada a dos voces"
+    }
+   ],
+   "fr": [
+    {
+     "mood": "Les téléphones dorment dans un tiroir. La pièce est baignée de bougies, avec un parfum de bois chaud et le souffle calme de la nuit.",
+     "opener": "Ce soir, le monde peut attendre. Je veux juste toi.",
+     "steps": [
+      "Éteignez les écrans ensemble et rangez-les hors de portée, comme un petit rituel.",
+      "Préparez un coin douillet : plaid, coussins, quelque chose de bon à partager.",
+      "Prenez le temps de vous regarder, de vous raconter un souvenir qui vous fait encore frissonner.",
+      "Laissez la soirée dériver vers les gestes tendres, sans objectif, à votre rythme."
+     ],
+     "title": "Le monde en sourdine"
+    },
+    {
+     "mood": "Une lumière orangée, un vieux vinyle ou le crépitement d'une bougie. Les silences deviennent des invitations.",
+     "opener": "Pioche une envie... je promets de la rendre inoubliable.",
+     "steps": [
+      "Posez les écrans dans une boîte, et fermez le couvercle d'un geste complice.",
+      "Écrivez chacun sur un papier une envie douce pour la soirée : un massage, une danse lente, une lecture à voix haute.",
+      "Piochez un papier à tour de rôle et vivez-le sans vous presser.",
+      "Finissez enlacés, en comptant ensemble trois choses que vous avez aimées ce soir."
+     ],
+     "title": "Une veillée à deux voix"
+    }
+   ],
+   "it": [
+    {
+     "mood": "I telefoni dormono in un cassetto. La stanza è immersa nella luce delle candele, con un profumo di legno caldo e il respiro calmo della notte.",
+     "opener": "Stasera il mondo può aspettare. Voglio solo te.",
+     "steps": [
+      "Spegnete insieme gli schermi e metteteli fuori portata, come un piccolo rituale.",
+      "Preparate un angolo accogliente: plaid, cuscini, qualcosa di buono da condividere.",
+      "Prendetevi il tempo di guardarvi, di raccontarvi un ricordo che vi fa ancora rabbrividire.",
+      "Lasciate che la serata scivoli verso gesti teneri, senza una meta, al vostro ritmo."
+     ],
+     "title": "Il mondo in sordina"
+    },
+    {
+     "mood": "Una luce arancione, un vecchio vinile o il crepitio di una candela. I silenzi diventano inviti.",
+     "opener": "Pesca un desiderio... prometto di renderlo indimenticabile.",
+     "steps": [
+      "Mettete gli schermi in una scatola e chiudete il coperchio con un gesto complice.",
+      "Scrivete ciascuno su un foglietto un desiderio dolce per la serata: un massaggio, un ballo lento, una lettura ad alta voce.",
+      "Pescate un foglietto a turno e vivetelo senza fretta.",
+      "Finite abbracciati, contando insieme tre cose che avete amato stasera."
+     ],
+     "title": "Una veglia a due voci"
+    }
+   ]
+  },
+  "18": {
+   "de": [
+    {
+     "mood": "Ein Schlafzimmer, getaucht in goldenes Licht, das ferne Knistern einer Kerze, der Duft von warmer Wolle und Vanilletee. Draußen darf die Welt ruhig warten.",
+     "opener": "Nichts ist geplant, mein Schatz, außer du, ich und all die Zeit, die vor uns liegt.",
+     "steps": [
+      "Schaltet die Handys aus und legt sie in eine Schublade, so wie man eine Tür zur Welt schließt.",
+      "Richtet das Bett gemeinsam her: weiche Laken, eine dicke Decke, ein paar Kerzen, die ihr nacheinander anzündet.",
+      "Lasst den Morgen sich dehnen: warme Haut, absichtslose Zärtlichkeiten, Stille, die alles sagt.",
+      "Wählt abwechselnd einen Wunsch für die nächste Stunde, und jeder darf ganz sanft sagen: jetzt nicht."
+     ],
+     "title": "Winterkokon"
+    },
+    {
+     "mood": "Ein kleines Zimmer mit Blick auf den Horizont, das Rauschen der Wellen oder des Windes in den Blättern, frische Luft auf den Schultern und das Versprechen eines langsamen Abends.",
+     "opener": "Komm, das Schönste habe ich mir für den Einbruch der Nacht aufgehoben.",
+     "steps": [
+      "Bucht einen einfachen, bezaubernden Ort und haltet das Programm bis zur Ankunft geheim.",
+      "Geht bei Einbruch der Dämmerung Hand in Hand spazieren, ohne Ziel, und erzählt euch eine Erinnerung, die euch zum Beben gebracht hat.",
+      "Kehrt zurück, lasst das Licht gedämpft und nehmt euch Zeit, euch ohne Eile wiederzufinden, im Rhythmus eures Atems.",
+      "Bevor ihr einschlaft, sagt jeder ein Wort zu diesem Moment, den ihr bewahren möchtet."
+     ],
+     "title": "Auszeit am Wasser"
+    }
+   ],
+   "en": [
+    {
+     "mood": "A bedroom bathed in golden light, the distant crackle of a candle, the scent of warm wool and vanilla tea. Outside, the world can wait.",
+     "opener": "Nothing is planned, my love, except you, me, and all this time ahead of us.",
+     "steps": [
+      "Switch off your phones and tuck them away in a drawer, like closing a door on the world.",
+      "Make the bed together: soft sheets, a thick blanket, a few candles that you light one after the other.",
+      "Let the morning stretch out: warm skin, aimless caresses, silences that say everything.",
+      "Take turns choosing a wish for the next hour, and let each of you be free to say softly, not now."
+     ],
+     "title": "Winter Cocoon"
+    },
+    {
+     "mood": "A small room with a view of the horizon, the sound of waves or of wind in the leaves, cool air on your shoulders and the promise of a slow evening.",
+     "opener": "Come, I saved the most beautiful part for nightfall.",
+     "steps": [
+      "Book a simple, charming place, and keep the plans secret until you arrive.",
+      "Walk hand in hand at dusk, with no destination, telling each other a memory that made you tremble with joy.",
+      "Come back, keep the light low, and take your time to find each other again, unhurried, to the rhythm of your breathing.",
+      "Before sleep, each of you says one word about this moment you want to keep."
+     ],
+     "title": "Escape by the Water"
+    }
+   ],
+   "es": [
+    {
+     "mood": "Una habitación bañada en destellos dorados, el crepitar lejano de una vela, el olor a lana cálida y a té de vainilla. Fuera, el mundo puede esperar.",
+     "opener": "No hay nada previsto, amor mío, salvo tú, yo y todo el tiempo que tenemos por delante.",
+     "steps": [
+      "Apagad los teléfonos y guardadlos en un cajón, como quien cierra una puerta al mundo.",
+      "Preparad la cama juntos: sábanas suaves, una manta gruesa, unas cuantas velas que encendéis una tras otra.",
+      "Dejad que la mañana se estire: pieles tibias, caricias sin rumbo, silencios que lo dicen todo.",
+      "Elegid por turnos un deseo para la hora siguiente, y que cada uno tenga derecho a decir con suavidad: ahora no."
+     ],
+     "title": "Capullo de invierno"
+    },
+    {
+     "mood": "Una pequeña habitación con vistas al horizonte, el sonido de las olas o del viento entre las hojas, el aire fresco sobre los hombros y la promesa de una noche lenta.",
+     "opener": "Ven, he guardado lo más bonito para la caída de la noche.",
+     "steps": [
+      "Reservad un lugar sencillo y encantador, y mantened el plan en secreto hasta llegar.",
+      "Caminad de la mano al atardecer, sin destino, contándoos un recuerdo que os hizo vibrar.",
+      "Volved, dejad la luz tenue y tomaos el tiempo de reencontraros sin prisa, al ritmo de vuestras respiraciones.",
+      "Antes de dormir, decid cada uno una palabra sobre este momento que queréis guardar."
+     ],
+     "title": "Escapada junto al agua"
+    }
+   ],
+   "fr": [
+    {
+     "mood": "Une chambre baignée de lueurs dorées, le crépitement lointain d'une bougie, l'odeur de laine chaude et de thé à la vanille. Dehors, le monde peut bien attendre.",
+     "opener": "Rien n'est prévu, mon amour, sauf toi, moi, et tout ce temps devant nous.",
+     "steps": [
+      "Éteignez les téléphones et rangez-les dans un tiroir, comme on ferme une porte sur le monde.",
+      "Préparez ensemble le lit : draps doux, plaid épais, quelques bougies que vous allumez l'un après l'autre.",
+      "Laissez la matinée s'étirer : peaux tièdes, caresses sans but, silences qui disent tout.",
+      "Choisissez à tour de rôle une envie pour l'heure suivante, et que chacun ait le droit de dire doucement, pas maintenant."
+     ],
+     "title": "Cocon d'hiver"
+    },
+    {
+     "mood": "Une petite chambre avec vue sur l'horizon, le bruit des vagues ou du vent dans les feuilles, l'air frais sur les épaules et la promesse d'un soir lent.",
+     "opener": "Viens, j'ai gardé le plus beau pour la tombée de la nuit.",
+     "steps": [
+      "Réservez un lieu simple et charmant, et gardez le programme secret jusqu'à l'arrivée.",
+      "Marchez main dans la main au crépuscule, sans destination, en vous racontant un souvenir qui vous a fait vibrer.",
+      "Rentrez, laissez la lumière basse, et prenez le temps de vous retrouver sans hâte, au rythme de vos souffles.",
+      "Avant de dormir, dites chacun un mot sur ce moment que vous voulez garder."
+     ],
+     "title": "Escapade au bord de l'eau"
+    }
+   ],
+   "it": [
+    {
+     "mood": "Una camera avvolta da bagliori dorati, il crepitio lontano di una candela, il profumo di lana calda e di tè alla vaniglia. Fuori, il mondo può aspettare.",
+     "opener": "Non c'è nulla in programma, amore mio, se non tu, io e tutto il tempo che abbiamo davanti.",
+     "steps": [
+      "Spegnete i telefoni e riponeteli in un cassetto, come si chiude una porta sul mondo.",
+      "Preparate il letto insieme: lenzuola morbide, una coperta spessa, qualche candela che accendete una dopo l'altra.",
+      "Lasciate che la mattina si allunghi: pelle tiepida, carezze senza meta, silenzi che dicono tutto.",
+      "Scegliete a turno un desiderio per l'ora seguente, e ognuno sia libero di dire piano: ora no."
+     ],
+     "title": "Bozzolo d'inverno"
+    },
+    {
+     "mood": "Una piccola camera con vista sull'orizzonte, il rumore delle onde o del vento tra le foglie, l'aria fresca sulle spalle e la promessa di una sera lenta.",
+     "opener": "Vieni, ho tenuto il momento più bello per il calar della notte.",
+     "steps": [
+      "Prenotate un posto semplice e incantevole, e tenete segreto il programma fino all'arrivo.",
+      "Camminate mano nella mano al crepuscolo, senza meta, raccontandovi un ricordo che vi ha fatto vibrare.",
+      "Rientrate, lasciate la luce soffusa e prendetevi il tempo di ritrovarvi senza fretta, al ritmo dei vostri respiri.",
+      "Prima di dormire, dite ciascuno una parola su questo momento che volete conservare."
+     ],
+     "title": "Fuga in riva all'acqua"
+    }
+   ]
+  },
+  "19": {
+   "de": [
+    {
+     "mood": "Eine Schwelle, erhellt von kleinen Flammen, kaum hörbare Musik, ein Duft, der wie eine Einladung in der Luft liegt. Das Warten ist schon eine Zärtlichkeit.",
+     "opener": "Schließ die Augen, ich bringe dich an einen Ort, an dem die Zeit uns gehört.",
+     "steps": [
+      "Bereite heimlich einen Raum vor: Kerzen, Kissen, eine sanfte Playlist, ein leichtes Getränk, nichts im Übermaß.",
+      "Verbinde ihm die Augen mit einem weichen Tuch, nur wenn er es möchte, oder lade ihn einfach ein, die Augen zu schließen.",
+      "Führe ihn Schritt für Schritt, flüsternd, in die Stimmung, die du dir ausgemalt hast.",
+      "Schenke ihm eine zärtliche Geste, eine Berührung im Nacken, einen langsamen Kuss, und frage, ob ihm alles gefällt."
+     ],
+     "title": "Das Kerzen-Rendezvous"
+    },
+    {
+     "mood": "Ein Umschlag, auf das Kopfkissen gelegt, der Duft von warmem Öl, das Licht des späten Nachmittags, das die Wände streichelt. Die Überraschung entfaltet sich in kleinen Berührungen.",
+     "opener": "Ich habe aufgeschrieben, was ich nicht immer auszusprechen wage. Lass es mich dir auch zuflüstern.",
+     "steps": [
+      "Schreibe ein paar aufrichtige Zeilen darüber, was dich am anderen verzaubert, und verstecke sie dort, wo er sie finden wird.",
+      "Richte eine gemütliche Ecke her mit duftendem Öl, einem warmen Handtuch und gedämpfter Musik.",
+      "Wenn er liest, nähere dich sanft und lass deine Stimme den Brief weitertragen.",
+      "Biete eine langsame Massage an und frage zwischendurch: sanfter oder so?"
+     ],
+     "title": "Brief und zarte Haut"
+    }
+   ],
+   "en": [
+    {
+     "mood": "A threshold lit by tiny flames, music barely audible, a scent floating like an invitation. The waiting is already a caress.",
+     "opener": "Close your eyes, I'm taking you somewhere where time belongs to us.",
+     "steps": [
+      "Secretly prepare a room: candles, cushions, a soft playlist, a light drink, nothing excessive.",
+      "Blindfold him with a soft scarf only if he wishes, or simply invite him to close his eyes.",
+      "Guide him step by step, whispering, into the atmosphere you have imagined.",
+      "Offer a tender gesture, a caress on the nape of his neck, a slow kiss, and ask whether everything pleases him."
+     ],
+     "title": "The Candlelit Rendezvous"
+    },
+    {
+     "mood": "An envelope slipped onto the pillow, the scent of warm oil, the light of late afternoon stroking the walls. The surprise unfolds in small touches.",
+     "opener": "I wrote what I don't always dare to say. Let me whisper it to you too.",
+     "steps": [
+      "Write a few sincere lines about what stirs you in the other and hide them where he will find them.",
+      "Prepare a cozy corner with scented oil, a warm towel and muted music.",
+      "While he reads, come close gently and let your voice carry the letter further.",
+      "Offer a slow massage, and ask from time to time: gentler, or like this?"
+     ],
+     "title": "Letter and Soft Skin"
+    }
+   ],
+   "es": [
+    {
+     "mood": "Un umbral iluminado por pequeñas llamas, una música apenas audible, un perfume que flota como una invitación. La espera ya es una caricia.",
+     "opener": "Cierra los ojos, te llevo a un lugar donde el tiempo nos pertenece.",
+     "steps": [
+      "Prepara en secreto una habitación: velas, cojines, una lista de música suave, una copa ligera sin excesos.",
+      "Véndale los ojos con un pañuelo suave solo si él lo desea, o invítalo simplemente a cerrar los párpados.",
+      "Guíalo paso a paso, susurrando, hasta el ambiente que has imaginado.",
+      "Ofrécele un gesto tierno, una caricia en la nuca, un beso lento, y pregúntale si todo le gusta."
+     ],
+     "title": "La cita de las velas"
+    },
+    {
+     "mood": "Un sobre deslizado sobre la almohada, un olor a aceite tibio, una luz de final de tarde que acaricia las paredes. La sorpresa se revela a pequeños toques.",
+     "opener": "He escrito lo que no siempre me atrevo a decir. Déjame susurrártelo también.",
+     "steps": [
+      "Escribe unas líneas sinceras sobre lo que te turba del otro y escóndelas donde él las encuentre.",
+      "Prepara un rincón acogedor con aceite perfumado, una toalla caliente y música suave.",
+      "Cuando él lea, acércate despacio y deja que tu voz prolongue la carta.",
+      "Propón un masaje lento, y pregunta de vez en cuando: más suave, o así?"
+     ],
+     "title": "Carta y piel suave"
+    }
+   ],
+   "fr": [
+    {
+     "mood": "Un seuil éclairé de petites flammes, une musique à peine audible, un parfum qui flotte comme une invitation. L'attente devient déjà une caresse.",
+     "opener": "Ferme les yeux, je t'emmène quelque part où le temps nous appartient.",
+     "steps": [
+      "Prépare en secret une pièce : bougies, coussins, une playlist douce, un verre léger sans excès.",
+      "Bande-lui les yeux d'un foulard doux seulement s'il le souhaite, ou invite-le simplement à fermer les paupières.",
+      "Guide-le pas à pas, en chuchotant, jusqu'à l'ambiance que tu as imaginée.",
+      "Offre un geste tendre, une caresse dans la nuque, un baiser lent, et demande si tout lui plaît."
+     ],
+     "title": "Le rendez-vous des bougies"
+    },
+    {
+     "mood": "Une enveloppe glissée sur l'oreiller, une odeur d'huile tiède, une lumière de fin de journée qui caresse les murs. La surprise se dévoile par petites touches.",
+     "opener": "J'ai écrit ce que je n'ose pas toujours dire. Laisse-moi te le murmurer aussi.",
+     "steps": [
+      "Écris quelques lignes sincères sur ce qui te trouble chez l'autre et cache-les là où il les trouvera.",
+      "Prépare un coin cosy avec huile parfumée, serviette chaude et musique feutrée.",
+      "Quand il lit, approche-toi doucement et laisse ta voix prolonger la lettre.",
+      "Propose un massage lent, et demande de temps en temps : plus doucement, ou comme ça ?"
+     ],
+     "title": "Lettre et peau douce"
+    }
+   ],
+   "it": [
+    {
+     "mood": "Una soglia illuminata da piccole fiamme, una musica appena udibile, un profumo che aleggia come un invito. L'attesa è già una carezza.",
+     "opener": "Chiudi gli occhi, ti porto in un posto dove il tempo ci appartiene.",
+     "steps": [
+      "Prepara in segreto una stanza: candele, cuscini, una playlist dolce, un drink leggero, senza eccessi.",
+      "Bendagli gli occhi con un foulard morbido solo se lo desidera, oppure invitalo semplicemente a chiudere le palpebre.",
+      "Guidalo passo dopo passo, sussurrando, fino all'atmosfera che hai immaginato.",
+      "Offri un gesto tenero, una carezza sulla nuca, un bacio lento, e chiedi se tutto gli piace."
+     ],
+     "title": "L'appuntamento delle candele"
+    },
+    {
+     "mood": "Una busta scivolata sul cuscino, un profumo di olio tiepido, una luce di fine giornata che accarezza i muri. La sorpresa si svela a piccoli tocchi.",
+     "opener": "Ho scritto ciò che non sempre oso dire. Lascia che te lo sussurri anche.",
+     "steps": [
+      "Scrivi qualche riga sincera su ciò che ti turba dell'altro e nascondile dove le troverà.",
+      "Prepara un angolo accogliente con olio profumato, un asciugamano caldo e musica soffusa.",
+      "Mentre legge, avvicinati piano e lascia che la tua voce prolunghi la lettera.",
+      "Proponi un massaggio lento, e chiedi di tanto in tanto: più piano, o così?"
+     ],
+     "title": "Lettera e pelle morbida"
+    }
+   ]
+  },
+  "2": {
+   "de": [
+    {
+     "mood": "Warmes, milchiges Wasser, aufsteigender Dampf, Blütenblätter oder ein leichter Schaum. Das Kerzenlicht tanzt auf der Haut, und der Raum duftet nach Lavendel.",
+     "opener": "Komm, das Wasser ist warm, und ich habe dir den besten Platz freigehalten.",
+     "steps": [
+      "Lass warmes Wasser einlaufen, nicht heiß, prüfe die Temperatur und leg eine rutschfeste Matte aus.",
+      "Zünde ein paar Kerzen in sicherem Abstand zum Wasser an und leg zwei große, warme Handtücher griffbereit.",
+      "Gleitet nacheinander ins Wasser, Rücken an Brust, und lasst eure Atemzüge sich angleichen.",
+      "Gieß das Wasser mit der hohlen Hand langsam über die Schultern und sag «sanfter» oder «stopp», sobald du es brauchst."
+     ],
+     "title": "Samtbad"
+    },
+    {
+     "mood": "Ein Badezimmer in Dämmerlicht getaucht, ein wenig ferne Musik, ein Duft nach Zitrus und Salz. Alles ist ruhig, wie eine Bucht bei Einbruch des Abends.",
+     "opener": "Lass mich für dich sorgen, nichts drängt, und das Wasser ist auf unserer Seite.",
+     "steps": [
+      "Bereite ein flaches Bad, gib duftende Badesalze hinzu und leg ein gerolltes Handtuch für den Nacken bereit.",
+      "Wählt eine Regel: Nur einer spricht jeweils, der andere schließt die Augen und lässt sich tragen.",
+      "Wasche dem anderen Rücken und Schultern mit einem warmen Waschlappen und zieh dabei große, gleichmäßige Kreise.",
+      "Tauscht die Rollen, bleibt dann aneinandergeschmiegt im Wasser, bis es abkühlt, und hüllt euch anschließend in die warmen Handtücher."
+     ],
+     "title": "Ebbe, sanftes Licht"
+    }
+   ],
+   "en": [
+    {
+     "mood": "Warm, milky water, rising steam, petals or a light foam. Candlelight dances on the skin and the room smells of lavender.",
+     "opener": "Come, the water is warm and I've saved the best spot for you.",
+     "steps": [
+      "Run the warm water, not scalding, check the temperature and lay down a non-slip mat.",
+      "Light a few candles at a good distance from the water and set out two large warm towels within reach.",
+      "Slip into the water one after the other, back against chest, and let your breathing fall into sync.",
+      "Pour water over the shoulders with a cupped palm, slowly, and say ‘gently’ or ‘stop’ whenever you need to."
+     ],
+     "title": "Velvet Bath"
+    },
+    {
+     "mood": "A bathroom steeped in half-light, a little distant music, a scent of citrus and salt. Everything is calm, like a cove at dusk.",
+     "opener": "Let me take care of you, there's no rush, and the water is on our side.",
+     "steps": [
+      "Run a shallow bath, add scented salts and place a rolled towel for the neck.",
+      "Choose a rule: only one person speaks at a time, while the other closes their eyes and lets themselves be carried.",
+      "Wash the other's back and shoulders with a warm washcloth, tracing large, steady circles.",
+      "Swap roles, then stay nestled in the water until it cools, and wrap yourselves afterwards in the warm towels."
+     ],
+     "title": "Low Tide, Soft Light"
+    }
+   ],
+   "es": [
+    {
+     "mood": "Agua tibia y lechosa, vapor que asciende, pétalos o una espuma ligera. La luz de las velas danza sobre la piel y la habitación huele a lavanda.",
+     "opener": "Ven, el agua está tibia y te he guardado el mejor sitio.",
+     "steps": [
+      "Llena la bañera de agua tibia, no demasiado caliente, comprueba la temperatura y pon una alfombrilla antideslizante.",
+      "Enciende unas velas a buena distancia del agua y deja dos toallas grandes y calientes al alcance de la mano.",
+      "Deslizaos en el agua uno tras otro, espalda contra pecho, y dejad que vuestras respiraciones se sincronicen.",
+      "Vierte el agua sobre los hombros con la palma en forma de copa, despacio, y di «despacio» o «para» en cuanto lo necesites."
+     ],
+     "title": "Baño de terciopelo"
+    },
+    {
+     "mood": "Un cuarto de baño bañado en penumbra, algo de música lejana, un perfume de cítricos y sal. Todo está en calma, como una cala al caer la tarde.",
+     "opener": "Déjame cuidarte, no hay prisa, y el agua está de nuestro lado.",
+     "steps": [
+      "Prepara un baño poco profundo, añade sales perfumadas y coloca una toalla enrollada para la nuca.",
+      "Elegid una regla: solo habla uno a la vez, mientras el otro cierra los ojos y se deja llevar.",
+      "Lava la espalda y los hombros del otro con una manopla tibia, trazando grandes círculos regulares.",
+      "Intercambiad los papeles y quedaos abrazados en el agua hasta que se enfríe, y envolveos después en las toallas calientes."
+     ],
+     "title": "Marea baja, luz suave"
+    }
+   ],
+   "fr": [
+    {
+     "mood": "Une eau tiède et laiteuse, de la vapeur qui monte, des pétales ou une mousse légère. La lumière des bougies danse sur la peau et la pièce sent la lavande.",
+     "opener": "Viens, l'eau est tiède et j'ai gardé la meilleure place pour toi.",
+     "steps": [
+      "Fais couler l'eau tiède, pas brûlante, vérifie la température et pose un tapis antidérapant.",
+      "Allume quelques bougies à bonne distance de l'eau et prépare deux grandes serviettes chaudes à portée de main.",
+      "Glissez-vous dans l'eau l'un après l'autre, dos contre torse, et laissez vos respirations se synchroniser.",
+      "Verse l'eau sur les épaules avec la paume en coupe, lentement, et dis « doucement » ou « stop » dès que tu en ressens le besoin."
+     ],
+     "title": "Bain de velours"
+    },
+    {
+     "mood": "Une salle de bain baignée de pénombre, un peu de musique lointaine, un parfum d'agrumes et de sel. Tout est calme, comme une crique à la tombée du soir.",
+     "opener": "Laisse-moi prendre soin de toi, rien ne presse, et l'eau est de notre côté.",
+     "steps": [
+      "Prépare un bain peu profond, ajoute des sels parfumés et pose une serviette roulée pour la nuque.",
+      "Choisissez une règle : une seule personne parle à la fois, l'autre ferme les yeux et se laisse porter.",
+      "Lave le dos et les épaules de l'autre avec un gant tiède, en traçant de grands cercles réguliers.",
+      "Échangez les rôles, puis restez blottis dans l'eau jusqu'à ce qu'elle tiédisse, et enveloppez-vous ensuite dans les serviettes chaudes."
+     ],
+     "title": "Marée basse, lumière douce"
+    }
+   ],
+   "it": [
+    {
+     "mood": "Acqua tiepida e lattiginosa, vapore che sale, petali o una schiuma leggera. La luce delle candele danza sulla pelle e la stanza sa di lavanda.",
+     "opener": "Vieni, l'acqua è tiepida e ho tenuto il posto migliore per te.",
+     "steps": [
+      "Fai scorrere l'acqua tiepida, non bollente, controlla la temperatura e stendi un tappetino antiscivolo.",
+      "Accendi qualche candela a buona distanza dall'acqua e tieni a portata di mano due grandi asciugamani caldi.",
+      "Scivolate nell'acqua uno dopo l'altro, schiena contro petto, e lasciate che i vostri respiri si sincronizzino.",
+      "Versa l'acqua sulle spalle con il palmo a coppa, lentamente, e di' «piano» o «stop» appena ne senti il bisogno."
+     ],
+     "title": "Bagno di velluto"
+    },
+    {
+     "mood": "Un bagno immerso nella penombra, un po' di musica lontana, un profumo di agrumi e di sale. Tutto è calmo, come una caletta al calar della sera.",
+     "opener": "Lasciami prendermi cura di te, nulla ci preme, e l'acqua è dalla nostra parte.",
+     "steps": [
+      "Prepara un bagno poco profondo, aggiungi sali profumati e metti un asciugamano arrotolato per la nuca.",
+      "Scegliete una regola: parla una sola persona alla volta, l'altra chiude gli occhi e si lascia cullare.",
+      "Lava la schiena e le spalle dell'altro con un guanto tiepido, tracciando grandi cerchi regolari.",
+      "Scambiatevi i ruoli, poi restate raggomitolati nell'acqua finché non si intiepidisce, e avvolgetevi infine negli asciugamani caldi."
+     ],
+     "title": "Bassa marea, luce soffusa"
+    }
+   ]
+  },
+  "20": {
+   "de": [
+    {
+     "mood": "Kerzenlicht, zwei Silhouetten einander gegenüber, der Atem, der sich nach und nach angleicht. Nichts als Gegenwart und der Schauer, wirklich gesehen zu werden.",
+     "opener": "Sag nichts. Bleib einfach da und lass mich dich ansehen.",
+     "steps": [
+      "Setzt euch einander gegenüber, die Knie fast berührend, in sanftem Licht.",
+      "Stellt einen Timer auf drei Minuten und vereinbart, dass eine einfache Handbewegung genügt, um aufzuhören.",
+      "Seht euch schweigend an, lasst das Lächeln kommen, lasst den Atem sich synchronisieren.",
+      "Lehnt am Ende kurz die Stirn aneinander und sagt dann ein einziges Wort darüber, was ihr gespürt habt."
+     ],
+     "title": "Auge in Auge"
+    },
+    {
+     "mood": "Eine Decke auf dem Balkon oder im Garten, die kühle Nachtluft, ferne Geräusche, die verklingen. Eure Blicke tun den Rest.",
+     "opener": "Nur du, ich, die Nacht und diese Stille, die uns so ähnlich ist.",
+     "steps": [
+      "Setzt euch Schulter an Schulter unter eine Decke, eine ganz sanfte Lampe neben euch.",
+      "Dreht euch langsam einander zu, wenn ihr bereit seid, ohne zu sprechen.",
+      "Haltet den Blick, eine Hand auf der Wange oder in der Handfläche des anderen.",
+      "Wenn die Lust aufkommt, euch zu bewegen, rückt näher für einen langsamen Kuss oder einfach eine Umarmung."
+     ],
+     "title": "Stille unter den Sternen"
+    }
+   ],
+   "en": [
+    {
+     "mood": "Candlelight, two silhouettes face to face, breath slowly falling into step. Nothing but presence, and the shiver of being truly seen.",
+     "opener": "Say nothing. Stay right here, and let me look at you.",
+     "steps": [
+      "Sit face to face, knees almost touching, in soft light.",
+      "Set a timer for three minutes and agree that a simple wave of the hand is enough to stop.",
+      "Look at each other without a word, let the smiles come, let your breathing fall into sync.",
+      "At the end, rest your forehead against the other's for a moment, then say a single word about what you felt."
+     ],
+     "title": "Eyes in Eyes"
+    },
+    {
+     "mood": "A blanket on the balcony or in the garden, the cool night air, distant sounds fading away. Your gazes do all the rest.",
+     "opener": "Just you, me, the night, and this silence that is so like us.",
+     "steps": [
+      "Settle shoulder to shoulder under a blanket, with a very soft lamp beside you.",
+      "Turn slowly toward each other when you are ready, without speaking.",
+      "Hold each other's gaze, with a hand resting on a cheek or in the other's palm.",
+      "When the urge to move comes, draw closer for a slow kiss, or simply a cuddle."
+     ],
+     "title": "Silence Under the Stars"
+    }
+   ],
+   "es": [
+    {
+     "mood": "Una luz de vela, dos siluetas frente a frente, la respiración que poco a poco se acompasa. Nada más que presencia, y ese escalofrío de ser visto de verdad.",
+     "opener": "No digas nada. Quédate ahí y déjame mirarte.",
+     "steps": [
+      "Sentaos frente a frente, con las rodillas casi rozándose, bajo una luz suave.",
+      "Programad un temporizador de tres minutos y acordad que basta un simple gesto de la mano para parar.",
+      "Miraos sin decir nada, dejad que lleguen las sonrisas, dejad que la respiración se sincronice.",
+      "Al final, apoyad la frente contra la del otro un instante, y luego decid una sola palabra sobre lo que habéis sentido."
+     ],
+     "title": "Mirándonos a los ojos"
+    },
+    {
+     "mood": "Una manta en el balcón o en el jardín, el aire fresco de la noche, ruidos lejanos que se apagan. Vuestras miradas hacen todo lo demás.",
+     "opener": "Solo tú, yo, la noche y este silencio que se parece a nosotros.",
+     "steps": [
+      "Acomodaos hombro con hombro bajo una manta, con una lámpara muy tenue a vuestro lado.",
+      "Giraos lentamente el uno hacia el otro cuando estéis listos, sin hablar.",
+      "Sostened la mirada, con una mano posada en la mejilla o en la palma del otro.",
+      "Cuando llegue el deseo de moveros, acercaos para un beso lento, o simplemente un abrazo."
+     ],
+     "title": "Silencio bajo las estrellas"
+    }
+   ],
+   "fr": [
+    {
+     "mood": "Une lumière de bougie, deux silhouettes face à face, le souffle qui s'accorde peu à peu. Rien que la présence, et ce frisson d'être vraiment vu.",
+     "opener": "Ne dis rien. Reste là, et laisse-moi te regarder.",
+     "steps": [
+      "Asseyez-vous face à face, genoux presque se touchant, dans une lumière douce.",
+      "Réglez un minuteur de trois minutes et convenez qu'un simple geste de la main suffit pour arrêter.",
+      "Regardez-vous sans rien dire, laissez les sourires venir, laissez le souffle se synchroniser.",
+      "À la fin, posez le front contre l'autre un instant, puis dites un seul mot sur ce que vous avez ressenti."
+     ],
+     "title": "Les yeux dans les yeux"
+    },
+    {
+     "mood": "Un plaid sur le balcon ou dans le jardin, l'air frais de la nuit, des bruits lointains qui s'estompent. Vos regards font tout le reste.",
+     "opener": "Juste toi, moi, la nuit, et ce silence qui nous ressemble.",
+     "steps": [
+      "Installez-vous épaule contre épaule sous un plaid, une lampe très douce à côté de vous.",
+      "Tournez-vous lentement l'un vers l'autre quand vous êtes prêts, sans parler.",
+      "Gardez le regard, avec une main posée sur la joue ou dans la paume de l'autre.",
+      "Quand l'envie de bouger vient, rapprochez-vous pour un baiser lent, ou simplement un câlin."
+     ],
+     "title": "Silence sous les étoiles"
+    }
+   ],
+   "it": [
+    {
+     "mood": "Una luce di candela, due silhouette una di fronte all'altra, il respiro che a poco a poco si accorda. Nient'altro che presenza, e il brivido di essere davvero visti.",
+     "opener": "Non dire nulla. Resta lì, e lasciami guardarti.",
+     "steps": [
+      "Sedetevi uno di fronte all'altra, con le ginocchia quasi a sfiorarsi, in una luce soffusa.",
+      "Impostate un timer di tre minuti e accordatevi che basta un semplice gesto della mano per fermarvi.",
+      "Guardatevi senza dire nulla, lasciate venire i sorrisi, lasciate che il respiro si sincronizzi.",
+      "Alla fine, appoggiate la fronte contro quella dell'altro per un istante, poi dite una sola parola su ciò che avete provato."
+     ],
+     "title": "Occhi negli occhi"
+    },
+    {
+     "mood": "Una coperta sul balcone o in giardino, l'aria fresca della notte, rumori lontani che si spengono. Ai vostri sguardi spetta tutto il resto.",
+     "opener": "Solo tu, io, la notte, e questo silenzio che ci somiglia.",
+     "steps": [
+      "Sistematevi spalla contro spalla sotto una coperta, con una lampada molto tenue accanto a voi.",
+      "Voltatevi lentamente l'uno verso l'altra quando siete pronti, senza parlare.",
+      "Mantenete lo sguardo, con una mano posata sulla guancia o nel palmo dell'altro.",
+      "Quando viene la voglia di muovervi, avvicinatevi per un bacio lento, o semplicemente un abbraccio."
+     ],
+     "title": "Silenzio sotto le stelle"
+    }
+   ]
+  },
+  "21": {
+   "de": [
+    {
+     "mood": "Gedämpftes Licht, sanfte Musik in der Ferne, wie in einem Salon, in dem man einander entdeckt. Der Duft des Abendbeginns liegt noch auf der Haut.",
+     "opener": "Verzeih… sind wir uns nicht schon einmal irgendwo begegnet?",
+     "steps": [
+      "Trennt euch für einen Moment: Der eine wartet in einem Zimmer, die andere tut so, als käme sie gerade an.",
+      "Begegnet euch wie zwei Fremde, die einander gefallen: ein Lächeln, ein Blick, der verweilt.",
+      "Wechselt ein paar leichte Worte, mit leiser Stimme, und nehmt euch dabei alle Zeit.",
+      "Schließt mit einer flüchtigen Berührung der Hand und lasst den anderen sagen, ob er weitergehen oder langsamer werden möchte."
+     ],
+     "title": "Der erste Blick"
+    },
+    {
+     "mood": "Ein ruhiger Abend, Kerzen, das Rascheln von Papier und die Maserung einer Handschrift. Das Warten macht jedes Wort kostbarer.",
+     "opener": "Ich habe dir ein paar Worte hinterlassen… such sie ganz in Ruhe.",
+     "steps": [
+      "Schreibt jeweils drei kleine verführerische Worte auf Zettel.",
+      "Versteckt sie im Haus: unter einem Kissen, in einem Buch, neben einer Tasse.",
+      "Entdeckt sie nacheinander, im Rhythmus des anderen, und lest sie laut vor.",
+      "Schenkt nach jedem Zettel eine zärtliche Geste nach Wahl: einen Kuss in den Nacken, eine gedrückte Hand, ein Lächeln."
+     ],
+     "title": "Zarte Liebesbotschaften"
+    }
+   ],
+   "en": [
+    {
+     "mood": "Dim light, soft music drifting in from afar, as in a salon where two people discover each other. The scent of the evening's beginning still lingers on the skin.",
+     "opener": "Excuse me… haven't we met somewhere before?",
+     "steps": [
+      "Part for a moment: one of you waits in a room, the other pretends to be just arriving.",
+      "Pass each other like two strangers drawn to one another: a smile, a glance that lingers.",
+      "Exchange a few light words, in hushed voices, taking all the time you need.",
+      "End with a brush of the hand, and let the other say whether they want to go on or slow down."
+     ],
+     "title": "The First Glance"
+    },
+    {
+     "mood": "A quiet evening, candles, the rustle of paper and the texture of handwriting. Waiting makes every word more precious.",
+     "opener": "I've left a few words for you… look for them slowly.",
+     "steps": [
+      "Each of you writes three little seductive notes on scraps of paper.",
+      "Hide them around the house: under a pillow, in a book, beside a cup.",
+      "Find them one by one, at the other's pace, reading them aloud.",
+      "After each note, offer a tender gesture of your choice: a kiss on the neck, a held hand, a smile."
+     ],
+     "title": "Love Notes"
+    }
+   ],
+   "es": [
+    {
+     "mood": "Una luz tenue, una música suave a lo lejos, como en un salón donde dos personas se descubren. El perfume del comienzo aún flota sobre la piel.",
+     "opener": "Perdona… ¿no nos habremos visto ya en alguna parte?",
+     "steps": [
+      "Sepárense un instante: uno espera en una habitación, la otra finge que acaba de llegar.",
+      "Crúcense como dos desconocidos que se gustan: una sonrisa, una mirada que se demora.",
+      "Intercambien unas palabras ligeras, en voz baja, tomándose todo el tiempo.",
+      "Terminen con un roce de manos y dejen que el otro diga si quiere seguir o ir más despacio."
+     ],
+     "title": "La primera mirada"
+    },
+    {
+     "mood": "Una velada tranquila, velas, el crujido del papel y el trazo de una letra hecha a mano. La espera vuelve cada palabra más preciosa.",
+     "opener": "Te he dejado unas palabras… búscalas con calma.",
+     "steps": [
+      "Cada uno escribe tres pequeñas frases seductoras en trocitos de papel.",
+      "Escóndanlas por la casa: bajo una almohada, en un libro, junto a una taza.",
+      "Descúbranlas una a una, al ritmo del otro, leyéndolas en voz alta.",
+      "Después de cada nota, regalen un gesto tierno a elegir: un beso en el cuello, una mano apretada, una sonrisa."
+     ],
+     "title": "Notitas de amor"
+    }
+   ],
+   "fr": [
+    {
+     "mood": "Une lumière tamisée, une musique douce au loin, comme dans un salon où l'on se découvre. Le parfum du début flotte encore sur la peau.",
+     "opener": "Excuse-moi… on ne se serait pas déjà croisés quelque part ?",
+     "steps": [
+      "Séparez-vous un instant : l'un(e) attend dans une pièce, l'autre fait comme s'il ou elle arrivait.",
+      "Croisez-vous comme deux inconnus qui se plaisent : un sourire, un regard qui s'attarde.",
+      "Échangez quelques mots légers, à voix basse, en prenant tout votre temps.",
+      "Terminez par un effleurement de main, et laissez l'autre dire s'il ou elle veut poursuivre ou ralentir."
+     ],
+     "title": "Le premier regard"
+    },
+    {
+     "mood": "Une soirée calme, des bougies, le froissement du papier et le grain d'une écriture à la main. L'attente rend chaque mot plus précieux.",
+     "opener": "J'ai laissé quelques mots pour toi… cherche-les doucement.",
+     "steps": [
+      "Écrivez chacun trois petits mots séduisants sur des bouts de papier.",
+      "Cachez-les dans la maison : sous un oreiller, dans un livre, près d'une tasse.",
+      "Découvrez-les un à un, au rythme de l'autre, en lisant à voix haute.",
+      "Après chaque mot, offrez un geste tendre au choix : un baiser dans le cou, une main serrée, un sourire."
+     ],
+     "title": "Les billets doux"
+    }
+   ],
+   "it": [
+    {
+     "mood": "Una luce soffusa, una musica dolce in lontananza, come in un salotto dove ci si scopre. Il profumo dell'inizio aleggia ancora sulla pelle.",
+     "opener": "Scusami… non ci siamo già incontrati da qualche parte?",
+     "steps": [
+      "Separatevi per un istante: uno attende in una stanza, l'altra finge di arrivare in quel momento.",
+      "Incrociatevi come due sconosciuti che si piacciono: un sorriso, uno sguardo che si attarda.",
+      "Scambiate qualche parola leggera, a bassa voce, prendendovi tutto il tempo.",
+      "Concludete con uno sfioramento di mano e lasciate che l'altro dica se vuole proseguire o rallentare."
+     ],
+     "title": "Il primo sguardo"
+    },
+    {
+     "mood": "Una serata calma, candele, il fruscio della carta e la grana di una scrittura a mano. L'attesa rende ogni parola più preziosa.",
+     "opener": "Ho lasciato qualche parola per te… cercala con calma.",
+     "steps": [
+      "Scrivete ciascuno tre piccole parole seducenti su dei foglietti.",
+      "Nascondeteli per casa: sotto un cuscino, in un libro, accanto a una tazza.",
+      "Scopriteli uno a uno, al ritmo dell'altro, leggendoli ad alta voce.",
+      "Dopo ogni biglietto, regalate un gesto tenero a scelta: un bacio sul collo, una mano stretta, un sorriso."
+     ],
+     "title": "I biglietti dolci"
+    }
+   ]
+  },
+  "22": {
+   "de": [
+    {
+     "mood": "Ein kaum erhelltes Schlafzimmer, frische Laken, ein Atem, der langsamer wird. Die Stille ist weich wie eine Decke.",
+     "opener": "Komm, lass uns ganz nah beieinander einschlafen.",
+     "steps": [
+      "Richtet das Zimmer her: gedämpftes Licht, angenehme Temperatur, glatt gestrichene Laken.",
+      "Tauscht ein letztes zärtliches Wort aus und sagt, was euch guttut: leichter Pyjama, Arme umeinander, etwas Abstand.",
+      "Rückt langsam näher, bis ihr die Wärme des anderen spürt.",
+      "Stimmt euren Atem auf seinen ab und lasst den Schlaf kommen, ohne mehr zu erwarten."
+     ],
+     "title": "Leinenkokon"
+    },
+    {
+     "mood": "Eine orangefarbene Lampe, eine weiche Decke, ein lauwarmer Tee auf dem Nachttisch. Draußen der Wind, hier eine geteilte Wärme.",
+     "opener": "Bleib bei mir… ich liebe es, zu spüren, dass du da bist.",
+     "steps": [
+      "Macht es euch zuerst auf dem Sofa oder im Bett unter einer großen Decke gemütlich.",
+      "Nehmt euch ein paar Minuten, um vom Tag zu erzählen, den Kopf an eine Schulter gelehnt.",
+      "Lasst eine Hand lange, langsame Bewegungen über den Rücken zeichnen, solange der andere es möchte.",
+      "Löscht das Licht und bleibt umschlungen, ohne ein Wort, bis eure Atemzüge im Einklang sind."
+     ],
+     "title": "Winterwärme"
+    }
+   ],
+   "en": [
+    {
+     "mood": "A barely lit bedroom, fresh sheets, a breath that slows. The silence is soft as a blanket.",
+     "opener": "Come, let's fall asleep close to each other.",
+     "steps": [
+      "Prepare the room: low light, a pleasant temperature, smooth sheets.",
+      "Exchange one last tender word and say what puts you at ease: light pajamas, arms around each other, some distance.",
+      "Move closer slowly until you feel the other's warmth.",
+      "Match your breath to theirs and let sleep come, expecting nothing more."
+     ],
+     "title": "Linen Cocoon"
+    },
+    {
+     "mood": "An amber lamp, a plush blanket, a warm tea on the bedside table. Outside, the wind; here, a shared warmth.",
+     "opener": "Stay close to me… I love feeling that you're here.",
+     "steps": [
+      "Settle first on the sofa or the bed, under a large blanket.",
+      "Take a few minutes to talk about your day, your head resting on a shoulder.",
+      "Let one hand trace long, slow strokes along the back, for as long as the other wishes.",
+      "Turn off the light and stay wrapped in each other, without a word, until your breaths fall into step."
+     ],
+     "title": "Winter Warmth"
+    }
+   ],
+   "es": [
+    {
+     "mood": "Una habitación apenas iluminada, sábanas frescas, una respiración que se aquieta. El silencio es suave como una manta.",
+     "opener": "Ven, durmámonos muy cerquita el uno del otro.",
+     "steps": [
+      "Preparen la habitación: luz baja, temperatura agradable, sábanas bien lisas.",
+      "Intercambien una última palabra tierna y digan qué los hace sentir cómodos: pijama ligero, brazos alrededor del otro, algo de distancia.",
+      "Acérquense despacio hasta sentir el calor del otro.",
+      "Acompasen su aliento al suyo y dejen que llegue el sueño, sin esperar nada más."
+     ],
+     "title": "Capullo de lino"
+    },
+    {
+     "mood": "Una lámpara anaranjada, una manta mullida, un té tibio en la mesita de noche. Fuera, el viento; aquí, un calor compartido.",
+     "opener": "Quédate junto a mí… me gusta sentir que estás aquí.",
+     "steps": [
+      "Acomódense primero en el sofá o en la cama, bajo una manta grande.",
+      "Tómense unos minutos para hablar del día, con la cabeza apoyada en un hombro.",
+      "Dejen que una mano dibuje gestos largos y lentos en la espalda, mientras el otro lo desee.",
+      "Apaguen la luz y permanezcan abrazados, sin una palabra, hasta que sus respiraciones se acompasen."
+     ],
+     "title": "Calor de invierno"
+    }
+   ],
+   "fr": [
+    {
+     "mood": "Une chambre à peine éclairée, des draps frais, une respiration qui ralentit. Le silence est doux comme une couverture.",
+     "opener": "Viens, qu'on s'endorme tout près l'un de l'autre.",
+     "steps": [
+      "Préparez la chambre : lumière basse, température agréable, draps bien lisses.",
+      "Échangez un dernier mot tendre et dites ce qui vous met à l'aise : pyjama léger, bras autour de l'autre, distance.",
+      "Rapprochez-vous lentement jusqu'à sentir la chaleur de l'autre.",
+      "Calez votre souffle sur le sien et laissez le sommeil venir, sans rien attendre de plus."
+     ],
+     "title": "Cocon de lin"
+    },
+    {
+     "mood": "Une lampe orangée, un plaid moelleux, un thé tiède sur la table de chevet. Dehors, le vent ; ici, une chaleur partagée.",
+     "opener": "Reste contre moi… j'aime sentir que tu es là.",
+     "steps": [
+      "Installez-vous d'abord sur le canapé ou le lit, sous un grand plaid.",
+      "Prenez quelques minutes pour parler de la journée, la tête posée sur une épaule.",
+      "Laissez une main dessiner de longs gestes lents dans le dos, tant que l'autre le souhaite.",
+      "Éteignez la lumière et restez enlacés, sans un mot, jusqu'à ce que vos souffles s'accordent."
+     ],
+     "title": "Chaleur d'hiver"
+    }
+   ],
+   "it": [
+    {
+     "mood": "Una camera appena illuminata, lenzuola fresche, un respiro che rallenta. Il silenzio è dolce come una coperta.",
+     "opener": "Vieni, addormentiamoci vicinissimi.",
+     "steps": [
+      "Preparate la camera: luce bassa, temperatura piacevole, lenzuola ben lisce.",
+      "Scambiatevi un'ultima parola tenera e dite cosa vi mette a vostro agio: pigiama leggero, braccia attorno all'altro, un po' di distanza.",
+      "Avvicinatevi lentamente fino a sentire il calore dell'altro.",
+      "Accordate il vostro respiro al suo e lasciate arrivare il sonno, senza aspettarvi altro."
+     ],
+     "title": "Bozzolo di lino"
+    },
+    {
+     "mood": "Una lampada arancione, un plaid morbido, un tè tiepido sul comodino. Fuori il vento; qui, un calore condiviso.",
+     "opener": "Resta contro di me… mi piace sentire che ci sei.",
+     "steps": [
+      "Sistematevi prima sul divano o sul letto, sotto un grande plaid.",
+      "Prendetevi qualche minuto per raccontarvi la giornata, la testa posata su una spalla.",
+      "Lasciate che una mano disegni lunghi gesti lenti sulla schiena, finché l'altro lo desidera.",
+      "Spegnete la luce e restate abbracciati, senza una parola, finché i vostri respiri si accordano."
+     ],
+     "title": "Calore d'inverno"
+    }
+   ]
+  },
+  "23": {
+   "de": [
+    {
+     "mood": "Ein einen Spalt geöffneter Kleiderschrank, warmes Licht, ein Spiegel, der zwei verschwörerische Lächeln zurückwirft. Die Vorfreude auf eine Überraschung liegt in der Luft.",
+     "opener": "Ich habe an dich gedacht, als ich das hier ausgesucht habe… sag mir, ob es dir gefällt.",
+     "steps": [
+      "Jeder wählt heimlich ein Outfit für den anderen aus, mit einer Prise Schalk.",
+      "Schenkt euch gegenseitig eure Wahl, ohne sie zu verraten, in einem kleinen Beutel oder aufs Bett gelegt.",
+      "Gebt dem anderen Zeit, sich fertig zu machen, während ihr euch auf eurer Seite zurechtmacht.",
+      "Trefft euch wieder, schaut euch lange an und sagt, was euch an dem gefällt, was ihr seht."
+     ],
+     "title": "Die Wahl des Abends"
+    },
+    {
+     "mood": "Rhythmische, aber dezente Musik, ein Spiel aus warmem Licht, unterdrücktes Lachen. Die Stimmung ist verspielt und voller Zärtlichkeit.",
+     "opener": "Heute Abend wählst du… und ich mache dir alle Ehre.",
+     "steps": [
+      "Legt euch jeweils drei Outfits zurecht und lasst den anderen eines auswählen.",
+      "Inszeniert euch abwechselnd, wie bei einer kleinen privaten Modenschau.",
+      "Würdigt jeden Auftritt mit einfachen, aufrichtigen Worten.",
+      "Schließt damit ab, das gewählte Outfit für den Rest des Abends zu tragen, oder schlagt eine Pause vor, falls einer von euch das lieber möchte."
+     ],
+     "title": "Modenschau zu zweit"
+    }
+   ],
+   "en": [
+    {
+     "mood": "A half-open dressing room, warm light, a mirror reflecting two knowing smiles. The anticipation of a surprise hangs in the air.",
+     "opener": "I thought of you when I chose this… tell me if you like it.",
+     "steps": [
+      "Each of you secretly chooses an outfit for the other, with a touch of mischief.",
+      "Give each other your choice without revealing it, in a little bag or laid out on the bed.",
+      "Give the other time to get ready while you prepare on your side.",
+      "Meet again, look at each other for a long moment and say what you love in what you see."
+     ],
+     "title": "The Evening's Choice"
+    },
+    {
+     "mood": "Rhythmic yet discreet music, a play of warm light, muffled laughter. The atmosphere is playful and full of tenderness.",
+     "opener": "Tonight, you choose… and I'll do you proud.",
+     "steps": [
+      "Each take out three outfits and let the other pick one.",
+      "Take turns presenting yourselves, as in a little private fashion show.",
+      "Compliment each appearance with simple, sincere words.",
+      "Finish by wearing the chosen outfit for the rest of the evening, or by suggesting a pause if one of you prefers."
+     ],
+     "title": "Fashion Show for Two"
+    }
+   ],
+   "es": [
+    {
+     "mood": "Un vestidor entreabierto, una luz cálida, un espejo que refleja dos sonrisas cómplices. La espera de una sorpresa flota en el aire.",
+     "opener": "Pensé en ti al elegir esto… dime si te gusta.",
+     "steps": [
+      "Cada uno elige en secreto un atuendo para el otro, con un toque de picardía.",
+      "Regálense mutuamente la elección, sin desvelarla, en una bolsita o sobre la cama.",
+      "Dejen al otro el tiempo de prepararse, mientras ustedes se preparan por su lado.",
+      "Reúnanse de nuevo, mírense largamente y digan qué les gusta de lo que ven."
+     ],
+     "title": "La elección de la noche"
+    },
+    {
+     "mood": "Una música rítmica pero discreta, un juego de luz cálida, risas ahogadas. El ambiente es juguetón y lleno de ternura.",
+     "opener": "Esta noche eliges tú… y yo te hago los honores.",
+     "steps": [
+      "Saquen tres atuendos cada uno y dejen que el otro elija uno.",
+      "Preséntense por turnos, como en un pequeño desfile privado.",
+      "Elogien cada pase con palabras sencillas y sinceras.",
+      "Concluyan llevando el atuendo elegido el resto de la noche, o proponiendo una pausa si alguno lo prefiere."
+     ],
+     "title": "Desfile para dos"
+    }
+   ],
+   "fr": [
+    {
+     "mood": "Un dressing entrouvert, une lumière chaude, un miroir qui reflète deux sourires complices. L'attente d'une surprise flotte dans l'air.",
+     "opener": "J'ai pensé à toi en choisissant ceci… dis-moi si cela te plaît.",
+     "steps": [
+      "Chacun(e) choisit en secret une tenue pour l'autre, avec une pointe de malice.",
+      "Offrez-vous mutuellement le choix, sans le dévoiler, dans un petit sac ou posé sur le lit.",
+      "Laissez à l'autre le temps de se préparer, pendant que vous vous préparez de votre côté.",
+      "Retrouvez-vous, regardez-vous longuement et dites ce que vous aimez dans ce que vous voyez."
+     ],
+     "title": "Le choix du soir"
+    },
+    {
+     "mood": "Une musique rythmée mais discrète, un jeu de lumière chaude, des rires étouffés. L'ambiance est joueuse et pleine de tendresse.",
+     "opener": "Ce soir, c'est toi qui choisis… et moi qui te fais honneur.",
+     "steps": [
+      "Sortez trois tenues chacun(e) et laissez l'autre en désigner une.",
+      "Mettez-vous en scène à tour de rôle, comme pour un petit défilé privé.",
+      "Complimentez chaque passage avec des mots simples et sincères.",
+      "Concluez en portant la tenue choisie pour la suite de la soirée, ou en proposant une pause si l'un(e) préfère."
+     ],
+     "title": "Défilé à deux"
+    }
+   ],
+   "it": [
+    {
+     "mood": "Una cabina armadio socchiusa, una luce calda, uno specchio che riflette due sorrisi complici. L'attesa di una sorpresa aleggia nell'aria.",
+     "opener": "Ho pensato a te scegliendo questo… dimmi se ti piace.",
+     "steps": [
+      "Ognuno sceglie in segreto un abito per l'altro, con un pizzico di malizia.",
+      "Regalatevi a vicenda la scelta, senza svelarla, in una piccola borsa o posata sul letto.",
+      "Lasciate all'altro il tempo di prepararsi, mentre voi vi preparate dal vostro lato.",
+      "Ritrovatevi, guardatevi a lungo e dite cosa amate in ciò che vedete."
+     ],
+     "title": "La scelta della sera"
+    },
+    {
+     "mood": "Una musica ritmata ma discreta, un gioco di luce calda, risate soffocate. L'atmosfera è giocosa e piena di tenerezza.",
+     "opener": "Stasera scegli tu… e io ti faccio onore.",
+     "steps": [
+      "Tirate fuori tre abiti ciascuno e lasciate che l'altro ne indichi uno.",
+      "Mettetevi in scena a turno, come per una piccola sfilata privata.",
+      "Complimentate ogni passaggio con parole semplici e sincere.",
+      "Concludete indossando l'abito scelto per il resto della serata, o proponendo una pausa se uno di voi preferisce."
+     ],
+     "title": "Sfilata a due"
+    }
+   ]
+  },
+  "3": {
+   "de": [
+    {
+     "mood": "Eine verhüllte Lampe, das Haus, das langsam einschläft, der Duft von warmer Wolle und frisch gewaschener Haut. Draußen entfernt sich die Welt, hier dehnt sich die Zeit.",
+     "opener": "Heute Abend erwarte ich nichts als dich, ganz nah bei mir, so lange du willst.",
+     "steps": [
+      "Schaltet die Bildschirme aus und legt die Handys außer Reichweite, so wie man eine Tür vor dem Lärm schließt.",
+      "Breitet eine große Decke aus und türmt die Kissen auf, dann schmiegt euch aneinander, ohne nach der richtigen Position zu suchen.",
+      "Lasst eure Atemzüge sich angleichen: eine Hand im Haar, die andere zeichnet langsame Kreise auf den Rücken.",
+      "Bleibt so, ganz ohne Ziel, und sagt nur «mehr» oder «langsam», wenn euch danach ist."
+     ],
+     "title": "Deckenkokon"
+    },
+    {
+     "mood": "Ein paar niedrige Flammen, die die Schatten tanzen lassen, ein Duft nach Vanille oder warmem Holz, das Rascheln der Laken wie ein Flüstern.",
+     "opener": "Komm, gönnen wir uns eine Stunde nur für uns, ohne Plan, nur mit der Wärme deiner Haut.",
+     "steps": [
+      "Zündet zwei oder drei Kerzen fern von Stoffen an und wählt einen kaum hörbaren Klang, wie fernen Regen.",
+      "Legt euch einander gegenüber und seht euch einen Moment schweigend an, ohne euch zum Lächeln zu drängen.",
+      "Rückt nach und nach näher: Stirn an Stirn, Nase an Nase, Atem an Atem, dann kuschelt euch aneinander.",
+      "Flüstert abwechselnd, was ihr am anderen liebt, und kehrt dann zu Stille und Wärme zurück."
+     ],
+     "title": "Kerzenschimmer"
+    }
+   ],
+   "en": [
+    {
+     "mood": "A softly shaded lamp, the house drifting off to sleep, the scent of warm wool and freshly washed skin. Outside, the world fades away; in here, time stretches out.",
+     "opener": "Tonight I want nothing but you, close against me, for as long as you wish.",
+     "steps": [
+      "Switch off the screens and put the phones out of reach, the way you close a door on the noise.",
+      "Spread out a large blanket and pile up the cushions, then slip against each other without searching for the right position.",
+      "Let your breathing fall into step: one hand in the hair, the other tracing slow circles on the back.",
+      "Stay like this with no purpose, and say only «more» or «slower» when the desire comes."
+     ],
+     "title": "Blanket Cocoon"
+    },
+    {
+     "mood": "A few low flames making the shadows dance, a scent of vanilla or warm wood, the rustle of sheets like a whisper.",
+     "opener": "Come, let's give ourselves an hour just for us, with no plan, only the warmth of your skin.",
+     "steps": [
+      "Light two or three candles away from any fabric and choose a sound barely audible, like distant rain.",
+      "Lie face to face and look at each other in silence for a moment, in no hurry to smile.",
+      "Move closer little by little: forehead to forehead, nose to nose, breath to breath, then nestle together.",
+      "Take turns whispering one thing you love about the other, then return to silence and warmth."
+     ],
+     "title": "Candlelight"
+    }
+   ],
+   "es": [
+    {
+     "mood": "Una lámpara velada, la casa que se va durmiendo, el olor a lana tibia y a piel recién lavada. Afuera el mundo se aleja, aquí el tiempo se dilata.",
+     "opener": "Esta noche no espero nada más que a ti, muy cerca de mí, todo el tiempo que quieras.",
+     "steps": [
+      "Apaguen las pantallas y dejen los teléfonos fuera de alcance, como quien cierra una puerta al ruido.",
+      "Extiendan una manta grande y amontonen los cojines, luego deslícense el uno contra el otro sin buscar la postura perfecta.",
+      "Dejen que sus respiraciones se acompasen: una mano en el cabello, la otra dibujando lentos círculos en la espalda.",
+      "Quédense así, sin meta, y digan solo «otra vez» o «despacio» cuando les apetezca."
+     ],
+     "title": "Capullo de manta"
+    },
+    {
+     "mood": "Unas llamas bajas que hacen bailar las sombras, un aroma a vainilla o a madera tibia, el roce de las sábanas como un murmullo.",
+     "opener": "Ven, regalémonos una hora solo para nosotros, sin plan, con el único calor de tu piel.",
+     "steps": [
+      "Enciendan dos o tres velas lejos de las telas y elijan un fondo sonoro apenas audible, como una lluvia lejana.",
+      "Acuéstense frente a frente y mírense un instante en silencio, sin apresurarse a sonreír.",
+      "Acérquense poco a poco: frente con frente, nariz con nariz, aliento con aliento, y luego acurrúquense.",
+      "Susurren por turnos algo que aman del otro, y vuelvan después al silencio y al calor."
+     ],
+     "title": "Luz de velas"
+    }
+   ],
+   "fr": [
+    {
+     "mood": "Une lampe voilée, la maison qui s'endort, l'odeur de laine tiède et de peau fraîchement lavée. Dehors le monde s'éloigne, ici le temps se dilate.",
+     "opener": "Ce soir, je n'attends rien d'autre que toi, tout contre moi, aussi longtemps que tu voudras.",
+     "steps": [
+      "Éteignez les écrans et posez les téléphones hors de portée, comme on ferme une porte sur le bruit.",
+      "Étalez un grand plaid et empilez les coussins, puis glissez-vous l'un contre l'autre sans chercher la bonne position.",
+      "Laissez vos respirations s'accorder : une main dans les cheveux, l'autre qui dessine de lents cercles dans le dos.",
+      "Restez ainsi sans but, et dites seulement « encore » ou « doucement » quand l'envie vous en prend."
+     ],
+     "title": "Cocon de plaid"
+    },
+    {
+     "mood": "Quelques flammes basses qui font danser les ombres, une odeur de vanille ou de bois chaud, le froissement des draps comme un murmure.",
+     "opener": "Viens, on s'accorde une heure rien qu'à nous, sans programme, avec seulement la chaleur de ta peau.",
+     "steps": [
+      "Allumez deux ou trois bougies loin des tissus et choisissez un fond sonore à peine audible, comme une pluie lointaine.",
+      "Allongez-vous face à face et regardez-vous un instant en silence, sans vous presser de sourire.",
+      "Rapprochez-vous peu à peu : front contre front, nez contre nez, souffle contre souffle, puis blottissez-vous.",
+      "Chuchotez à tour de rôle une chose que vous aimez chez l'autre, puis retournez au silence et à la chaleur."
+     ],
+     "title": "Lueur de bougies"
+    }
+   ],
+   "it": [
+    {
+     "mood": "Una lampada velata, la casa che si addormenta, il profumo di lana tiepida e di pelle appena lavata. Fuori il mondo si allontana, qui il tempo si dilata.",
+     "opener": "Stasera non aspetto altro che te, contro di me, per tutto il tempo che vorrai.",
+     "steps": [
+      "Spegnete gli schermi e mettete i telefoni fuori portata, come si chiude una porta sul rumore.",
+      "Stendete un grande plaid e ammucchiate i cuscini, poi stringetevi l'uno all'altra senza cercare la posizione giusta.",
+      "Lasciate che i vostri respiri si accordino: una mano tra i capelli, l'altra che disegna lenti cerchi sulla schiena.",
+      "Restate così, senza meta, e dite soltanto «ancora» o «piano» quando ne avete voglia."
+     ],
+     "title": "Bozzolo di plaid"
+    },
+    {
+     "mood": "Poche fiamme basse che fanno danzare le ombre, un profumo di vaniglia o di legno caldo, il fruscio delle lenzuola come un sussurro.",
+     "opener": "Vieni, concediamoci un'ora solo per noi, senza programma, con il solo calore della tua pelle.",
+     "steps": [
+      "Accendete due o tre candele lontano dai tessuti e scegliete un sottofondo appena udibile, come una pioggia lontana.",
+      "Sdraiatevi uno di fronte all'altro e guardatevi un istante in silenzio, senza fretta di sorridere.",
+      "Avvicinatevi a poco a poco: fronte contro fronte, naso contro naso, respiro contro respiro, poi accoccolatevi.",
+      "Sussurrate a turno una cosa che amate dell'altro, poi tornate al silenzio e al calore."
+     ],
+     "title": "Luce di candele"
+    }
+   ]
+  },
+  "4": {
+   "de": [
+    {
+     "mood": "Goldenes Licht, zwei Gläser Sprudelwasser oder Tee, Töne, die sich in den Raum schleichen und die Luft verändern. Jedes Lied wird zu einem kleinen Geständnis.",
+     "opener": "Sag mir, welche Musik dem ähnelt, was du bei mir fühlst, und ich lasse sie uns tragen.",
+     "steps": [
+      "Setzt euch nebeneinander mit einem Handy oder Lautsprecher und beschließt, dass jedes Lied ein Geschenk ist.",
+      "Wählt abwechselnd ein Stück und sagt in einem Satz, warum es euch an den anderen erinnert.",
+      "Wenn ein Lied Lust macht, sich zu bewegen, lasst eure Körper näher rücken und sich langsam wiegen.",
+      "Behaltet die drei Titel, die euch am meisten berührt haben, für die Liste dieses Abends."
+     ],
+     "title": "Playlist für zwei Stimmen"
+    },
+    {
+     "mood": "Die Möbel zur Seite geschoben, nur eine Lampe am Boden, die Musik etwas präsenter. Das Parkett knarrt leise und die Luft wird verschwörerisch.",
+     "opener": "Heute Nacht führt die Musik. Gib mir deine Hand, ich folge dir.",
+     "steps": [
+      "Schafft in der Mitte des Raumes eine kleine Fläche und dimmt das Licht, bis nur noch Silhouetten bleiben.",
+      "Wählt gemeinsam ein erstes langsames Stück, dann darf der, der nicht gewählt hat, das nächste vorschlagen.",
+      "Tanzt ganz nah, Stirn an Schulter, im Rhythmus der Musik und eurer Atemzüge.",
+      "Wenn das letzte Stück endet, bleibt noch einen langen Augenblick reglos, bevor ihr die Augen wieder öffnet."
+     ],
+     "title": "Tanz im Wohnzimmer"
+    }
+   ],
+   "en": [
+    {
+     "mood": "A golden light, two glasses of sparkling water or tea, notes slipping into the room and changing the air. Each song becomes a small confidence.",
+     "opener": "Tell me what music sounds like what you feel near me, and I'll let it carry us.",
+     "steps": [
+      "Settle side by side with a phone or a speaker, and decide that every song will be a gift.",
+      "Take turns choosing a track and say in one sentence why it makes you think of the other.",
+      "If a song makes you want to move, let your bodies draw closer and sway slowly.",
+      "Keep the three titles that stirred you most to build your playlist for the evening."
+     ],
+     "title": "Playlist for Two Voices"
+    },
+    {
+     "mood": "Furniture pushed aside, a single lamp on the floor, the music a little closer. The floorboards creak softly and the air turns conspiratorial.",
+     "opener": "Tonight, the music leads. Give me your hand, I'll follow you.",
+     "steps": [
+      "Clear a small space in the middle of the room and dim the light until you are nothing but silhouettes.",
+      "Choose a slow first song together, then let whoever didn't choose suggest the next.",
+      "Dance close, forehead against shoulder, following the rhythm of the music and of your breaths.",
+      "When the last song ends, stay still for one long moment before opening your eyes."
+     ],
+     "title": "Dance in the Living Room"
+    }
+   ],
+   "es": [
+    {
+     "mood": "Una luz dorada, dos vasos de agua con gas o de té, notas que se cuelan en la habitación y cambian el aire. Cada canción se vuelve una pequeña confidencia.",
+     "opener": "Dime qué música se parece a lo que sientes a mi lado, y dejaré que nos lleve.",
+     "steps": [
+      "Siéntense lado a lado con un teléfono o un altavoz, y decidan que cada canción será un regalo.",
+      "Por turnos, elijan una canción y digan en una frase por qué les recuerda al otro.",
+      "Si una canción les da ganas de moverse, dejen que sus cuerpos se acerquen y se mezan despacio.",
+      "Guarden los tres títulos que más los hayan turbado para componer su lista de la noche."
+     ],
+     "title": "Playlist a dos voces"
+    },
+    {
+     "mood": "Los muebles apartados, una sola lámpara en el suelo, la música un poco más presente. El parqué cruje suavemente y el aire se vuelve cómplice.",
+     "opener": "Esta noche manda la música. Dame tu mano, yo te sigo.",
+     "steps": [
+      "Despejen un pequeño espacio en el centro de la sala y bajen la luz hasta ser apenas siluetas.",
+      "Elijan juntos una primera canción lenta, y luego dejen que quien no eligió proponga la siguiente.",
+      "Bailen muy juntos, frente contra hombro, siguiendo el ritmo de la música y el de sus respiraciones.",
+      "Cuando termine la última canción, permanezcan inmóviles un largo instante antes de abrir los ojos."
+     ],
+     "title": "Baile en el salón"
+    }
+   ],
+   "fr": [
+    {
+     "mood": "Une lumière dorée, deux verres d'eau pétillante ou de thé, des notes qui s'invitent dans la pièce et changent l'air. Chaque morceau devient une petite confidence.",
+     "opener": "Dis-moi quelle musique ressemble à ce que tu ressens près de moi, et je la laisserai nous porter.",
+     "steps": [
+      "Installez-vous côte à côte avec un téléphone ou une enceinte, et décidez que chaque chanson sera un cadeau.",
+      "À tour de rôle, choisissez un morceau et dites en une phrase pourquoi il vous fait penser à l'autre.",
+      "Si une chanson vous donne envie de bouger, laissez vos corps se rapprocher et vous balancer lentement.",
+      "Gardez les trois titres qui vous ont le plus troublés pour composer votre liste de la soirée."
+     ],
+     "title": "Playlist à deux voix"
+    },
+    {
+     "mood": "Les meubles repoussés, une seule lampe au sol, la musique un peu plus présente. Le parquet craque doucement et l'air devient complice.",
+     "opener": "Cette nuit, c'est la musique qui mène. Donne-moi ta main, je te suis.",
+     "steps": [
+      "Dégagez un petit espace au centre de la pièce et tamisez la lumière jusqu'à n'être plus que des silhouettes.",
+      "Choisissez ensemble un premier morceau lent, puis laissez celui qui n'a pas choisi proposer le suivant.",
+      "Dansez tout près, front contre épaule, en suivant le rythme de la musique et celui de vos souffles.",
+      "Quand le dernier morceau s'achève, restez immobiles une longue seconde avant de rouvrir les yeux."
+     ],
+     "title": "Bal dans le salon"
+    }
+   ],
+   "it": [
+    {
+     "mood": "Una luce dorata, due bicchieri di acqua frizzante o di tè, note che si invitano nella stanza e cambiano l'aria. Ogni brano diventa una piccola confidenza.",
+     "opener": "Dimmi quale musica somiglia a ciò che senti vicino a me, e lascerò che ci porti.",
+     "steps": [
+      "Mettetevi uno accanto all'altro con un telefono o una cassa, e decidete che ogni canzone sarà un regalo.",
+      "A turno, scegliete un brano e dite in una frase perché vi fa pensare all'altro.",
+      "Se una canzone vi fa venire voglia di muovervi, lasciate che i corpi si avvicinino e ondeggino lentamente.",
+      "Conservate i tre titoli che vi hanno turbato di più per comporre la vostra lista della serata."
+     ],
+     "title": "Playlist a due voci"
+    },
+    {
+     "mood": "I mobili spostati, una sola lampada a terra, la musica un po' più presente. Il parquet scricchiola piano e l'aria si fa complice.",
+     "opener": "Stanotte è la musica a guidare. Dammi la mano, io ti seguo.",
+     "steps": [
+      "Liberate un piccolo spazio al centro della stanza e abbassate la luce fino a restare solo sagome.",
+      "Scegliete insieme un primo brano lento, poi lasciate che chi non ha scelto proponga il successivo.",
+      "Ballate vicinissimi, fronte contro spalla, seguendo il ritmo della musica e quello dei vostri respiri.",
+      "Quando l'ultimo brano finisce, restate immobili per un lungo istante prima di riaprire gli occhi."
+     ],
+     "title": "Ballo in salotto"
+    }
+   ]
+  },
+  "5": {
+   "de": [
+    {
+     "mood": "Ein warmes Öl mit dem Duft von süßen Mandeln, ein weiches Handtuch, das gedimmte Licht eines Abends ohne Eile. Die Welt schrumpft auf die Wärme eurer Hände.",
+     "opener": "Gib mir deine Hände, ich nehme mir alle Zeit, und du sagst mir, ob du es sanfter oder fester willst.",
+     "steps": [
+      "Wärmt etwas Öl oder Creme zwischen euren Handflächen und fragt: «Ist es so gut für dich?»",
+      "Nehmt eine Hand und folgt jedem Finger langsam von der Spitze bis zum Handgelenk, mit leichtem, dann tieferem Druck.",
+      "Wechselt die Hand, und lasst den anderen mit einem Seufzer, einem Lächeln oder einem lenkenden Wort antworten.",
+      "Schließt mit einer langen, umhüllenden Geste, beide Hände fest in euren, und schweigt einen Moment."
+     ],
+     "title": "Ritual der Handflächen"
+    },
+    {
+     "mood": "Ein warmes Fußbad, ein Duft von Zitrus oder Lavendel, Kissen unter den Waden. Der Raum scheint den Atem anzuhalten.",
+     "opener": "Leg deine Füße auf mich, schließ die Augen, und lass mich dich den Rest der Welt vergessen lassen.",
+     "steps": [
+      "Bereitet eine Schüssel mit warmem Wasser, ein Handtuch und eine Creme vor und bettet den anderen bequem, die Beine erhöht.",
+      "Trocknet jeden Fuß sanft ab und zeichnet dann mit dem Daumen langsame Kreise unter das Fußgewölbe, während ihr lauscht, wie sich der Atem verändert.",
+      "Streicht in langen, gleichmäßigen Bewegungen hinauf zu den Knöcheln und fragt flüsternd, ob der Rhythmus passt.",
+      "Tauscht die Rollen oder bleibt einfach liegen, Fuß an Fuß, in der Wärme des Abends."
+     ],
+     "title": "Pfad der nackten Füße"
+    }
+   ],
+   "en": [
+    {
+     "mood": "A warm oil that smells of sweet almond, a soft towel, the low light of an unhurried evening. The world shrinks to the warmth of your hands.",
+     "opener": "Give me your hands, I'll take all the time in the world, and you'll tell me if you want it softer or firmer.",
+     "steps": [
+      "Warm a little oil or cream between your palms, then ask: «Is this good for you?»",
+      "Take one hand and follow each finger slowly, from fingertip to wrist, with light pressure and then deeper.",
+      "Switch hands, then let the other answer with a sigh, a smile or a guiding word.",
+      "Finish with one long, enveloping gesture, both hands held in yours, and keep silent for a moment."
+     ],
+     "title": "Ritual of the Palms"
+    },
+    {
+     "mood": "A warm foot bath, a scent of citrus or lavender, cushions under the calves. The room seems to hold its breath.",
+     "opener": "Rest your feet on me, close your eyes, and let me make you forget the rest of the world.",
+     "steps": [
+      "Prepare a basin of warm water, a towel and some cream, then settle the other comfortably, legs raised.",
+      "Gently dry each foot, then draw slow circles under the arch with your thumb, listening to the breathing change.",
+      "Move up toward the ankles in long, steady strokes, asking in a murmur whether the rhythm suits.",
+      "Swap roles, or simply stay stretched out, feet against feet, in the warmth of the evening."
+     ],
+     "title": "Barefoot Path"
+    }
+   ],
+   "es": [
+    {
+     "mood": "Un aceite tibio con aroma a almendra dulce, una toalla suave, la luz baja de una noche sin prisa. El mundo se reduce al calor de sus manos.",
+     "opener": "Dame tus manos, me tomaré todo el tiempo, y tú me dirás si lo quieres más suave o más firme.",
+     "steps": [
+      "Calienten un poco de aceite o crema entre las palmas y pregunten: «¿Así está bien para ti?»",
+      "Tomen una mano y recorran cada dedo, lentamente, de la punta a la muñeca, con una presión ligera y luego más profunda.",
+      "Cambien de mano, y dejen que el otro responda con un suspiro, una sonrisa o una palabra que guíe.",
+      "Terminen con un largo gesto envolvente, las dos manos entre las suyas, y guarden silencio un instante."
+     ],
+     "title": "Ritual de las palmas"
+    },
+    {
+     "mood": "Un baño de pies tibio, un perfume de cítricos o de lavanda, cojines bajo las pantorrillas. La habitación parece contener el aliento.",
+     "opener": "Apoya tus pies sobre mí, cierra los ojos, y deja que te haga olvidar el resto del mundo.",
+     "steps": [
+      "Preparen una palangana con agua tibia, una toalla y una crema, y acomoden al otro con comodidad, con las piernas elevadas.",
+      "Sequen suavemente cada pie y dibujen lentos círculos bajo el arco con el pulgar, escuchando cómo cambia la respiración.",
+      "Suban hacia los tobillos con gestos largos y regulares, preguntando en un murmullo si el ritmo le conviene.",
+      "Intercambien los papeles, o simplemente quédense tumbados, pies contra pies, en el calor de la noche."
+     ],
+     "title": "Camino de pies descalzos"
+    }
+   ],
+   "fr": [
+    {
+     "mood": "Une huile tiède qui sent l'amande douce, une serviette moelleuse, la lumière basse d'une soirée sans hâte. Le monde se réduit à la chaleur de vos mains.",
+     "opener": "Donne-moi tes mains, je vais prendre tout mon temps, et tu me diras si tu veux plus doux ou plus ferme.",
+     "steps": [
+      "Réchauffez un peu d'huile ou de crème entre vos paumes, puis demandez : « Comme ça, c'est bon pour toi ? »",
+      "Prenez une main et suivez-en chaque doigt, lentement, du bout jusqu'au poignet, avec une pression légère puis plus profonde.",
+      "Changez de main, puis laissez l'autre vous répondre d'un soupir, d'un sourire ou d'un mot qui guide.",
+      "Terminez par un long geste enveloppant, les deux mains serrées dans les vôtres, et gardez le silence un instant."
+     ],
+     "title": "Rituel des paumes"
+    },
+    {
+     "mood": "Un bain de pieds tiède, un parfum d'agrumes ou de lavande, des coussins sous les mollets. La pièce semble retenir son souffle.",
+     "opener": "Pose tes pieds sur moi, ferme les yeux, et laisse-moi te faire oublier le reste du monde.",
+     "steps": [
+      "Préparez une bassine d'eau tiède, une serviette et une crème, puis installez l'autre confortablement, jambes surélevées.",
+      "Séchez doucement chaque pied, puis dessinez de lents cercles sous la voûte avec le pouce, en écoutant la respiration qui change.",
+      "Remontez vers les chevilles par de longs gestes réguliers, en demandant d'un murmure si le rythme convient.",
+      "Échangez les rôles, ou restez simplement allongés, pieds contre pieds, dans la chaleur de la soirée."
+     ],
+     "title": "Chemin des pieds nus"
+    }
+   ],
+   "it": [
+    {
+     "mood": "Un olio tiepido che sa di mandorla dolce, un asciugamano morbido, la luce bassa di una sera senza fretta. Il mondo si riduce al calore delle vostre mani.",
+     "opener": "Dammi le tue mani, mi prenderò tutto il tempo, e tu mi dirai se preferisci più dolcezza o più fermezza.",
+     "steps": [
+      "Scaldate un po' di olio o di crema tra i palmi, poi chiedete: «Così va bene per te?»",
+      "Prendete una mano e seguite ogni dito, lentamente, dalla punta al polso, con una pressione leggera e poi più profonda.",
+      "Cambiate mano, poi lasciate che l'altro vi risponda con un sospiro, un sorriso o una parola che guida.",
+      "Concludete con un lungo gesto avvolgente, le due mani strette nelle vostre, e restate in silenzio un istante."
+     ],
+     "title": "Rituale dei palmi"
+    },
+    {
+     "mood": "Un pediluvio tiepido, un profumo di agrumi o di lavanda, cuscini sotto i polpacci. La stanza sembra trattenere il respiro.",
+     "opener": "Appoggia i piedi su di me, chiudi gli occhi, e lascia che ti faccia dimenticare il resto del mondo.",
+     "steps": [
+      "Preparate una bacinella d'acqua tiepida, un asciugamano e una crema, poi sistemate l'altro comodamente, con le gambe sollevate.",
+      "Asciugate piano ogni piede, poi disegnate lenti cerchi sotto la volta plantare con il pollice, ascoltando il respiro che cambia.",
+      "Risalite verso le caviglie con gesti lunghi e regolari, chiedendo in un sussurro se il ritmo va bene.",
+      "Scambiatevi i ruoli, o restate semplicemente sdraiati, piedi contro piedi, nel calore della serata."
+     ],
+     "title": "Sentiero dei piedi nudi"
+    }
+   ]
+  },
+  "6": {
+   "de": [
+    {
+     "mood": "Eine einzige verschleierte Lampe, warme Laken, die nach Frische duften, das Haus, das nach und nach verstummt. Draußen entfernt sich die Welt, hier wird die Zeit langsamer.",
+     "opener": "Heute Abend kann die Welt warten... ich will dich, ganz nah, und sonst nichts.",
+     "steps": [
+      "Verabredet eine Uhrzeit und schaltet die Bildschirme aus, als würdet ihr eine Tür vor dem Lärm schließen.",
+      "Richtet das Schlafzimmer gemeinsam her: glatt gestrichene Laken, gedämpftes Licht, ein sanfter Duft von Lavendel oder frischer Wäsche.",
+      "Gleitet ohne bestimmtes Ziel unter die Laken, nur um die Wärme des anderen und den Rhythmus seines Atems zu spüren.",
+      "Lasst die Hände sich sanft suchen oder einfach ruhen, ganz nach dem Wunsch eines jeden."
+     ],
+     "title": "Schlafengehen im Helldunkel"
+    },
+    {
+     "mood": "Die Nacht bricht früh herein, ein Tee dampft auf dem Nachttisch, das Halbdunkel schimmert bläulich. Man hört den Regen oder die Stille, und eure Stimmen werden leiser.",
+     "opener": "Komm, ich habe mir diesen Abend für uns aufgehoben... und ich teile ihn mit niemandem.",
+     "steps": [
+      "Kündigt es schon beim Abendessen an: « Heute gehen wir früh ins Bett, nur wir zwei. »",
+      "Nehmt euch jeder einen Moment, um euch fertigzumachen, und trefft euch dann mit einem warmen Getränk wieder, ohne Übermaß.",
+      "Setzt euch einander gegenüber, Stirn an Stirn, und lasst die Stille ihre Arbeit tun.",
+      "Setzt fort mit langsamen Zärtlichkeiten oder einfach mit einer Umarmung, und flüstert einer von euch « langsam », verlangsamt ihr noch mehr."
+     ],
+     "title": "Das Ritual der blauen Stunden"
+    }
+   ],
+   "en": [
+    {
+     "mood": "A single veiled lamp, warm sheets that smell of fresh linen, the house falling quiet little by little. Outside, the world drifts away; in here, time slows down.",
+     "opener": "Tonight, the world can wait... I want you, close, with nothing else.",
+     "steps": [
+      "Agree on a time and switch off the screens, like closing a door on the noise.",
+      "Prepare the bedroom together: smoothed sheets, low light, a soft scent of lavender or fresh linen.",
+      "Slip beneath the sheets with no particular aim, just to feel each other's warmth and the rhythm of each other's breath.",
+      "Let your hands search for each other slowly, or simply rest, as each of you desires."
+     ],
+     "title": "Bedtime in Chiaroscuro"
+    },
+    {
+     "mood": "Night falls early, a tea steams on the bedside table, the half-light is tinged with blue. You hear the rain or the silence, and your voices grow lower.",
+     "opener": "Come, I saved this evening for us... and I'm sharing it with no one.",
+     "steps": [
+      "Announce it at dinner: « Tonight, we go to bed early, just the two of us. »",
+      "Each take a moment to get ready, then meet again with a warm drink, nothing excessive.",
+      "Settle face to face, forehead against forehead, and let the silence do its work.",
+      "Continue with slow caresses or a simple cuddle, and if one of you whispers « gently », you slow down even more."
+     ],
+     "title": "The Ritual of the Blue Hours"
+    }
+   ],
+   "es": [
+    {
+     "mood": "Una sola lámpara velada, sábanas tibias que huelen a limpio, la casa que poco a poco se queda en silencio. Fuera, el mundo se aleja; aquí, el tiempo se ralentiza.",
+     "opener": "Esta noche el mundo puede esperar... tengo ganas de ti, muy cerca, sin nada más.",
+     "steps": [
+      "Acordad una hora y apagad las pantallas, como quien cierra una puerta al ruido.",
+      "Preparad el dormitorio juntos: sábanas alisadas, luz tenue, un suave aroma a lavanda o a ropa limpia.",
+      "Deslizaos bajo las sábanas sin un propósito concreto, solo para sentir el calor del otro y el ritmo de su respiración.",
+      "Dejad que las manos se busquen despacio, o que simplemente se posen, según el deseo de cada uno."
+     ],
+     "title": "La noche en claroscuro"
+    },
+    {
+     "mood": "La noche cae temprano, un té humea en la mesita de noche, la penumbra es azulada. Se oye la lluvia o el silencio, y vuestras voces se vuelven más bajas.",
+     "opener": "Ven, he guardado esta noche para nosotros... y no la comparto con nadie.",
+     "steps": [
+      "Anunciadlo desde la cena: « Esta noche nos acostamos pronto, solo nosotros dos. »",
+      "Tomaos cada uno un momento para prepararos y reuníos después con una bebida caliente, sin excesos.",
+      "Sentaos frente a frente, frente contra frente, y dejad que el silencio haga su trabajo.",
+      "Seguid con caricias lentas o con un simple abrazo, y si uno de vosotros susurra « despacio », se frena todavía más."
+     ],
+     "title": "El ritual de las horas azules"
+    }
+   ],
+   "fr": [
+    {
+     "mood": "Une seule lampe voilée, des draps tièdes qui sentent le propre, la maison qui se tait peu à peu. Dehors, le monde s'éloigne, ici le temps ralentit.",
+     "opener": "Ce soir, le monde peut attendre... j'ai envie de toi, tout près, sans rien d'autre.",
+     "steps": [
+      "Convenez d'une heure et éteignez les écrans, comme on ferme une porte sur le bruit.",
+      "Préparez la chambre ensemble : draps lissés, lumière basse, une odeur douce de lavande ou de linge frais.",
+      "Glissez-vous sous les draps sans but précis, juste pour sentir la chaleur de l'autre et le rythme de son souffle.",
+      "Laissez les mains se chercher doucement, ou simplement se poser, selon l'envie de chacun."
+     ],
+     "title": "Le coucher en clair-obscur"
+    },
+    {
+     "mood": "La nuit tombe tôt, un thé fume sur la table de nuit, la pénombre est bleutée. On entend la pluie ou le silence, et vos voix deviennent plus basses.",
+     "opener": "Viens, j'ai gardé cette soirée pour nous... et je ne la partage avec personne.",
+     "steps": [
+      "Annoncez dès le dîner : « Ce soir, on se couche tôt, rien que nous deux. »",
+      "Prenez un moment chacun pour vous préparer, puis retrouvez-vous avec une boisson chaude, sans excès.",
+      "Installez-vous face à face, front contre front, et laissez le silence faire son travail.",
+      "Poursuivez par des caresses lentes ou par un simple câlin, et si l'un de vous murmure « doucement », on ralentit encore."
+     ],
+     "title": "Le rituel des heures bleues"
+    }
+   ],
+   "it": [
+    {
+     "mood": "Una sola lampada velata, lenzuola tiepide che sanno di pulito, la casa che a poco a poco tace. Fuori il mondo si allontana, qui il tempo rallenta.",
+     "opener": "Stasera il mondo può aspettare... ho voglia di te, qui accanto, senza nient'altro.",
+     "steps": [
+      "Accordatevi su un'ora e spegnete gli schermi, come si chiude una porta sul rumore.",
+      "Preparate la camera insieme: lenzuola lisce, luce bassa, un profumo dolce di lavanda o di bucato fresco.",
+      "Scivolate sotto le lenzuola senza una meta precisa, solo per sentire il calore dell'altro e il ritmo del suo respiro.",
+      "Lasciate che le mani si cerchino piano, o che semplicemente si posino, secondo il desiderio di ciascuno."
+     ],
+     "title": "La notte in chiaroscuro"
+    },
+    {
+     "mood": "La notte scende presto, un tè fuma sul comodino, la penombra è azzurrina. Si sente la pioggia o il silenzio, e le vostre voci si fanno più basse.",
+     "opener": "Vieni, ho tenuto da parte questa serata per noi... e non la divido con nessuno.",
+     "steps": [
+      "Annunciatelo già a cena: « Stasera andiamo a letto presto, solo noi due. »",
+      "Prendetevi ciascuno un momento per prepararvi, poi ritrovatevi con una bevanda calda, senza eccessi.",
+      "Sedetevi uno di fronte all'altro, fronte contro fronte, e lasciate che il silenzio faccia il suo lavoro.",
+      "Proseguite con carezze lente o con un semplice abbraccio, e se uno di voi sussurra « piano », rallentate ancora."
+     ],
+     "title": "Il rituale delle ore blu"
+    }
+   ]
+  },
+  "7": {
+   "de": [
+    {
+     "mood": "Kerzenlicht, das auf euren Gesichtern tanzt, der dezente Geschmack von Tee oder Frucht, das leise Geräusch eures Atems, der sich nähert. Alles liegt im Warten.",
+     "opener": "Beweg dich nicht... ich möchte mir Zeit nehmen.",
+     "steps": [
+      "Nähert euch langsam, Stirn an Stirn, ohne euch gleich zu küssen.",
+      "Streift zuerst den Mundwinkel, die Wange, die Schläfe, als wolltet ihr die Sehnsucht wachsen lassen.",
+      "Lasst schließlich einen ersten Kuss entstehen, ganz langsam, und haltet dann inne, um gemeinsam zu atmen.",
+      "Wechselt den Rhythmus: Einer führt, der andere folgt, dann umgekehrt, und hört dabei aufeinander."
+     ],
+     "title": "Der schwebende Kuss"
+    },
+    {
+     "mood": "Sanfte Musik im Hintergrund, das Fenster angelehnt, die frische Luft im Kontrast zur Wärme eurer Haut. Das Sofa wird zum Zufluchtsort.",
+     "opener": "Küss mich, als gäbe es keinen anderen Ort, an den wir müssten.",
+     "steps": [
+      "Wählt ein langsames Lied und bestimmt, dass es die Dauer eines einzigen Kusses sein soll, oder fast.",
+      "Legt eine Hand in den Nacken, die andere an die Wange, und öffnet die Zeit.",
+      "Variiert: ein zärtlicher Kuss, ein tieferer Kuss, ein Lächeln dazwischen, ein Hauch am Hals.",
+      "Wenn die Musik verklingt, bleibt noch einen Augenblick Wange an Wange, ohne zu sprechen."
+     ],
+     "title": "Küsse im Lauf des Abends"
+    }
+   ],
+   "en": [
+    {
+     "mood": "Candlelight dancing across your faces, the faint taste of tea or fruit, the soft sound of your breaths drawing closer. Everything is played out in the waiting.",
+     "opener": "Don't move... I want to take my time.",
+     "steps": [
+      "Draw near slowly, forehead to forehead, without kissing right away.",
+      "Brush the corner of the lips first, then the cheek, the temple, as if to let desire rise.",
+      "At last let a first kiss be born, very slow, then pause to breathe together.",
+      "Alternate the rhythms: one leads, the other follows, then switch, listening to each other."
+     ],
+     "title": "The Suspended Kiss"
+    },
+    {
+     "mood": "Soft music in the background, the window ajar, the cool air contrasting with the warmth of your skin. The sofa becomes a refuge.",
+     "opener": "Kiss me as if we had nowhere else to be.",
+     "steps": [
+      "Choose a slow song and decide that it will be the length of a single kiss, or nearly.",
+      "Place one hand on the nape of the neck, the other on the cheek, and open up time.",
+      "Vary it: a tender kiss, a deeper kiss, a smile in between, a breath against the neck.",
+      "When the music ends, stay a moment longer cheek to cheek, without speaking."
+     ],
+     "title": "Kisses Through the Evening"
+    }
+   ],
+   "es": [
+    {
+     "mood": "Una luz de vela que baila sobre vuestros rostros, el sabor discreto de un té o de una fruta, el leve sonido de vuestros alientos que se acercan. Todo se juega en la espera.",
+     "opener": "No te muevas... quiero tomarme mi tiempo.",
+     "steps": [
+      "Acercaos lentamente, frente contra frente, sin besaros enseguida.",
+      "Rozad primero la comisura de los labios, la mejilla, la sien, como para hacer crecer el deseo.",
+      "Dejad por fin que nazca un primer beso, muy lento, y haced luego una pausa para respirar juntos.",
+      "Alternad los ritmos: uno guía, el otro sigue, y después se invierte, escuchándoos."
+     ],
+     "title": "El beso suspendido"
+    },
+    {
+     "mood": "Un fondo de música suave, la ventana entreabierta, el aire fresco que contrasta con el calor de vuestras pieles. El sofá se vuelve un refugio.",
+     "opener": "Bésame como si no tuviéramos adónde ir.",
+     "steps": [
+      "Elegid una canción lenta y decidid que será la duración de un solo beso, o casi.",
+      "Poned una mano en la nuca, la otra en la mejilla, y abrid el tiempo.",
+      "Variad: un beso tierno, un beso más profundo, una sonrisa entre medias, un soplo en el cuello.",
+      "Cuando la música se detenga, quedaos un instante más mejilla contra mejilla, sin hablar."
+     ],
+     "title": "Besos al hilo de la noche"
+    }
+   ],
+   "fr": [
+    {
+     "mood": "Une lumière de bougie qui danse sur vos visages, le goût discret d'un thé ou d'un fruit, le bruit léger de vos souffles qui se rapprochent. Tout se joue dans l'attente.",
+     "opener": "Ne bouge pas... je veux prendre mon temps.",
+     "steps": [
+      "Approchez-vous lentement, front contre front, sans vous embrasser tout de suite.",
+      "Effleurez d'abord le coin des lèvres, la joue, la tempe, comme pour faire monter le désir.",
+      "Laissez enfin un premier baiser naître, très lent, puis faites une pause pour respirer ensemble.",
+      "Alternez les rythmes : l'un mène, l'autre suit, puis on inverse, en s'écoutant."
+     ],
+     "title": "Le baiser suspendu"
+    },
+    {
+     "mood": "Un fond de musique douce, la fenêtre entrouverte, l'air frais qui contraste avec la chaleur de vos peaux. Le canapé devient un refuge.",
+     "opener": "Embrasse-moi comme si nous n'avions nulle part où aller.",
+     "steps": [
+      "Choisissez une chanson lente et décidez qu'elle sera la durée d'un seul baiser, ou presque.",
+      "Posez une main sur la nuque, l'autre sur la joue, et ouvrez le temps.",
+      "Variez : un baiser tendre, un baiser plus profond, un sourire entre deux, un souffle dans le cou.",
+      "Quand la musique s'arrête, restez encore un instant joue contre joue, sans parler."
+     ],
+     "title": "Les baisers au fil du soir"
+    }
+   ],
+   "it": [
+    {
+     "mood": "Una luce di candela che danza sui vostri volti, il sapore discreto di un tè o di un frutto, il lieve rumore dei respiri che si avvicinano. Tutto si gioca nell'attesa.",
+     "opener": "Non muoverti... voglio prendermi il mio tempo.",
+     "steps": [
+      "Avvicinatevi lentamente, fronte contro fronte, senza baciarvi subito.",
+      "Sfiorate prima l'angolo delle labbra, la guancia, la tempia, come per far salire il desiderio.",
+      "Lasciate infine nascere un primo bacio, lentissimo, poi fate una pausa per respirare insieme.",
+      "Alternate i ritmi: uno guida, l'altro segue, poi si cambia, ascoltandovi."
+     ],
+     "title": "Il bacio sospeso"
+    },
+    {
+     "mood": "Un sottofondo di musica dolce, la finestra socchiusa, l'aria fresca che contrasta con il calore della pelle. Il divano diventa un rifugio.",
+     "opener": "Baciami come se non avessimo nessun posto dove andare.",
+     "steps": [
+      "Scegliete una canzone lenta e decidete che sarà la durata di un solo bacio, o quasi.",
+      "Posate una mano sulla nuca, l'altra sulla guancia, e aprite il tempo.",
+      "Variate: un bacio tenero, un bacio più profondo, un sorriso tra uno e l'altro, un respiro sul collo.",
+      "Quando la musica finisce, restate ancora un istante guancia contro guancia, senza parlare."
+     ],
+     "title": "Baci lungo la sera"
+    }
+   ]
+  },
+  "8": {
+   "de": [
+    {
+     "mood": "Zwei Kissen einander gegenüber, eine Kerze zwischen euch, goldenes Licht auf euren Gesichtern. Die Stille ist zart, fast feierlich, und jedes Wort zählt.",
+     "opener": "Sieh mich an... ich sage dir, was ich in dir sehe.",
+     "steps": [
+      "Setzt euch einander gegenüber, nah genug, um die Wärme des anderen zu spüren, und atmet einige Sekunden gemeinsam.",
+      "Einer beginnt: drei Dinge, die du am anderen liebst, langsam gesagt, ohne den Blick abzuwenden.",
+      "Der andere hört zu, ohne zu antworten, und bedankt sich dann mit einem schlichten Lächeln oder einer Geste der Hand.",
+      "Tauscht die Rollen und beendet es mit einer Umarmung oder einem Kuss, wenn ihr beide Lust darauf habt."
+     ],
+     "title": "Der Spiegel der Blicke"
+    },
+    {
+     "mood": "Aneinandergeschmiegt unter einer Decke, das Licht einer kleinen Lampe, ein Flüstern, das zum Geständnis wird. Die Worte gleiten wie eine Liebkosung.",
+     "opener": "Es gibt Dinge an dir, die ich zu selten sage... heute Abend schenke ich sie dir.",
+     "steps": [
+      "Setzt euch nebeneinander und dreht euch dann einander zu, bis ihr euch in die Augen seht.",
+      "Jeder wählt eine Eigenschaft, eine Geste, eine Erinnerung, die er am anderen liebt, und sagt sie mit leiser Stimme.",
+      "Legt eine Hand auf das Herz oder die Wange des anderen, während er spricht, um den Moment zu verankern.",
+      "Wird die Rührung zu stark, genügt ein Wort: « langsam ». Man hält inne, atmet, dann macht man weiter oder hört hier auf."
+     ],
+     "title": "Worte auf der Haut"
+    }
+   ],
+   "en": [
+    {
+     "mood": "Two cushions face to face, a candle between you, golden light on your faces. The silence is tender, almost solemn, and every word counts.",
+     "opener": "Look at me... I'm going to tell you what I see in you.",
+     "steps": [
+      "Sit facing each other, close enough to feel the other's warmth, and breathe together for a few seconds.",
+      "One begins: three things you love about the other, said slowly, without looking away.",
+      "The other listens without replying, then thanks them with a simple smile or a gesture of the hand.",
+      "Swap roles, then finish with a cuddle or a kiss, if you both wish."
+     ],
+     "title": "The Mirror of Glances"
+    },
+    {
+     "mood": "Nestled against each other under a blanket, the glow of a small lamp, a murmur turning into a confidence. Words glide like a caress.",
+     "opener": "There are things about you I don't say enough... tonight, I give them to you.",
+     "steps": [
+      "Settle side by side, then turn toward each other until you're looking into each other's eyes.",
+      "Each of you chooses a quality, a gesture, a memory you love about the other, and says it in a low voice.",
+      "Rest a hand on the other's heart or cheek while they speak, to anchor the moment.",
+      "If the emotion is too strong, one word is enough: « gently ». You pause, breathe, then resume or stop there."
+     ],
+     "title": "Words on the Skin"
+    }
+   ],
+   "es": [
+    {
+     "mood": "Dos cojines frente a frente, una vela entre vosotros, la luz dorada sobre vuestros rostros. El silencio es tierno, casi solemne, y cada palabra cuenta.",
+     "opener": "Mírame... voy a decirte lo que veo en ti.",
+     "steps": [
+      "Sentaos frente a frente, lo bastante cerca para sentir el calor del otro, y respirad juntos unos segundos.",
+      "Uno empieza: tres cosas que amas del otro, dichas despacio, sin apartar la mirada.",
+      "El otro escucha sin responder y luego agradece con una simple sonrisa o un gesto de la mano.",
+      "Cambiad los papeles y terminad con un abrazo o un beso, si ambos lo deseáis."
+     ],
+     "title": "El espejo de las miradas"
+    },
+    {
+     "mood": "Acurrucados el uno contra el otro bajo una manta, la luz de una pequeña lámpara, un murmullo que se vuelve confidencia. Las palabras se deslizan como una caricia.",
+     "opener": "Hay cosas de ti que no digo lo suficiente... esta noche te las ofrezco.",
+     "steps": [
+      "Acomodaos uno junto al otro y giraos después el uno hacia el otro hasta miraros a los ojos.",
+      "Cada uno elige una cualidad, un gesto, un recuerdo que ama del otro, y lo dice en voz baja.",
+      "Poned una mano sobre el corazón o la mejilla del otro mientras habla, para anclar el momento.",
+      "Si la emoción es demasiado fuerte, basta una palabra: « despacio ». Se hace una pausa, se respira, y se continúa o se termina ahí."
+     ],
+     "title": "Palabras sobre la piel"
+    }
+   ],
+   "fr": [
+    {
+     "mood": "Deux coussins face à face, une bougie entre vous, la lumière dorée sur vos visages. Le silence est tendre, presque solennel, et chaque mot compte.",
+     "opener": "Regarde-moi... je vais te dire ce que je vois en toi.",
+     "steps": [
+      "Asseyez-vous face à face, assez proches pour sentir la chaleur de l'autre, et respirez ensemble quelques secondes.",
+      "L'un commence : trois choses que tu aimes chez l'autre, dites lentement, sans détourner les yeux.",
+      "L'autre écoute sans répondre, puis remercie d'un simple sourire ou d'un geste de la main.",
+      "Inversez les rôles, puis terminez par un câlin ou un baiser, si vous en avez envie tous les deux."
+     ],
+     "title": "Le miroir des regards"
+    },
+    {
+     "mood": "Lovés l'un contre l'autre sous un plaid, la lumière d'une petite lampe, un murmure qui se fait confidence. Les mots glissent comme une caresse.",
+     "opener": "Il y a des choses chez toi que je ne dis pas assez... ce soir, je te les offre.",
+     "steps": [
+      "Installez-vous côte à côte, puis tournez-vous l'un vers l'autre jusqu'à vous voir dans les yeux.",
+      "Chacun choisit une qualité, un geste, un souvenir qu'il aime chez l'autre, et le dit à voix basse.",
+      "Posez une main sur le coeur ou sur la joue de l'autre pendant qu'il parle, pour ancrer le moment.",
+      "Si l'émotion est trop forte, un mot suffit : « doucement ». On marque une pause, on respire, puis on reprend ou on s'arrête là."
+     ],
+     "title": "Les mots sur la peau"
+    }
+   ],
+   "it": [
+    {
+     "mood": "Due cuscini uno di fronte all'altro, una candela tra voi, la luce dorata sui volti. Il silenzio è tenero, quasi solenne, e ogni parola conta.",
+     "opener": "Guardami... ti dirò ciò che vedo in te.",
+     "steps": [
+      "Sedetevi uno di fronte all'altro, abbastanza vicini da sentire il calore dell'altro, e respirate insieme per qualche secondo.",
+      "Uno comincia: tre cose che ami dell'altro, dette lentamente, senza distogliere lo sguardo.",
+      "L'altro ascolta senza rispondere, poi ringrazia con un semplice sorriso o con un gesto della mano.",
+      "Invertite i ruoli, poi concludete con un abbraccio o un bacio, se lo desiderate entrambi."
+     ],
+     "title": "Lo specchio degli sguardi"
+    },
+    {
+     "mood": "Rannicchiati l'uno contro l'altro sotto un plaid, la luce di una piccola lampada, un sussurro che si fa confidenza. Le parole scivolano come una carezza.",
+     "opener": "Ci sono cose di te che non dico abbastanza... stasera te le offro.",
+     "steps": [
+      "Mettetevi uno accanto all'altro, poi voltatevi l'uno verso l'altro finché non vi guardate negli occhi.",
+      "Ciascuno sceglie una qualità, un gesto, un ricordo che ama dell'altro, e lo dice a voce bassa.",
+      "Posate una mano sul cuore o sulla guancia dell'altro mentre parla, per ancorare il momento.",
+      "Se l'emozione è troppo forte, basta una parola: « piano ». Ci si ferma, si respira, poi si riprende o ci si ferma lì."
+     ],
+     "title": "Parole sulla pelle"
+    }
+   ]
+  }
+ },
+ "updated": "2026-12-20",
+ "version": 1
+}
