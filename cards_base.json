@@ -1,0 +1,1617 @@
+[
+{
+"index": 0,
+"deck": "douceur",
+"fr": "Un long massage du dos, sans se presser"
+},
+{
+"index": 1,
+"deck": "douceur",
+"fr": "Une soirée à la bougie, rien que nous deux"
+},
+{
+"index": 2,
+"deck": "douceur",
+"fr": "Prendre un bain ensemble"
+},
+{
+"index": 3,
+"deck": "douceur",
+"fr": "Se câliner longtemps, sans rien d'autre au programme"
+},
+{
+"index": 4,
+"deck": "douceur",
+"fr": "Choisir la musique de la soirée"
+},
+{
+"index": 5,
+"deck": "douceur",
+"fr": "Un massage des pieds et des mains"
+},
+{
+"index": 6,
+"deck": "douceur",
+"fr": "Se coucher plus tôt, juste pour nous"
+},
+{
+"index": 7,
+"deck": "douceur",
+"fr": "Des baisers lents, qui durent"
+},
+{
+"index": 8,
+"deck": "douceur",
+"fr": "Se dire ce qu'on aime chez l'autre, les yeux dans les yeux"
+},
+{
+"index": 9,
+"deck": "douceur",
+"fr": "Un dîner aux chandelles à la maison"
+},
+{
+"index": 10,
+"deck": "douceur",
+"fr": "Une douche à deux"
+},
+{
+"index": 11,
+"deck": "douceur",
+"fr": "Se déshabiller mutuellement, lentement"
+},
+{
+"index": 12,
+"deck": "douceur",
+"fr": "Se réveiller en douceur le dimanche matin"
+},
+{
+"index": 13,
+"deck": "douceur",
+"fr": "Danser un slow dans le salon"
+},
+{
+"index": 14,
+"deck": "douceur",
+"fr": "Un message coquin dans la journée"
+},
+{
+"index": 15,
+"deck": "douceur",
+"fr": "Des caresses les yeux fermés"
+},
+{
+"index": 16,
+"deck": "douceur",
+"fr": "Une soirée sans écran"
+},
+{
+"index": 17,
+"deck": "douceur",
+"fr": "Un petit-déjeuner au lit"
+},
+{
+"index": 18,
+"deck": "douceur",
+"fr": "Un week-end rien que pour nous"
+},
+{
+"index": 19,
+"deck": "douceur",
+"fr": "Une surprise romantique préparée par l'un de nous"
+},
+{
+"index": 20,
+"deck": "douceur",
+"fr": "Se regarder simplement, en silence, quelques minutes"
+},
+{
+"index": 21,
+"deck": "douceur",
+"fr": "Un jeu de séduction comme au début"
+},
+{
+"index": 22,
+"deck": "douceur",
+"fr": "Dormir peau contre peau"
+},
+{
+"index": 23,
+"deck": "douceur",
+"fr": "Choisir une tenue qui plaît à l'autre"
+},
+{
+"index": 24,
+"deck": "douceur",
+"fr": "Un rendez-vous en amoureux comme le premier jour"
+},
+{
+"index": 25,
+"deck": "douceur",
+"fr": "Prendre son temps, sans objectif"
+},
+{
+"index": 26,
+"deck": "douceur",
+"fr": "Se murmurer des mots doux"
+},
+{
+"index": 27,
+"deck": "douceur",
+"fr": "Un massage à l'huile parfumée"
+},
+{
+"index": 28,
+"deck": "douceur",
+"fr": "Un câlin le matin avant de se lever"
+},
+{
+"index": 29,
+"deck": "douceur",
+"fr": "Parler de ce qui nous fait du bien"
+},
+{
+"index": 30,
+"deck": "douceur",
+"fr": "Un massage à la bougie"
+},
+{
+"index": 31,
+"deck": "douceur",
+"fr": "Un massage à l'huile parfumée"
+},
+{
+"index": 32,
+"deck": "douceur",
+"fr": "Un massage en musique"
+},
+{
+"index": 33,
+"deck": "douceur",
+"fr": "Un massage les yeux fermés"
+},
+{
+"index": 34,
+"deck": "douceur",
+"fr": "Un massage avant de dormir"
+},
+{
+"index": 35,
+"deck": "douceur",
+"fr": "Un massage dans la pénombre"
+},
+{
+"index": 36,
+"deck": "douceur",
+"fr": "Un massage au réveil"
+},
+{
+"index": 37,
+"deck": "douceur",
+"fr": "Un massage sans dire un mot"
+},
+{
+"index": 38,
+"deck": "douceur",
+"fr": "Un massage du dos aux pieds"
+},
+{
+"index": 39,
+"deck": "douceur",
+"fr": "Un massage qui dure longtemps"
+},
+{
+"index": 40,
+"deck": "douceur",
+"fr": "Des baisers très lents"
+},
+{
+"index": 41,
+"deck": "douceur",
+"fr": "Des baisers dans le cou"
+},
+{
+"index": 42,
+"deck": "douceur",
+"fr": "Des baisers au réveil"
+},
+{
+"index": 43,
+"deck": "douceur",
+"fr": "Des baisers sous la douche"
+},
+{
+"index": 44,
+"deck": "douceur",
+"fr": "Des baisers en musique"
+},
+{
+"index": 45,
+"deck": "douceur",
+"fr": "Des baisers sans s'arrêter"
+},
+{
+"index": 46,
+"deck": "douceur",
+"fr": "Des baisers les yeux fermés"
+},
+{
+"index": 47,
+"deck": "douceur",
+"fr": "Des baisers dans la cuisine"
+},
+{
+"index": 48,
+"deck": "douceur",
+"fr": "Des baisers sur le canapé"
+},
+{
+"index": 49,
+"deck": "douceur",
+"fr": "Des baisers en rentrant du travail"
+},
+{
+"index": 50,
+"deck": "douceur",
+"fr": "Un long câlin sur le canapé"
+},
+{
+"index": 51,
+"deck": "douceur",
+"fr": "Un long câlin avant de dormir"
+},
+{
+"index": 52,
+"deck": "douceur",
+"fr": "Un long câlin au réveil"
+},
+{
+"index": 53,
+"deck": "douceur",
+"fr": "Un long câlin sous la couette"
+},
+{
+"index": 54,
+"deck": "douceur",
+"fr": "Un long câlin en regardant la pluie"
+},
+{
+"index": 55,
+"deck": "douceur",
+"fr": "Un long câlin dans le noir"
+},
+{
+"index": 56,
+"deck": "douceur",
+"fr": "Un long câlin sans parler"
+},
+{
+"index": 57,
+"deck": "douceur",
+"fr": "Un long câlin en musique"
+},
+{
+"index": 58,
+"deck": "douceur",
+"fr": "Des caresses dans le dos"
+},
+{
+"index": 59,
+"deck": "douceur",
+"fr": "Des caresses dans les cheveux"
+},
+{
+"index": 60,
+"deck": "douceur",
+"fr": "Des caresses du bout des doigts"
+},
+{
+"index": 61,
+"deck": "douceur",
+"fr": "Des caresses en musique"
+},
+{
+"index": 62,
+"deck": "douceur",
+"fr": "Des caresses avant de dormir"
+},
+{
+"index": 63,
+"deck": "douceur",
+"fr": "Des caresses les yeux fermés"
+},
+{
+"index": 64,
+"deck": "douceur",
+"fr": "Des caresses sous la couette"
+},
+{
+"index": 65,
+"deck": "douceur",
+"fr": "Des caresses très lentes"
+},
+{
+"index": 66,
+"deck": "douceur",
+"fr": "Un bain à deux à la bougie"
+},
+{
+"index": 67,
+"deck": "douceur",
+"fr": "Un bain à deux avec de la musique douce"
+},
+{
+"index": 68,
+"deck": "douceur",
+"fr": "Un bain à deux avec des huiles parfumées"
+},
+{
+"index": 69,
+"deck": "douceur",
+"fr": "Un bain à deux après une longue journée"
+},
+{
+"index": 70,
+"deck": "douceur",
+"fr": "Un bain à deux sans parler"
+},
+{
+"index": 71,
+"deck": "douceur",
+"fr": "Un bain à deux avec un verre de vin"
+},
+{
+"index": 72,
+"deck": "douceur",
+"fr": "Un bain à deux au réveil le week-end"
+},
+{
+"index": 73,
+"deck": "douceur",
+"fr": "Un slow dans le salon"
+},
+{
+"index": 74,
+"deck": "douceur",
+"fr": "Un slow à la lueur d'une bougie"
+},
+{
+"index": 75,
+"deck": "douceur",
+"fr": "Un slow pieds nus"
+},
+{
+"index": 76,
+"deck": "douceur",
+"fr": "Un slow sur notre chanson"
+},
+{
+"index": 77,
+"deck": "douceur",
+"fr": "Un slow les yeux fermés"
+},
+{
+"index": 78,
+"deck": "douceur",
+"fr": "Un slow dans la cuisine"
+},
+{
+"index": 79,
+"deck": "douceur",
+"fr": "Un slow en pleine nuit"
+},
+{
+"index": 80,
+"deck": "douceur",
+"fr": "Se déshabiller lentement à la bougie"
+},
+{
+"index": 81,
+"deck": "douceur",
+"fr": "Se déshabiller lentement en musique"
+},
+{
+"index": 82,
+"deck": "douceur",
+"fr": "Se déshabiller lentement dans la pénombre"
+},
+{
+"index": 83,
+"deck": "douceur",
+"fr": "Se déshabiller lentement l'un après l'autre"
+},
+{
+"index": 84,
+"deck": "douceur",
+"fr": "Se déshabiller lentement sans se quitter des yeux"
+},
+{
+"index": 85,
+"deck": "douceur",
+"fr": "Se déshabiller lentement en se souriant"
+},
+{
+"index": 86,
+"deck": "douceur",
+"fr": "Se déshabiller lentement au retour d'une sortie"
+},
+{
+"index": 87,
+"deck": "douceur",
+"fr": "Se murmurer des mots doux avant de dormir"
+},
+{
+"index": 88,
+"deck": "douceur",
+"fr": "Se murmurer des mots doux au réveil"
+},
+{
+"index": 89,
+"deck": "douceur",
+"fr": "Se murmurer des mots doux dans le noir"
+},
+{
+"index": 90,
+"deck": "douceur",
+"fr": "Se murmurer des mots doux en se serrant fort"
+},
+{
+"index": 91,
+"deck": "douceur",
+"fr": "Se murmurer des mots doux sur le canapé"
+},
+{
+"index": 92,
+"deck": "douceur",
+"fr": "Se murmurer des mots doux en se regardant"
+},
+{
+"index": 93,
+"deck": "douceur",
+"fr": "Se murmurer des mots doux sous la douche"
+},
+{
+"index": 94,
+"deck": "douceur",
+"fr": "Un dîner aux chandelles"
+},
+{
+"index": 95,
+"deck": "douceur",
+"fr": "Un dîner à la maison, rien que nous deux"
+},
+{
+"index": 96,
+"deck": "douceur",
+"fr": "Un dîner avec nos plats préférés"
+},
+{
+"index": 97,
+"deck": "douceur",
+"fr": "Un dîner au lit"
+},
+{
+"index": 98,
+"deck": "douceur",
+"fr": "Un dîner sur la terrasse"
+},
+{
+"index": 99,
+"deck": "douceur",
+"fr": "Un dîner sans écran"
+},
+{
+"index": 100,
+"deck": "douceur",
+"fr": "Un dîner en tenue élégante"
+},
+{
+"index": 101,
+"deck": "douceur",
+"fr": "Un dîner avec un dessert à partager"
+},
+{
+"index": 102,
+"deck": "douceur",
+"fr": "Dormir enlacés"
+},
+{
+"index": 103,
+"deck": "douceur",
+"fr": "Dormir peau contre peau"
+},
+{
+"index": 104,
+"deck": "douceur",
+"fr": "Dormir dans les bras l'un de l'autre"
+},
+{
+"index": 105,
+"deck": "douceur",
+"fr": "Dormir la main dans la main"
+},
+{
+"index": 106,
+"deck": "douceur",
+"fr": "Dormir tout contre l'autre"
+},
+{
+"index": 107,
+"deck": "douceur",
+"fr": "Dormir sans mettre de réveil"
+},
+{
+"index": 108,
+"deck": "douceur",
+"fr": "Une soirée lumières tamisées"
+},
+{
+"index": 109,
+"deck": "douceur",
+"fr": "Une soirée sans téléphone"
+},
+{
+"index": 110,
+"deck": "douceur",
+"fr": "Une soirée films et câlins"
+},
+{
+"index": 111,
+"deck": "douceur",
+"fr": "Une soirée jeux de séduction"
+},
+{
+"index": 112,
+"deck": "douceur",
+"fr": "Une soirée massages et musique"
+},
+{
+"index": 113,
+"deck": "douceur",
+"fr": "Une soirée rien que nous deux"
+},
+{
+"index": 114,
+"deck": "douceur",
+"fr": "Une soirée en pyjamas assortis"
+},
+{
+"index": 115,
+"deck": "douceur",
+"fr": "Un petit mot doux glissé dans la poche"
+},
+{
+"index": 116,
+"deck": "douceur",
+"fr": "Un petit mot doux sur le miroir"
+},
+{
+"index": 117,
+"deck": "douceur",
+"fr": "Un petit mot doux dans le sac"
+},
+{
+"index": 118,
+"deck": "douceur",
+"fr": "Un petit mot doux par message le matin"
+},
+{
+"index": 119,
+"deck": "douceur",
+"fr": "Un petit mot doux sur l'oreiller"
+},
+{
+"index": 120,
+"deck": "douceur",
+"fr": "Un petit mot doux dans la boîte aux lettres"
+},
+{
+"index": 121,
+"deck": "complices",
+"fr": "Dire à voix haute ce qu'on aime le plus dans notre intimité"
+},
+{
+"index": 122,
+"deck": "complices",
+"fr": "Un jeu de rôle léger : se rencontrer comme deux inconnus dans un bar"
+},
+{
+"index": 123,
+"deck": "complices",
+"fr": "Écrire à l'autre un petit scénario de soirée"
+},
+{
+"index": 124,
+"deck": "complices",
+"fr": "Une soirée où l'un mène, l'autre se laisse faire"
+},
+{
+"index": 125,
+"deck": "complices",
+"fr": "Changer d'ambiance : lumière, musique, parfum"
+},
+{
+"index": 126,
+"deck": "complices",
+"fr": "Les yeux bandés, deviner les caresses"
+},
+{
+"index": 127,
+"deck": "complices",
+"fr": "Un défi : une soirée sans parler"
+},
+{
+"index": 128,
+"deck": "complices",
+"fr": "Choisir ensemble une tenue plus audacieuse"
+},
+{
+"index": 129,
+"deck": "complices",
+"fr": "Une nuit à l'hôtel, comme en voyage"
+},
+{
+"index": 130,
+"deck": "complices",
+"fr": "Confier un fantasme doux, sans aucune obligation de le réaliser"
+},
+{
+"index": 131,
+"deck": "complices",
+"fr": "Un jeu de dés coquin"
+},
+{
+"index": 132,
+"deck": "complices",
+"fr": "Prendre l'initiative à tour de rôle pendant toute une semaine"
+},
+{
+"index": 133,
+"deck": "complices",
+"fr": "Un jeu de rôle : inconnus dans un bar"
+},
+{
+"index": 134,
+"deck": "complices",
+"fr": "Un jeu de rôle : rencontre dans un hôtel de luxe"
+},
+{
+"index": 135,
+"deck": "complices",
+"fr": "Un jeu de rôle : retrouvailles après des années"
+},
+{
+"index": 136,
+"deck": "complices",
+"fr": "Un jeu de rôle : voyageurs dans un train de nuit"
+},
+{
+"index": 137,
+"deck": "complices",
+"fr": "Un jeu de rôle : premier rendez-vous"
+},
+{
+"index": 138,
+"deck": "complices",
+"fr": "Un jeu de rôle : vacances sur une île"
+},
+{
+"index": 139,
+"deck": "complices",
+"fr": "Un jeu de rôle : invités à un bal masqué"
+},
+{
+"index": 140,
+"deck": "complices",
+"fr": "Une tenue choisie par l'autre"
+},
+{
+"index": 141,
+"deck": "complices",
+"fr": "Une tenue plus audacieuse que d'habitude"
+},
+{
+"index": 142,
+"deck": "complices",
+"fr": "Une tenue de soirée, juste pour la maison"
+},
+{
+"index": 143,
+"deck": "complices",
+"fr": "Une tenue qui fait de l'effet"
+},
+{
+"index": 144,
+"deck": "complices",
+"fr": "Une tenue gardée secrète jusqu'au dernier moment"
+},
+{
+"index": 145,
+"deck": "complices",
+"fr": "Une tenue portée toute la soirée avec un sourire en coin"
+},
+{
+"index": 146,
+"deck": "complices",
+"fr": "Un jeu de séduction toute la journée"
+},
+{
+"index": 147,
+"deck": "complices",
+"fr": "Un jeu de séduction par messages codés"
+},
+{
+"index": 148,
+"deck": "complices",
+"fr": "Un jeu de séduction avec des regards seulement"
+},
+{
+"index": 149,
+"deck": "complices",
+"fr": "Un jeu de séduction en se frôlant à peine"
+},
+{
+"index": 150,
+"deck": "complices",
+"fr": "Un jeu de séduction avec un défi à relever"
+},
+{
+"index": 151,
+"deck": "complices",
+"fr": "Un jeu de séduction qui dure jusqu'au soir"
+},
+{
+"index": 152,
+"deck": "complices",
+"fr": "Un jeu de séduction en public, sans que personne ne s'en doute"
+},
+{
+"index": 153,
+"deck": "complices",
+"fr": "Un jeu de dés coquin"
+},
+{
+"index": 154,
+"deck": "complices",
+"fr": "Un jeu de dés avec une action par face"
+},
+{
+"index": 155,
+"deck": "complices",
+"fr": "Un jeu de dés pour décider qui commence"
+},
+{
+"index": 156,
+"deck": "complices",
+"fr": "Un jeu de dés avec des gages doux"
+},
+{
+"index": 157,
+"deck": "complices",
+"fr": "Un jeu de dés en version lente"
+},
+{
+"index": 158,
+"deck": "complices",
+"fr": "Un jeu de dés sans paroles"
+},
+{
+"index": 159,
+"deck": "complices",
+"fr": "Les yeux bandés : deviner les caresses"
+},
+{
+"index": 160,
+"deck": "complices",
+"fr": "Les yeux bandés : suivre la voix de l'autre"
+},
+{
+"index": 161,
+"deck": "complices",
+"fr": "Les yeux bandés : avec une musique choisie par l'autre"
+},
+{
+"index": 162,
+"deck": "complices",
+"fr": "Les yeux bandés : pour découvrir une surprise"
+},
+{
+"index": 163,
+"deck": "complices",
+"fr": "Les yeux bandés : goûter à quelque chose"
+},
+{
+"index": 164,
+"deck": "complices",
+"fr": "Un massage sensuel, chacun son tour"
+},
+{
+"index": 165,
+"deck": "complices",
+"fr": "Un massage avec une huile chauffante"
+},
+{
+"index": 166,
+"deck": "complices",
+"fr": "Un massage qui s'attarde où l'on veut"
+},
+{
+"index": 167,
+"deck": "complices",
+"fr": "Un massage en suivant les consignes de l'autre"
+},
+{
+"index": 168,
+"deck": "complices",
+"fr": "Un massage les yeux bandés"
+},
+{
+"index": 169,
+"deck": "complices",
+"fr": "Un massage à la lueur d'une bougie"
+},
+{
+"index": 170,
+"deck": "complices",
+"fr": "Un défi : une soirée sans parler"
+},
+{
+"index": 171,
+"deck": "complices",
+"fr": "Un défi : un baiser par heure"
+},
+{
+"index": 172,
+"deck": "complices",
+"fr": "Un défi : séduire l'autre comme au premier jour"
+},
+{
+"index": 173,
+"deck": "complices",
+"fr": "Un défi : se surprendre trois fois dans la semaine"
+},
+{
+"index": 174,
+"deck": "complices",
+"fr": "Un défi : ne se toucher qu'avec les lèvres pendant dix minutes"
+},
+{
+"index": 175,
+"deck": "complices",
+"fr": "Une soirée où l'un mène, l'autre se laisse faire"
+},
+{
+"index": 176,
+"deck": "complices",
+"fr": "Une soirée où on inverse les rôles"
+},
+{
+"index": 177,
+"deck": "complices",
+"fr": "Une soirée où chacun a droit à trois souhaits"
+},
+{
+"index": 178,
+"deck": "complices",
+"fr": "Une soirée où on se dit tout ce qu'on aime"
+},
+{
+"index": 179,
+"deck": "complices",
+"fr": "Une soirée où on se frôle sans se toucher"
+},
+{
+"index": 180,
+"deck": "complices",
+"fr": "Une soirée où on s'écrit au lieu de parler"
+},
+{
+"index": 181,
+"deck": "complices",
+"fr": "Un scénario écrit par l'un pour l'autre"
+},
+{
+"index": 182,
+"deck": "complices",
+"fr": "Un scénario tiré au sort"
+},
+{
+"index": 183,
+"deck": "complices",
+"fr": "Un scénario préparé à l'avance"
+},
+{
+"index": 184,
+"deck": "complices",
+"fr": "Un scénario avec un mot de passe secret"
+},
+{
+"index": 185,
+"deck": "complices",
+"fr": "Un scénario joué comme au théâtre"
+},
+{
+"index": 186,
+"deck": "complices",
+"fr": "Un scénario en trois actes"
+},
+{
+"index": 187,
+"deck": "complices",
+"fr": "Une nuit à l'hôtel, comme en voyage"
+},
+{
+"index": 188,
+"deck": "complices",
+"fr": "Une nuit dans un lieu inattendu"
+},
+{
+"index": 189,
+"deck": "complices",
+"fr": "Une nuit où l'on ne dort presque pas"
+},
+{
+"index": 190,
+"deck": "complices",
+"fr": "Une nuit avec rendez-vous à minuit"
+},
+{
+"index": 191,
+"deck": "complices",
+"fr": "Une nuit où l'on se redécouvre"
+},
+{
+"index": 192,
+"deck": "complices",
+"fr": "Une nuit avec des surprises cachées"
+},
+{
+"index": 193,
+"deck": "complices",
+"fr": "Un fantasme doux murmuré à l'oreille"
+},
+{
+"index": 194,
+"deck": "complices",
+"fr": "Un fantasme doux écrit sur un papier"
+},
+{
+"index": 195,
+"deck": "complices",
+"fr": "Un fantasme doux raconté sans détails"
+},
+{
+"index": 196,
+"deck": "complices",
+"fr": "Un fantasme doux chacun le sien, sans obligation"
+},
+{
+"index": 197,
+"deck": "complices",
+"fr": "Un fantasme doux partagé sans jugement"
+},
+{
+"index": 198,
+"deck": "complices",
+"fr": "Un fantasme doux joué en version légère"
+},
+{
+"index": 199,
+"deck": "aventure",
+"fr": "Changer de pièce, pour une fois"
+},
+{
+"index": 200,
+"deck": "aventure",
+"fr": "Une surprise préparée à l'avance par l'un des deux"
+},
+{
+"index": 201,
+"deck": "aventure",
+"fr": "Un week-end à thème"
+},
+{
+"index": 202,
+"deck": "aventure",
+"fr": "Essayer quelque chose de nouveau, tiré au hasard"
+},
+{
+"index": 203,
+"deck": "aventure",
+"fr": "Prolonger les préliminaires bien plus longtemps que d'habitude"
+},
+{
+"index": 204,
+"deck": "aventure",
+"fr": "Un jeu d'attente : un message le matin, des retrouvailles le soir"
+},
+{
+"index": 205,
+"deck": "aventure",
+"fr": "Un accessoire choisi à deux"
+},
+{
+"index": 206,
+"deck": "aventure",
+"fr": "Une soirée où chacun peut dire stop à tout moment, sans explication"
+},
+{
+"index": 207,
+"deck": "aventure",
+"fr": "Se raconter nos plus beaux souvenirs intimes"
+},
+{
+"index": 208,
+"deck": "aventure",
+"fr": "Une escapade dans un lieu insolite : cabane, spa, chambre d'hôtes"
+},
+{
+"index": 209,
+"deck": "aventure",
+"fr": "Créer notre propre rituel du soir"
+},
+{
+"index": 210,
+"deck": "aventure",
+"fr": "Un massage sensuel complet, chacun son tour"
+},
+{
+"index": 211,
+"deck": "aventure",
+"fr": "Changer de lieu : dans la maison, pour une fois"
+},
+{
+"index": 212,
+"deck": "aventure",
+"fr": "Changer de lieu : une nuit à l'hôtel"
+},
+{
+"index": 213,
+"deck": "aventure",
+"fr": "Changer de lieu : un week-end surprise"
+},
+{
+"index": 214,
+"deck": "aventure",
+"fr": "Changer de lieu : un chalet isolé"
+},
+{
+"index": 215,
+"deck": "aventure",
+"fr": "Changer de lieu : une chambre d'hôtes de charme"
+},
+{
+"index": 216,
+"deck": "aventure",
+"fr": "Changer de lieu : un spa avec chambre"
+},
+{
+"index": 217,
+"deck": "aventure",
+"fr": "Changer de lieu : une cabane dans les arbres"
+},
+{
+"index": 218,
+"deck": "aventure",
+"fr": "Un week-end à thème"
+},
+{
+"index": 219,
+"deck": "aventure",
+"fr": "Un week-end surprise organisé par l'un de nous"
+},
+{
+"index": 220,
+"deck": "aventure",
+"fr": "Un week-end sans téléphone"
+},
+{
+"index": 221,
+"deck": "aventure",
+"fr": "Un week-end sous le signe de la séduction"
+},
+{
+"index": 222,
+"deck": "aventure",
+"fr": "Un week-end où l'autre décide de tout"
+},
+{
+"index": 223,
+"deck": "aventure",
+"fr": "Un week-end dans un lieu où l'on ne connaît personne"
+},
+{
+"index": 224,
+"deck": "aventure",
+"fr": "Un week-end avec un programme tiré au sort"
+},
+{
+"index": 225,
+"deck": "aventure",
+"fr": "Essayer quelque chose de nouveau, tiré au hasard"
+},
+{
+"index": 226,
+"deck": "aventure",
+"fr": "Essayer un nouveau rituel du soir"
+},
+{
+"index": 227,
+"deck": "aventure",
+"fr": "Essayer un nouveau moment de la journée"
+},
+{
+"index": 228,
+"deck": "aventure",
+"fr": "Essayer un nouveau parfum d'ambiance"
+},
+{
+"index": 229,
+"deck": "aventure",
+"fr": "Essayer une nouvelle playlist de soirée"
+},
+{
+"index": 230,
+"deck": "aventure",
+"fr": "Essayer une nouvelle façon de se dire bonne nuit"
+},
+{
+"index": 231,
+"deck": "aventure",
+"fr": "Essayer une soirée à thème"
+},
+{
+"index": 232,
+"deck": "aventure",
+"fr": "Une surprise préparée à l'avance"
+},
+{
+"index": 233,
+"deck": "aventure",
+"fr": "Une surprise livrée à la maison"
+},
+{
+"index": 234,
+"deck": "aventure",
+"fr": "Une surprise cachée dans la chambre"
+},
+{
+"index": 235,
+"deck": "aventure",
+"fr": "Une surprise racontée par message"
+},
+{
+"index": 236,
+"deck": "aventure",
+"fr": "Une surprise à ouvrir à minuit"
+},
+{
+"index": 237,
+"deck": "aventure",
+"fr": "Une surprise pour l'anniversaire de notre rencontre"
+},
+{
+"index": 238,
+"deck": "aventure",
+"fr": "Un jeu d'attente : un message le matin, retrouvailles le soir"
+},
+{
+"index": 239,
+"deck": "aventure",
+"fr": "Un jeu d'attente : pas de contact jusqu'au soir"
+},
+{
+"index": 240,
+"deck": "aventure",
+"fr": "Un jeu d'attente : un indice à chaque heure"
+},
+{
+"index": 241,
+"deck": "aventure",
+"fr": "Un jeu d'attente : un compte à rebours"
+},
+{
+"index": 242,
+"deck": "aventure",
+"fr": "Un jeu d'attente : une promesse à tenir"
+},
+{
+"index": 243,
+"deck": "aventure",
+"fr": "Un jeu d'attente : qui dure toute la semaine"
+},
+{
+"index": 244,
+"deck": "aventure",
+"fr": "Un accessoire choisi à deux"
+},
+{
+"index": 245,
+"deck": "aventure",
+"fr": "Un accessoire offert par l'un à l'autre"
+},
+{
+"index": 246,
+"deck": "aventure",
+"fr": "Un accessoire tiré au sort"
+},
+{
+"index": 247,
+"deck": "aventure",
+"fr": "Un accessoire pour pimenter la soirée"
+},
+{
+"index": 248,
+"deck": "aventure",
+"fr": "Un accessoire choisi en couple en boutique"
+},
+{
+"index": 249,
+"deck": "aventure",
+"fr": "Un accessoire caché dans la chambre"
+},
+{
+"index": 250,
+"deck": "aventure",
+"fr": "Une escapade dans une cabane perchée"
+},
+{
+"index": 251,
+"deck": "aventure",
+"fr": "Une escapade dans un chalet"
+},
+{
+"index": 252,
+"deck": "aventure",
+"fr": "Une escapade dans une chambre d'hôtes"
+},
+{
+"index": 253,
+"deck": "aventure",
+"fr": "Une escapade près d'un lac"
+},
+{
+"index": 254,
+"deck": "aventure",
+"fr": "Une escapade au bord de la mer hors saison"
+},
+{
+"index": 255,
+"deck": "aventure",
+"fr": "Une escapade dans une ville qu'on ne connaît pas"
+},
+{
+"index": 256,
+"deck": "aventure",
+"fr": "Des préliminaires bien plus longs que d'habitude"
+},
+{
+"index": 257,
+"deck": "aventure",
+"fr": "Des préliminaires sans objectif précis"
+},
+{
+"index": 258,
+"deck": "aventure",
+"fr": "Des préliminaires à tour de rôle"
+},
+{
+"index": 259,
+"deck": "aventure",
+"fr": "Des préliminaires sans montre"
+},
+{
+"index": 260,
+"deck": "aventure",
+"fr": "Des préliminaires qui commencent dès le matin"
+},
+{
+"index": 261,
+"deck": "aventure",
+"fr": "Des préliminaires avec une seule règle : prendre son temps"
+},
+{
+"index": 262,
+"deck": "aventure",
+"fr": "Un rituel du soir, rien que pour nous"
+},
+{
+"index": 263,
+"deck": "aventure",
+"fr": "Un rituel du dimanche matin"
+},
+{
+"index": 264,
+"deck": "aventure",
+"fr": "Un rituel d'avant la nuit"
+},
+{
+"index": 265,
+"deck": "aventure",
+"fr": "Un rituel du mois, un peu secret"
+},
+{
+"index": 266,
+"deck": "aventure",
+"fr": "Un rituel pour se retrouver après une dispute"
+},
+{
+"index": 267,
+"deck": "aventure",
+"fr": "Un rituel de bienvenue le soir"
+},
+{
+"index": 268,
+"deck": "dialogue",
+"fr": "Dire ce qui me met à l'aise, et ce qui me bloque"
+},
+{
+"index": 269,
+"deck": "dialogue",
+"fr": "Dire à quelle fréquence j'aimerais qu'on se retrouve"
+},
+{
+"index": 270,
+"deck": "dialogue",
+"fr": "Parler du moment de la journée qui me convient le mieux"
+},
+{
+"index": 271,
+"deck": "dialogue",
+"fr": "Dire ce que j'aimerais que tu fasses plus souvent"
+},
+{
+"index": 272,
+"deck": "dialogue",
+"fr": "Dire ce que j'aimerais essayer un jour"
+},
+{
+"index": 273,
+"deck": "dialogue",
+"fr": "Choisir notre mot pour dire « stop » ou « doucement »"
+},
+{
+"index": 274,
+"deck": "dialogue",
+"fr": "Se féliciter pour un beau moment récent"
+},
+{
+"index": 275,
+"deck": "dialogue",
+"fr": "Poser la question que je n'ai jamais osé poser"
+},
+{
+"index": 276,
+"deck": "dialogue",
+"fr": "Dire ce qui me détend avant l'intimité"
+},
+{
+"index": 277,
+"deck": "dialogue",
+"fr": "Parler de nos fantasmes, sans jugement"
+},
+{
+"index": 278,
+"deck": "dialogue",
+"fr": "Imaginer notre soirée idéale"
+},
+{
+"index": 279,
+"deck": "dialogue",
+"fr": "Faire le point ensemble une fois par mois"
+},
+{
+"index": 280,
+"deck": "dialogue",
+"fr": "Dire ce que j'aime quand tu me regardes"
+},
+{
+"index": 281,
+"deck": "dialogue",
+"fr": "Dire ce que j'aime quand tu me prends la main"
+},
+{
+"index": 282,
+"deck": "dialogue",
+"fr": "Dire ce que j'aime quand tu me dis des mots doux"
+},
+{
+"index": 283,
+"deck": "dialogue",
+"fr": "Dire ce que j'aime quand tu prends l'initiative"
+},
+{
+"index": 284,
+"deck": "dialogue",
+"fr": "Dire ce que j'aime quand tu me surprends"
+},
+{
+"index": 285,
+"deck": "dialogue",
+"fr": "Dire ce que j'aime quand on prend notre temps"
+},
+{
+"index": 286,
+"deck": "dialogue",
+"fr": "Dire ce que j'aime dans nos câlins"
+},
+{
+"index": 287,
+"deck": "dialogue",
+"fr": "Dire ce que j'aime dans nos matins à deux"
+},
+{
+"index": 288,
+"deck": "dialogue",
+"fr": "Dire ce que j'aimerais qu'on fasse plus souvent"
+},
+{
+"index": 289,
+"deck": "dialogue",
+"fr": "Dire ce que j'aimerais qu'on essaie un jour"
+},
+{
+"index": 290,
+"deck": "dialogue",
+"fr": "Dire ce que j'aimerais qu'on garde comme avant"
+},
+{
+"index": 291,
+"deck": "dialogue",
+"fr": "Dire ce que j'aimerais qu'on change doucement"
+},
+{
+"index": 292,
+"deck": "dialogue",
+"fr": "Dire ce que j'aimerais qu'on se dise plus souvent"
+},
+{
+"index": 293,
+"deck": "dialogue",
+"fr": "Dire ce que j'aimerais qu'on partage davantage"
+},
+{
+"index": 294,
+"deck": "dialogue",
+"fr": "Parler de ce qui me détend avant l'intimité"
+},
+{
+"index": 295,
+"deck": "dialogue",
+"fr": "Parler de ce qui me fait me sentir désiré(e)"
+},
+{
+"index": 296,
+"deck": "dialogue",
+"fr": "Parler de ce que j'attends d'une soirée à deux"
+},
+{
+"index": 297,
+"deck": "dialogue",
+"fr": "Parler de mon moment préféré à deux"
+},
+{
+"index": 298,
+"deck": "dialogue",
+"fr": "Parler de ce qui me met à l'aise"
+},
+{
+"index": 299,
+"deck": "dialogue",
+"fr": "Parler de ce qui me bloque parfois"
+},
+{
+"index": 300,
+"deck": "dialogue",
+"fr": "Parler de ce qui me manque en ce moment"
+},
+{
+"index": 301,
+"deck": "dialogue",
+"fr": "Parler de ce que j'ai envie de redécouvrir"
+},
+{
+"index": 302,
+"deck": "dialogue",
+"fr": "Choisir ensemble notre mot pour dire « stop »"
+},
+{
+"index": 303,
+"deck": "dialogue",
+"fr": "Choisir ensemble notre mot pour dire « doucement »"
+},
+{
+"index": 304,
+"deck": "dialogue",
+"fr": "Choisir ensemble une soirée à planifier"
+},
+{
+"index": 305,
+"deck": "dialogue",
+"fr": "Choisir ensemble un signal pour dire « j'ai envie »"
+},
+{
+"index": 306,
+"deck": "dialogue",
+"fr": "Choisir ensemble un rendez-vous par semaine rien que pour nous"
+},
+{
+"index": 307,
+"deck": "dialogue",
+"fr": "Choisir ensemble un jour sans écran"
+},
+{
+"index": 308,
+"deck": "dialogue",
+"fr": "Se raconter notre plus beau souvenir à deux"
+},
+{
+"index": 309,
+"deck": "dialogue",
+"fr": "Se raconter le moment où l'on s'est senti(e) désiré(e)"
+},
+{
+"index": 310,
+"deck": "dialogue",
+"fr": "Se raconter notre premier rendez-vous"
+},
+{
+"index": 311,
+"deck": "dialogue",
+"fr": "Se raconter ce qui nous a plu chez l'autre au début"
+},
+{
+"index": 312,
+"deck": "dialogue",
+"fr": "Se raconter une soirée qu'on n'a jamais oubliée"
+},
+{
+"index": 313,
+"deck": "dialogue",
+"fr": "Poser une question que je n'ai jamais osé poser"
+},
+{
+"index": 314,
+"deck": "dialogue",
+"fr": "Poser une question sur ce qui te ferait plaisir"
+},
+{
+"index": 315,
+"deck": "dialogue",
+"fr": "Poser une question sur ton moment préféré avec moi"
+},
+{
+"index": 316,
+"deck": "dialogue",
+"fr": "Poser une question sur ce que tu aimerais changer"
+},
+{
+"index": 317,
+"deck": "dialogue",
+"fr": "Poser une question sur ce qui te rendrait heureux ce soir"
+},
+{
+"index": 318,
+"deck": "dialogue",
+"fr": "Imaginer notre soirée idéale"
+},
+{
+"index": 319,
+"deck": "dialogue",
+"fr": "Imaginer notre week-end parfait"
+},
+{
+"index": 320,
+"deck": "dialogue",
+"fr": "Imaginer notre prochaine surprise"
+},
+{
+"index": 321,
+"deck": "dialogue",
+"fr": "Imaginer un rendez-vous romantique à deux"
+},
+{
+"index": 322,
+"deck": "dialogue",
+"fr": "Imaginer notre vie à deux dans cinq ans"
+}
+]
