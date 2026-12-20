@@ -1,5 +1,78 @@
 {
- "cards": [],
- "updated": "2026-12-20T11:51:24Z",
- "version": 2
+ "cards": [
+  {
+   "de": "Streife mit den Lippen über Nacken und Schultern des anderen, ohne Eile, bis du spürst, wie sich sein Atem verändert.",
+   "deck": "douceur",
+   "en": "Brush your lips along the nape and shoulders of your partner, in no hurry, until you feel their breath change.",
+   "es": "Roza con los labios la nuca y los hombros del otro, sin prisa, hasta sentir que su respiración cambia.",
+   "fr": "Effleure du bout des lèvres la nuque et les épaules de l'autre, sans rien précipiter, jusqu'à sentir son souffle changer.",
+   "index": 1000,
+   "it": "Sfiora con le labbra la nuca e le spalle dell'altro, senza fretta, finché senti il suo respiro cambiare."
+  },
+  {
+   "de": "Öffne Knopf für Knopf sein Hemd, den Blick in seinen gesenkt, und lass die Haut sich langsam zeigen.",
+   "deck": "douceur",
+   "en": "Undo the buttons of their shirt one by one, eyes locked on theirs, and let the skin be revealed slowly.",
+   "es": "Desabrocha uno a uno los botones de su camisa mirándole a los ojos, y deja que la piel se descubra despacio.",
+   "fr": "Défais un à un les boutons de sa chemise en le regardant dans les yeux, et laisse la peau se dévoiler lentement.",
+   "index": 1001,
+   "it": "Slaccia uno a uno i bottoni della sua camicia guardandolo negli occhi, e lascia che la pelle si sveli lentamente."
+  },
+  {
+   "de": "Mit einem Seidentuch locker um die Handgelenke lass dich küssen, wo der andere will. Ein einziges Wort, und alles löst sich.",
+   "deck": "complices",
+   "en": "With your wrists loosely tied in a silk scarf, let your partner kiss you wherever they please. One word, and everything comes undone.",
+   "es": "Con las muñecas atadas con un pañuelo de seda, deja que el otro te bese donde quiera. Una sola palabra y todo se deshace.",
+   "fr": "Les poignets noués d'un foulard de soie, laisse l'autre t'embrasser où il veut. Un seul mot, et tout se dénoue.",
+   "index": 1002,
+   "it": "Con i polsi legati in un foulard di seta, lascia che l'altro ti baci dove vuole. Una parola sola, e tutto si scioglie."
+  },
+  {
+   "de": "Zieh dich langsam vor dem anderen aus, der ein paar Schritte entfernt sitzt und dich erst berühren darf, wenn du ihn einlädst.",
+   "deck": "complices",
+   "en": "Undress slowly in front of your partner, seated a few steps away, who may not touch you until you invite them to.",
+   "es": "Desvístete despacio frente al otro, sentado a pocos pasos, que no puede tocarte hasta que tú lo invites.",
+   "fr": "Déshabille-toi lentement devant l'autre, assis(e) à quelques pas, qui n'a pas le droit de te toucher avant que tu l'y invites.",
+   "index": 1003,
+   "it": "Spogliati lentamente davanti all'altro, seduto a pochi passi, che non può toccarti finché non lo inviti tu."
+  },
+  {
+   "de": "Eine Nachricht am Mittag, nur eine Anweisung: Komm heute Abend mit Parfum auf der Haut und der Lust, lange erwartet zu werden.",
+   "deck": "aventure",
+   "en": "A message at noon with a single instruction: tonight, arrive with perfume on your skin and the wish to be kept waiting.",
+   "es": "Un mensaje al mediodía, una sola consigna: esta noche llega con perfume en la piel y ganas de hacerte esperar.",
+   "fr": "Un message à midi, une seule consigne : ce soir, arrive avec un parfum sur la peau et l'envie d'être attendu(e) longtemps.",
+   "index": 1004,
+   "it": "Un messaggio a mezzogiorno, una sola consegna: stasera presentati con un profumo sulla pelle e la voglia di farti attendere a lungo."
+  },
+  {
+   "de": "Ein völlig dunkles Zimmer, in dem ihr euch nur durch Atem, Wärme und Fingerspitzen findet.",
+   "deck": "aventure",
+   "en": "A bedroom in total darkness, where you find each other guided only by breath, warmth and fingertips.",
+   "es": "Una habitación en total oscuridad, donde os encontráis guiados solo por el aliento, el calor y las yemas de los dedos.",
+   "fr": "Une chambre plongée dans le noir complet, où l'on se retrouve guidés seulement par le souffle, la chaleur et le bout des doigts.",
+   "index": 1005,
+   "it": "Una camera immersa nel buio totale, dove ci si ritrova guidati solo dal respiro, dal calore e dalla punta delle dita."
+  },
+  {
+   "de": "Abwechselnd: Flüstere dem anderen ins Ohr, wo du heute Abend geküsst werden möchtest. Der andere antwortet: ja, sanft oder stopp.",
+   "deck": "dialogue",
+   "en": "Take turns: whisper in your partner's ear where you would like to be kissed tonight. They answer: yes, gently, or stop.",
+   "es": "Por turnos: susurra al oído del otro dónde te gustaría que te besara esta noche. El otro responde: sí, despacio o stop.",
+   "fr": "Chacun son tour : murmure à l'oreille de l'autre où tu aimerais être embrassé(e) ce soir. L'autre répond : oui, doucement ou stop.",
+   "index": 1006,
+   "it": "A turno: sussurra all'orecchio dell'altro dove vorresti essere baciato(a) stasera. L'altro risponde: sì, piano oppure stop."
+  },
+  {
+   "de": "In drei Schritten: Sag, was dich erschauern lässt, wenn der andere dich berührt, hör seine Antwort ohne zu unterbrechen, und frag dann: mehr oder sanfter?",
+   "deck": "dialogue",
+   "en": "In three steps: say what makes you shiver when your partner touches you, listen to their answer without interrupting, then ask: more, or gently?",
+   "es": "En tres tiempos: decir lo que te hace estremecer cuando el otro te toca, escuchar su respuesta sin interrumpir y preguntar después: ¿más, o despacio?",
+   "fr": "En trois temps : dire ce qui te fait frissonner quand l'autre te touche, écouter sa réponse sans interrompre, puis demander : encore, ou doucement ?",
+   "index": 1007,
+   "it": "In tre tempi: dire ciò che ti fa rabbrividire quando l'altro ti tocca, ascoltare la risposta senza interrompere, poi chiedere: ancora, o piano?"
+  }
+ ],
+ "updated": "2026-12-20T12:05:23Z",
+ "version": 3
 }
