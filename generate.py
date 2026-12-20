@@ -58,7 +58,7 @@ def call(prompt, max_tokens=16000):
                 raise
         except (urllib.error.HTTPError, urllib.error.URLError, json.JSONDecodeError, KeyError) as e:
             log("  retry", attempt + 1, type(e).__name__, getattr(e, "code", ""))
-            time.sleep(3 * (attempt + 1))
+            time.sleep((20 if getattr(e, 'code', 0) in (429, 529) else 3) * (attempt + 1))
     raise SystemExit("API en échec après 5 essais")
 
 def FAKE(prompt):
@@ -123,17 +123,30 @@ def translate(fr_entries):
     return out
 
 def run_scenes(limit):
+    import threading
+    from concurrent.futures import ThreadPoolExecutor
     cards, sc = all_cards(), load(P_SCENES, {"version": 1, "scenes": {}})
     todo = [c for k, c in sorted(cards.items(), key=lambda x: int(x[0])) if k not in sc["scenes"]][:limit]
     log(f"{len(todo)} cartes sans mise en scène")
-    for i in range(0, len(todo), BATCH):
-        b = todo[i:i + BATCH]
-        fr = gen_scenes(b)
-        full = translate(fr) if fr else {}
-        sc["scenes"].update(full)
-        sc["updated"] = datetime.date.today().isoformat()
-        save(P_SCENES, sc)
-        log(f"  lot {i // BATCH + 1}: {len(full)}/{len(b)} ok")
+    lock, done = threading.Lock(), [0]
+    batches = [todo[i:i + BATCH] for i in range(0, len(todo), BATCH)]
+
+    def work(n_b):
+        n, b = n_b
+        try:
+            fr = gen_scenes(b)
+            full = translate(fr) if fr else {}
+        except Exception as e:
+            log(f"  lot {n}: ECHEC {type(e).__name__}"); return
+        with lock:
+            sc["scenes"].update(full)
+            sc["updated"] = datetime.date.today().isoformat()
+            save(P_SCENES, sc)
+            done[0] += len(full)
+            log(f"  lot {n}/{len(batches)}: {len(full)}/{len(b)} ok (total {done[0]})")
+
+    with ThreadPoolExecutor(max_workers=int(os.environ.get("WORKERS", "8"))) as ex:
+        list(ex.map(work, enumerate(batches, 1)))
 
 def run_cards(n):
     cards = all_cards()
