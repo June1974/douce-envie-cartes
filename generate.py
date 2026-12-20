@@ -65,8 +65,12 @@ def FAKE(prompt):
     if "CARTES_NOUVELLES" in prompt:
         n = int(re.search(r"N=(\d+)", prompt).group(1))
         return {"cards": [{"deck": "douceur", **{l: f"carte test {i} {l}" for l in LANGS}} for i in range(n)]}
-    ids = re.findall(r"^#(\d+) ", prompt, re.M)
-    langs = LANGS if "TRADUIS" not in prompt else LANGS[1:]
+    if "TRADUIS" in prompt:
+        ids = re.findall(r'"(\d+)": \[', prompt)
+        langs = re.findall(r'"(en|de|it|es)": \[\.\.\.\]', prompt)
+    else:
+        ids = re.findall(r"^#(\d+) ", prompt, re.M)
+        langs = LANGS
     sc = lambda l: [{"title": f"Titre {l}", "mood": "ambiance", "steps": ["a", "b", "c"], "opener": "…"}] * 2
     return {"scenes": {i: {l: sc(l) for l in langs} for i in ids}}
 
@@ -109,16 +113,22 @@ Réponds en JSON : {{"scenes": {{"<index>": {{"fr": [scène1, scène2]}}}}}}"""
         if e and ok_entry(e, ["fr"]): out[str(c["index"])] = e
     return out
 
-def translate(fr_entries):
-    p = "TRADUIS en anglais (en), allemand (de), italien (it) et espagnol (es), de façon naturelle et sensuelle, " \
+def _tr(fr_entries, langs):
+    names = {"en": "anglais (en)", "de": "allemand (de)", "it": "italien (it)", "es": "espagnol (es)"}
+    p = "TRADUIS en " + " et ".join(names[l] for l in langs) + ", de façon naturelle et sensuelle, " \
         "en gardant exactement la même structure (title, mood, steps, opener) et le même nombre d'étapes.\n" \
         "Texte : " + json.dumps({k: v["fr"] for k, v in fr_entries.items()}, ensure_ascii=False) + \
-        "\nRéponds en JSON : {\"scenes\": {\"<index>\": {\"en\": [...], \"de\": [...], \"it\": [...], \"es\": [...]}}}\n" + \
-        "\n".join(f"#{k} " for k in fr_entries)
-    d = call(p)["scenes"]
+        "\nRéponds en JSON : {\"scenes\": {\"<index>\": {" + ", ".join(f'"{l}": [...]' for l in langs) + "}}}"
+    return call(p)["scenes"]
+
+def translate(fr_entries):
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(max_workers=2) as ex:
+        fa, fb = ex.submit(_tr, fr_entries, ["en", "de"]), ex.submit(_tr, fr_entries, ["it", "es"])
+        a, b = fa.result(), fb.result()
     out = {}
     for k, v in fr_entries.items():
-        t = d.get(k)
+        t = {**(a.get(k) or {}), **(b.get(k) or {})}
         if t and ok_entry(t, LANGS[1:]): out[k] = {**v, **t}
     return out
 
