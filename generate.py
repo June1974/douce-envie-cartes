@@ -163,10 +163,16 @@ def run_cards(n):
     ex = load(P_EXTRA, {"version": 1, "cards": []})
     sample = random.sample(list(cards.values()), min(80, len(cards)))
     sample_txt = "\n".join(f"- [{c['deck']}] {c['fr']}" for c in sample)
-    p = f"""CARTES_NOUVELLES N={n}. Invente {n} NOUVELLES cartes (une idée, une phrase courte, comme celles-ci), jamais redondantes avec la liste.
-Packs : douceur (tendre), complices (audacieux suggéré), aventure (surprise/nouveauté), dialogue (parole). Varie les packs.
-Format JSON : {{"cards": [{{"deck": "...", "fr": "...", "en": "...", "de": "...", "it": "...", "es": "..."}}]}}
-Exemples existants :
+    tones = "\n".join(f"- {k} : {v}" for k, v in DECK_TONE.items())
+    p = f"""CARTES_NOUVELLES N={n}. Invente {n} NOUVELLES cartes d'envies pour un couple adulte (une idée, une phrase courte), jamais redondantes avec la liste.
+CHAQUE carte doit parler de DÉSIR et d'INTIMITÉ entre deux corps : toucher, déshabillage, peau nue, baisers, souffle, regards qui brûlent, caresses, attente, abandon, lâcher prise. Une carte doit donner envie, faire monter la température et faire rougir un peu.
+INTERDIT : activités banales ou domestiques sans charge érotique (se coiffer, thé, danser pieds nus, regarder les étoiles, rendez-vous sage). Si une idée pourrait se faire entre amis ou en famille, elle est refusée.
+Reste suggestif : on évoque, on ne décrit jamais l'acte ni l'anatomie crue.
+Ton par pack :
+{tones}
+Niveau de chaleur : douceur = sensuel et tendre (massage lent, peau, baisers longs) ; complices = franchement coquin et audacieux (contrôle, rôles, yeux bandés, déshabillage, défi) ; aventure = surprise érotique (lieu inattendu, scénario, jeu d'attente) ; dialogue = dire à l'autre ce qui nous excite, nos fantasmes, nos envies précises, avec mot pour stop.
+Varie les packs. Format JSON : {{"cards": [{{"deck": "...", "fr": "...", "en": "...", "de": "...", "it": "...", "es": "..."}}]}}
+Exemples existants (ton à égaler ou dépasser en intensité) :
 {sample_txt}"""
     new = [c for c in call(p, 6000)["cards"] if c.get("deck") in DECK_TONE and all(c.get(l) for l in LANGS)
            and not any(BAD.search(c[l]) for l in LANGS) and c["fr"] not in {x["fr"] for x in cards.values()}]
