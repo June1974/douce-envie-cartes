@@ -1,1 +1,78 @@
-{"version":1,"cards":[]}
+{
+ "cards": [
+  {
+   "de": "Sich gegenseitig langsam die Haare bürsten, am Bettrand",
+   "deck": "douceur",
+   "en": "Brush each other's hair, slowly, at the edge of the bed",
+   "es": "Peinarse el uno al otro, despacio, al borde de la cama",
+   "fr": "Se coiffer l'un l'autre, lentement, au bord du lit",
+   "index": 1000,
+   "it": "Pettinarsi a vicenda, lentamente, sul bordo del letto"
+  },
+  {
+   "de": "Ein langer Blick durch den Raum, dann ein Lächeln, das etwas verspricht",
+   "deck": "complices",
+   "en": "A lingering glance across the room, then a smile that promises",
+   "es": "Una mirada intensa a través de la habitación, luego una sonrisa que promete",
+   "fr": "Un regard appuyé à travers la pièce, puis un sourire qui promet",
+   "index": 1001,
+   "it": "Uno sguardo intenso attraverso la stanza, poi un sorriso che promette"
+  },
+  {
+   "de": "Eine Nacht unter freiem Sternenhimmel, eng unter einer Decke",
+   "deck": "aventure",
+   "en": "A night under the stars, wrapped up in one blanket",
+   "es": "Una noche bajo las estrellas, envueltos en una misma manta",
+   "fr": "Une nuit à la belle étoile, blottis sous une même couverture",
+   "index": 1002,
+   "it": "Una notte sotto le stelle, avvolti in un'unica coperta"
+  },
+  {
+   "de": "Sich einen sanften Wunsch für die kommenden Wochen anvertrauen",
+   "deck": "dialogue",
+   "en": "Share one gentle wish for the weeks ahead",
+   "es": "Confiarse un deseo suave para las próximas semanas",
+   "fr": "Se confier un souhait doux pour les semaines à venir",
+   "index": 1003,
+   "it": "Confidarsi un desiderio dolce per le prossime settimane"
+  },
+  {
+   "de": "Ein gemeinsamer Tee unter einer Decke, der Atem noch ganz nah",
+   "deck": "douceur",
+   "en": "Tea shared under a throw, breath still close",
+   "es": "Un té compartido bajo una manta, con el aliento aún cercano",
+   "fr": "Un thé partagé sous un plaid, le souffle encore tout proche",
+   "index": 1004,
+   "it": "Un tè condiviso sotto un plaid, con il respiro ancora vicino"
+  },
+  {
+   "de": "Ein Rendezvous, verabredet durch einen Zettel in der Tasche",
+   "deck": "complices",
+   "en": "A rendezvous set by a little note slipped into a pocket",
+   "es": "Una cita fijada con una notita escondida en un bolsillo",
+   "fr": "Un rendez-vous fixé par un petit mot glissé dans une poche",
+   "index": 1005,
+   "it": "Un appuntamento fissato da un biglietto infilato in una tasca"
+  },
+  {
+   "de": "Barfuß zu einem zufällig gewählten Lied tanzen",
+   "deck": "aventure",
+   "en": "Dance barefoot to a randomly chosen song",
+   "es": "Bailar descalzos con una canción elegida al azar",
+   "fr": "Danser pieds nus sur une musique choisie au hasard",
+   "index": 1006,
+   "it": "Ballare a piedi nudi su una canzone scelta a caso"
+  },
+  {
+   "de": "Sich sagen, welcher Duft, welche Stimme oder welches Licht uns am meisten berührt",
+   "deck": "dialogue",
+   "en": "Tell each other which scent, voice or light stirs us most",
+   "es": "Decirse qué perfume, qué voz o qué luz nos turba más",
+   "fr": "Se dire quel parfum, quelle voix ou quelle lumière nous trouble le plus",
+   "index": 1007,
+   "it": "Dirsi quale profumo, quale voce o quale luce ci turba di più"
+  }
+ ],
+ "updated": "2026-12-20T11:51:24Z",
+ "version": 2
+}
