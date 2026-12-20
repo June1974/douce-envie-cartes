@@ -150,7 +150,7 @@ def run_scenes(limit):
             log(f"  lot {n}: ECHEC {type(e).__name__}"); return
         with lock:
             sc["scenes"].update(full)
-            sc["updated"] = datetime.date.today().isoformat()
+            sc["updated"] = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
             save(P_SCENES, sc)
             done[0] += len(full)
             log(f"  lot {n}/{len(batches)}: {len(full)}/{len(b)} ok (total {done[0]})")
@@ -174,7 +174,7 @@ Exemples existants :
     for c in new:
         ex["cards"].append({"index": nxt, **{k: c[k] for k in ["deck"] + LANGS}}); nxt += 1
     ex["version"] = ex.get("version", 1) + 1
-    ex["updated"] = datetime.date.today().isoformat()
+    ex["updated"] = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     save(P_EXTRA, ex)
     log(f"{len(new)} nouvelles cartes")
 
