@@ -71,8 +71,80 @@
    "fr": "En trois temps : dire ce qui te fait frissonner quand l'autre te touche, écouter sa réponse sans interrompre, puis demander : encore, ou doucement ?",
    "index": 1007,
    "it": "In tre tempi: dire ciò che ti fa rabbrividire quando l'altro ti tocca, ascoltare la risposta senza interrompere, poi chiedere: ancora, o piano?"
+  },
+  {
+   "de": "Streife mit den Lippen sanft über den Nacken, ohne Eile, und lass den Atem des anderen dir sagen, wann du weitermachen sollst.",
+   "deck": "douceur",
+   "en": "Brush your lips along the nape of his or her neck, unhurried, and let their breath tell you when to go on.",
+   "es": "Roza la nuca con los labios, sin prisa, y deja que su respiración te diga cuándo seguir.",
+   "fr": "Effleure sa nuque du bout des lèvres, sans te presser, et laisse son souffle te dire quand continuer.",
+   "index": 1008,
+   "it": "Sfiora la nuca con le labbra, senza fretta, e lascia che sia il suo respiro a dirti quando continuare."
+  },
+  {
+   "de": "Ein Kuss, der in der Handfläche beginnt, den Arm hinaufwandert und sich alle Zeit der Welt nimmt, bis er die Lippen erreicht.",
+   "deck": "douceur",
+   "en": "A kiss that begins in the palm of the hand, travels up the arm and takes all the time in the world to reach the lips.",
+   "es": "Un beso que nace en la palma de la mano, sube por el brazo y se toma todo el tiempo del mundo para llegar a los labios.",
+   "fr": "Un baiser qui naît au creux de la main, remonte le long du bras et prend tout son temps pour atteindre les lèvres.",
+   "index": 1009,
+   "it": "Un bacio che nasce nel palmo della mano, risale lungo il braccio e si prende tutto il tempo per arrivare alle labbra."
+  },
+  {
+   "de": "Setz den anderen dir gegenüber: zehn Minuten, um ihn Stück für Stück auszuziehen, während seine Hände ruhig bleiben. Ein Wort, und alles hört auf.",
+   "deck": "complices",
+   "en": "Sit your partner down facing you: ten minutes to undress them one piece at a time, while their hands stay still. One word, and everything stops.",
+   "es": "Siéntalo frente a ti: diez minutos para desvestirlo prenda a prenda, mientras sus manos permanecen quietas. Una palabra, y todo se detiene.",
+   "fr": "Assieds-le face à toi : dix minutes pour le déshabiller un vêtement à la fois, pendant que ses mains restent sages. Un mot, et tout s'arrête.",
+   "index": 1010,
+   "it": "Fallo sedere di fronte a te: dieci minuti per spogliarlo un indumento alla volta, mentre le sue mani restano ferme. Una parola, e tutto si ferma."
+  },
+  {
+   "de": "Von gegenüberliegenden Seiten des Raums zieht ihr euch schweigend mit Blicken aus, abwechselnd, bis einer von euch nicht länger warten kann.",
+   "deck": "complices",
+   "en": "From opposite sides of the room, you undress each other with your eyes in silence, taking turns, until one of you can no longer wait.",
+   "es": "Desde lados opuestos de la habitación os desnudáis con la mirada en silencio, por turnos, hasta que uno de los dos ya no pueda esperar.",
+   "fr": "De chaque côté de la pièce, vous vous déshabillez des yeux en silence, chacun son tour, jusqu'à ce que l'un de vous ne puisse plus attendre.",
+   "index": 1011,
+   "it": "Ai due lati della stanza vi spogliate con lo sguardo in silenzio, a turno, finché uno di voi non riesce più ad aspettare."
+  },
+  {
+   "de": "Eine Nachricht am Morgen: eine Uhrzeit, ein einziges Wort, nichts weiter. Den ganzen Tag über darf die Vorfreude ihr Werk tun.",
+   "deck": "aventure",
+   "en": "A message slipped in at breakfast: a time, a single word, nothing more. All day long, let the anticipation do its work.",
+   "es": "Un mensaje enviado por la mañana: una hora, una palabra, nada más. Durante todo el día, deja que la espera haga su trabajo.",
+   "fr": "Un message glissé le matin : une heure, un mot, rien de plus. Toute la journée, laisse l'attente faire son œuvre.",
+   "index": 1012,
+   "it": "Un messaggio lasciato al mattino: un'ora, una parola, nient'altro. Per tutto il giorno lascia che sia l'attesa a fare il suo lavoro."
+  },
+  {
+   "de": "Ein Hotelzimmer in der eigenen Stadt, für eine Nacht, in der ihr euch wie zwei Fremde begegnet, die einander gefallen.",
+   "deck": "aventure",
+   "en": "A hotel room booked in your own city, for a night when you meet again like two strangers drawn to each other.",
+   "es": "Una habitación de hotel reservada en vuestra propia ciudad, para una noche en la que os encontráis como dos desconocidos que se gustan.",
+   "fr": "Une chambre d'hôtel réservée dans votre propre ville, pour une nuit où vous vous retrouvez comme deux inconnus qui se plaisent.",
+   "index": 1013,
+   "it": "Una camera d'albergo prenotata nella vostra stessa città, per una notte in cui vi ritrovate come due sconosciuti che si piacciono."
+  },
+  {
+   "de": "Flüstere dem anderen ins Ohr, in welchem Moment dieser Woche du ihn am meisten begehrt hast. Er hört schweigend zu und antwortet dann mit seinem eigenen. Jeder kann jederzeit Stopp sagen.",
+   "deck": "dialogue",
+   "en": "Whisper in your partner's ear the moment this week when you wanted them most. They listen without a word, then answer with theirs. Either of you can say stop at any time.",
+   "es": "Susurra al oído del otro el momento de la semana en que más lo has deseado. El otro escucha sin decir nada y luego responde con el suyo. Cualquiera puede decir stop en cualquier momento.",
+   "fr": "Murmure à l'oreille de l'autre le moment de la semaine où tu as eu le plus envie de lui ou d'elle. L'autre écoute sans rien dire, puis répond par le sien. Chacun peut dire stop à tout moment.",
+   "index": 1014,
+   "it": "Sussurra all'orecchio dell'altro il momento della settimana in cui hai avuto più voglia di lui o di lei. L'altro ascolta senza parlare, poi risponde con il suo. Ognuno può dire stop in qualsiasi momento."
+  },
+  {
+   "de": "Jeder schreibt heimlich drei Berührungen auf, die er sich wünscht, dann tauscht ihr die Zettel. Zu jedem Wunsch antwortet der andere: ja, später oder nicht für mich, ohne sich rechtfertigen zu müssen.",
+   "deck": "dialogue",
+   "en": "Each of you secretly writes down three gestures you dream of receiving, then you swap the papers. For each wish, the other answers: yes, later, or not for me, with no need to explain.",
+   "es": "Cada uno escribe en secreto tres gestos que sueña recibir y luego intercambiáis los papeles. Ante cada deseo, el otro responde: sí, más tarde o no es para mí, sin tener que justificarse.",
+   "fr": "Chacun écrit en secret trois gestes qu'il rêve de recevoir, puis vous échangez les papiers. Pour chaque envie, l'autre répond : oui, plus tard, ou pas pour moi, sans avoir à se justifier.",
+   "index": 1015,
+   "it": "Ognuno scrive in segreto tre gesti che sogna di ricevere, poi vi scambiate i foglietti. Per ogni desiderio l'altro risponde: sì, più tardi, oppure non fa per me, senza doversi giustificare."
   }
  ],
- "updated": "2026-12-20T12:05:23Z",
- "version": 3
+ "updated": "2026-12-21T13:10:58Z",
+ "version": 4
 }
