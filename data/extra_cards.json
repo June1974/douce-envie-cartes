@@ -143,8 +143,80 @@
    "fr": "Chacun écrit en secret trois gestes qu'il rêve de recevoir, puis vous échangez les papiers. Pour chaque envie, l'autre répond : oui, plus tard, ou pas pour moi, sans avoir à se justifier.",
    "index": 1015,
    "it": "Ognuno scrive in segreto tre gesti che sogna di ricevere, poi vi scambiate i foglietti. Per ogni desiderio l'altro risponde: sì, più tardi, oppure non fa per me, senza doversi giustificare."
+  },
+  {
+   "de": "Haut an Haut unter der Decke, ohne etwas anderes zu tun, als unseren Atem zu belauschen, bis man nicht mehr weiß, welcher deiner ist.",
+   "deck": "douceur",
+   "en": "Skin against skin beneath the sheets, doing nothing but listening to our breaths fall into step, until you can no longer tell which one is yours.",
+   "es": "Piel contra piel bajo las sábanas, sin hacer nada más que escuchar cómo nuestras respiraciones se acompasan, hasta no saber cuál es la tuya.",
+   "fr": "Peau contre peau sous les draps, sans rien faire d'autre qu'écouter nos souffles s'accorder, jusqu'à ne plus savoir lequel est le tien.",
+   "index": 1016,
+   "it": "Pelle contro pelle sotto le lenzuola, senza fare altro che ascoltare i nostri respiri accordarsi, fino a non sapere più quale sia il tuo."
+  },
+  {
+   "de": "Streife meinen Nacken ganz langsam mit den Lippen, ohne ein Wort, und lass mein Schaudern dir sagen, dass du weitermachen sollst.",
+   "deck": "douceur",
+   "en": "Brush the nape of my neck with your lips, very slowly, without a word, and let my shiver tell you to go on.",
+   "es": "Roza mi nuca con los labios, muy despacio, sin una palabra, y deja que mi escalofrío te diga que sigas.",
+   "fr": "Effleure ma nuque du bout des lèvres, très lentement, sans un mot, et laisse mon frisson te dire de continuer.",
+   "index": 1017,
+   "it": "Sfiora la mia nuca con le labbra, lentissimo, senza una parola, e lascia che il mio brivido ti dica di continuare."
+  },
+  {
+   "de": "Mit verbundenen Augen lässt du dich von meinen Lippen erraten: Ich wähle, wo sie ruhen, du errätst den Weg, und ein einziges Wort genügt, damit alles langsamer wird.",
+   "deck": "complices",
+   "en": "Blindfolded, let my lips be your only clue: I choose where they land, you guess the path, and a single word is enough to slow everything down.",
+   "es": "Con los ojos vendados, déjate adivinar por mis labios: yo elijo dónde se posan, tú adivinas el camino, y una sola palabra basta para que todo vaya más despacio.",
+   "fr": "Les yeux bandés, laisse-toi deviner par mes lèvres : je choisis où elles se posent, tu devines le chemin, et un seul mot suffit pour que tout ralentisse.",
+   "index": 1018,
+   "it": "Con gli occhi bendati, lasciati indovinare dalle mie labbra: scelgo io dove si posano, tu indovini il percorso, e basta una parola perché tutto rallenti."
+  },
+  {
+   "de": "Ein Eiswürfel, warme Haut und viel Geduld: Folge seinem Weg mit den Lippen, bis der andere den Atem anhält. Ein Wort, und wir hören auf.",
+   "deck": "complices",
+   "en": "An ice cube, warm skin and plenty of patience: follow its path with your lips until the other holds their breath. One word, and we stop.",
+   "es": "Un cubito de hielo, la piel tibia y mucha paciencia: sigue su camino con los labios hasta que el otro contenga la respiración. Una palabra, y paramos.",
+   "fr": "Un glaçon, une peau tiède et beaucoup de patience : suis son chemin du bout des lèvres, jusqu'à ce que l'autre retienne son souffle. Un mot, et on s'arrête.",
+   "index": 1019,
+   "it": "Un cubetto di ghiaccio, la pelle tiepida e molta pazienza: segui il suo cammino con le labbra, finché l'altro trattiene il respiro. Una parola, e ci fermiamo."
+  },
+  {
+   "de": "Ein Zettel in der Tasche: heute Abend, 22 Uhr, Tür angelehnt, gedämpftes Licht. Du trittst ein, ich warte auf dich, und der Rest lässt sich erahnen.",
+   "deck": "aventure",
+   "en": "A note slipped into a pocket: tonight, 10 pm, door ajar, soft light. You come in, I'll be waiting, and the rest is easy to guess.",
+   "es": "Una nota escondida en un bolsillo: esta noche, 22 h, puerta entornada, luz tenue. Entras, te espero, y el resto se adivina.",
+   "fr": "Un mot glissé dans une poche : ce soir, 22 h, porte entrouverte, lumière tamisée. Tu entres, je t'attends, et le reste se devine.",
+   "index": 1020,
+   "it": "Un biglietto nascosto in una tasca: stasera, ore 22, porta socchiusa, luce soffusa. Entri, ti aspetto, e il resto si intuisce."
+  },
+  {
+   "de": "Ein privates Spa nur für uns zwei buchen: warmer Dampf, feuchte Haut, Blicke, die verweilen, und kein Grund zur Eile.",
+   "deck": "aventure",
+   "en": "Book a private spa just for the two of us: warm steam, damp skin, lingering glances, and no reason to hurry.",
+   "es": "Reservar un spa privado solo para nosotros dos: vapor cálido, piel húmeda, miradas que se demoran y ninguna razón para tener prisa.",
+   "fr": "Réserver un spa privatif rien que pour nous deux : vapeur chaude, peaux mouillées, regards qui s'attardent, et aucune raison de se presser.",
+   "index": 1021,
+   "it": "Prenotare una spa privata solo per noi due: vapore caldo, pelle umida, sguardi che si attardano e nessun motivo per avere fretta."
+  },
+  {
+   "de": "Schritt 1: Jeder notiert heimlich drei Wünsche auf einem Zettel. Schritt 2: Flüstert euch abwechselnd einen ins Ohr. Schritt 3: Der andere antwortet mit Ja, sanft oder Stopp, ohne sich rechtfertigen zu müssen.",
+   "deck": "dialogue",
+   "en": "Step 1: each of you secretly writes down three desires on a slip of paper. Step 2: take turns whispering one into the other's ear. Step 3: the other answers yes, gently or stop, with no need to explain.",
+   "es": "Paso 1: cada uno anota en secreto tres deseos en un papel. Paso 2: por turnos, susurra uno al oído del otro. Paso 3: el otro responde sí, despacio o stop, sin tener que justificarse.",
+   "fr": "Étape 1 : chacun note en secret trois envies sur un papier. Étape 2 : à tour de rôle, murmure-en une à l'oreille de l'autre. Étape 3 : l'autre répond oui, doucement ou stop, sans avoir à se justifier.",
+   "index": 1022,
+   "it": "Passo 1: ognuno annota in segreto tre desideri su un foglietto. Passo 2: a turno, sussurratene uno all'orecchio dell'altro. Passo 3: l'altro risponde sì, piano oppure stop, senza doversi giustificare."
+  },
+  {
+   "de": "Flüstere mir einen Wunsch, den du nie auszusprechen wagtest, und beginne mit: Ich habe mir oft vorgestellt... Der andere hört ohne zu urteilen zu und bedankt sich. Jeder kann jederzeit Stopp sagen.",
+   "deck": "dialogue",
+   "en": "Whisper to me a desire you have never dared to say, beginning with: I have often imagined... The other listens without judging, then says thank you. Either of you can say stop at any time.",
+   "es": "Susúrrame un deseo que nunca te has atrevido a decir, empezando por: muchas veces he imaginado... El otro escucha sin juzgar y luego da las gracias. Cualquiera de los dos puede decir stop en cualquier momento.",
+   "fr": "Chuchote-moi une envie que tu n'as jamais osé dire, en commençant par : j'ai souvent imaginé... L'autre écoute sans juger, puis remercie. Chacun peut dire stop à tout moment.",
+   "index": 1023,
+   "it": "Sussurrami un desiderio che non hai mai osato dire, cominciando con: ho spesso immaginato... L'altro ascolta senza giudicare, poi ringrazia. Ognuno può dire stop in qualsiasi momento."
   }
  ],
- "updated": "2026-12-21T13:10:58Z",
- "version": 4
+ "updated": "2026-12-28T14:30:24Z",
+ "version": 5
 }
